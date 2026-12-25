@@ -2511,7 +2511,56 @@ async function seed() {
   await seedPron();
   let seeded = false; try { seeded = !!localStorage.getItem('ls-seeded'); } catch (e) {}
   if (!lessons.length && !words.size && !seeded) await seed();
-  await addBundled();
+    await addBundled();
+
+  const FORVO_PLAYER = new Audio();
+  speakWord = async function(text, lang, clip) {
+    const r = words.get(keyOf(lang, text));
+    if (r && r.forvo && r.forvo.length) {
+      const src = r.forvo[r._fi = ((r._fi ?? -1) + 1) % r.forvo.length];
+      stopAll(); FORVO_PLAYER.src = encodeURI(src);
+      try { await FORVO_PLAYER.play(); return; } catch (e) {}
+    }
+    const c = (r && r.clip && r.clip.pack) ? r.clip : (clip || (r && r.clip));
+    if (c && await playClip(c)) return;
+    speakTTS(text, lang);
+  };
+
+  async function loadForvoManifest() {
+    try {
+      const res = await fetch('forvo_manifest.json');
+      if (!res.ok) return;
+      const items = await res.json();
+      const byCat = {};
+      for (const it of items) {
+        if (!it.danish) continue;
+        if (it.type === 'word') {
+          const k = keyOf('da-DK', it.danish);
+          const r = getWord(k, 'da-DK', it.danish);
+          if (it.audio_files && it.audio_files.length) r.forvo = it.audio_files;
+          if (it.image && !r.img) r.img = encodeURI(it.image);
+          if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
+          words.set(k, r);
+        } else if (it.type === 'sentence' && it.audio_files && it.audio_files.length) {
+          const cat = (it.category && it.category !== '.') ? it.category : 'phrases';
+          (byCat[cat] = byCat[cat] || []).push(it);
+        }
+      }
+      for (const [cat, list] of Object.entries(byCat)) {
+        const id = 'forvo-cat-' + cat;
+        if (!lessons.some(l => l.id === id)) {
+          lessons.unshift({
+            id, lang: 'da-DK',
+            title: 'Forvo · ' + cat.replace(/[_\-\/]/g, ' '),
+            text: list.map(x => x.danish).join('\n\n'),
+            created: Date.now()
+          });
+        }
+      }
+    } catch (e) {}
+  }
+
+  await loadForvoManifest();
   show('library');
 })();
 })();
