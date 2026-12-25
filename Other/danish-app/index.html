@@ -2526,11 +2526,13 @@ async function seed() {
     speakTTS(text, lang);
   };
 
-  async function loadForvoManifest() {
+   async function loadForvoManifest() {
     try {
       const res = await fetch('forvo_manifest.json');
       if (!res.ok) return;
       const items = await res.json();
+      let visuals = {};
+      try { const vr = await fetch('danish-icons.json'); if (vr.ok) visuals = await vr.json(); } catch (e) {}
       const byCat = {};
       for (const it of items) {
         if (!it.danish) continue;
@@ -2543,6 +2545,8 @@ async function seed() {
             r.clip = { pack: true };
           }
           if (it.image && !r.img) r.img = encodeURI(it.image);
+          const vis = visuals[it.danish] || visuals[it.danish.toLowerCase()];
+          if (!r.img && vis) r.img = vis.startsWith('<svg') ? 'data:image/svg+xml;utf8,' + encodeURIComponent(vis) : vis;
           if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
           words.set(k, r);
         } else if (it.type === 'sentence' && it.audio_files && it.audio_files.length) {
