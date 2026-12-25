@@ -2544,9 +2544,15 @@ async function seed() {
             r.forvo = it.audio_files;
             r.clip = { pack: true };
           }
-          if (it.image && !r.img) r.img = encodeURI(it.image);
+                    if (it.image && !r.img) r.img = encodeURI(it.image);
           const vis = visuals[it.danish] || visuals[it.danish.toLowerCase()];
-          if (!r.img && vis) r.img = vis.startsWith('<svg') ? 'data:image/svg+xml;utf8,' + encodeURIComponent(vis) : vis;
+          if (!r.img && vis) {
+            const ns = 'http://w3.org' + '/2000/svg';
+            const svg = vis.startsWith('<svg')
+              ? vis
+              : `<svg xmlns="${ns}" viewBox="0 0 120 120"><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="82">${vis}</text></svg>`;
+            r.img = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+          }
           if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
           words.set(k, r);
         } else if (it.type === 'sentence' && it.audio_files && it.audio_files.length) {
