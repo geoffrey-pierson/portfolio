@@ -1,0 +1,5106 @@
+[
+  {
+    "danish": "abe",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_abe.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "and",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_and.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bi",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_bi.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bjørn",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_bjørn.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "edderkop",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_edderkop.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "egern",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_egern.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "elegant",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_elegant.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "en haj",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_en_haj.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "en myg",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_en_myg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fisk",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_fisk.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fisker frits fisker friske fisk",
+    "category": "animals",
+    "type": "sentence",
+    "audio_files": [
+      "audio/animals/pronunciation_da_fisker_frits_fisker_friske_fisk.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "flagermus",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_flagermus.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "frø",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_frø.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fugl",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_fugl.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "får",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_får.mp3",
+      "audio/uncategorized/pronunciation_da_får.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ged",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_ged.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "giraf",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_giraf.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gravad laks",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_gravad_laks.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gris",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_gris.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gås",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_gås.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hamster",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_hamster.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hane",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_hane.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hest",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_hest.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hjort",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_hjort.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hund",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_hund.mp3",
+      "audio/image_word_companions/pronunciation_da_hund.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hund og kat",
+    "category": "animals",
+    "type": "sentence",
+    "audio_files": [
+      "audio/animals/pronunciation_da_hund_og_kat.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "insekt",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_insekt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kanin",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_kanin.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "killing",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_killing.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ko",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_ko.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "laks",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_laks.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lam",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_lam.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "løve",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_løve.mp3",
+      "audio/animals/pronunciation_da_løve2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mus",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_mus.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "myre",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_myre.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "papegøje",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_papegøje.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "pingvin",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_pingvin.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "røv - ræv",
+    "category": "animals",
+    "type": "sentence",
+    "audio_files": [
+      "audio/animals/pronunciation_da_røv_-_ræv.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skildpadde-turtle",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_skildpadde-turtle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "slange",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_slange.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sneg sig ind",
+    "category": "animals",
+    "type": "sentence",
+    "audio_files": [
+      "audio/animals/pronunciation_da_sneg_sig_ind.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sommerfugl-butterfly",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_sommerfugl-butterfly.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sæl",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_sæl.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tiger",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_tiger.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ugle",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_ugle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ulv",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_ulv.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "æsel",
+    "category": "animals",
+    "type": "word",
+    "audio_files": [
+      "audio/animals/pronunciation_da_æsel.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "- du er sent på den.- nej, jeg er ej!  jeg er tidligt på den",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_-_du_er_sent_på_den.-_nej,_jeg_er_ej!_ jeg_er_tidligt_på_den.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "- du kommer for sent.- nej, jeg gør ej! jeg kom til tiden",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_-_du_kommer_for_sent.-_nej,_jeg_gør_ej!_jeg_kom_til_tiden.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "af",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_af.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "af navn men ikke af gavn",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_af_navn_men_ikke_af_gavn.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "afløser",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_afløser.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "aktiviteten hjælper ham til at komme af med nervøsiteten",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_aktiviteten_hjælper_ham_til_at_komme_af_med_nervøsiteten.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "alle tiders",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_alle_tiders.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "allerede",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_allerede.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ambassade",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_ambassade.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "anmodede(male)",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_anmodede(male).mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "anmodede",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_anmodede.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "arrangerer",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_arrangerer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at bryde - brød - brudt",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_bryde_-_brød_-_brudt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at brække",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_brække.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at gide",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_gide.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at jeg kunne være så glemmen!",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_jeg_kunne_være_så_glemmen!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at rede",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_rede.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at skulle i gang med noget",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_skulle_i_gang_med_noget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at være forelsket i",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_være_forelsket_i.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at være i færd med noget",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_at_være_i_færd_med_noget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "banke på et pæretræ",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_banke_på_et_pæretræ.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "beskæftigelse",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_beskæftigelse.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "blive ved at gøre noget",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_blive_ved_at_gøre_noget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "blodpølse",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_blodpølse.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "brød",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_brød.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "busstoppested",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_busstoppested.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bøde",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_bøde.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "da han så ham sidde og nikke",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_da_han_så_ham_sidde_og_nikke.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "de er her",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_de_er_her.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "den kongelige porcelainsfabrik",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_den_kongelige_porcelainsfabrik.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "den lille havfrue",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_den_lille_havfrue.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "der er jo intet belæg for det",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_der_er_jo_intet_belæg_for_det.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "der kan kun være en",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_der_kan_kun_være_en.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "der var endnu ikke noget bevis mod ham",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_der_var_endnu_ikke_noget_bevis_mod_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det er dårligt for klimaet!",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_er_dårligt_for_klimaet!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det er en svaghed hos ham",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_er_en_svaghed_hos_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det er lige meget for mig",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_er_lige_meget_for_mig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det kongelige teater",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_kongelige_teater.mp3",
+      "audio/image_word_companions/pronunciation_da_det_kongelige_teater.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det kunne være værre",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_kunne_være_værre.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det ser sådan ud",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_ser_sådan_ud.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det var lækkert",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_var_lækkert.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det var på tide!",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_var_på_tide!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det ved jeg ikke",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_ved_jeg_ikke.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "det ville ikke være noget værd at give en jobgaranti",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_det_ville_ikke_være_noget_værd_at_give_en_jobgaranti.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "dette",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_dette.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "du",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_du.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "du får en bøde for at overtræde færdselsreglerne",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_du_får_en_bøde_for_at_overtræde_færdselsreglerne.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "dårligt",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_dårligt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "en burger med pomfritter, tak",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_en_burger_med_pomfritter,_tak.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "en gratis billet ville være dejligt!",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_en_gratis_billet_ville_være_dejligt!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "en ulykke",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_en_ulykke.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "er",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_er.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "er dette et dårligt tidspunkt",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_er_dette_et_dårligt_tidspunkt_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "et kvarter",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_et_kvarter.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "etnicitet",
+    "category": "anki_transfered",
+    "type": "word",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_etnicitet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "eventyret om ringen",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_eventyret_om_ringen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg elsker dig",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_elsker_dig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg er her på ferie",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_er_her_på_ferie.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har desværre allerede en aftale",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_har_desværre_allerede_en_aftale.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har et spørgsmål om en transaktion",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_har_et_spørgsmål_om_en_transaktion.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har glemt min kode",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_har_glemt_min_kode.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har glemt min pin-kode",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_har_glemt_min_pin-kode.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har siddet",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_har_siddet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har skåret mig",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_har_skåret_mig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg kommer hvis jeg får tid",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_kommer_hvis_jeg_får_tid.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg kommer lige om lidt",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_kommer_lige_om_lidt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg kunne høre ham jamre svagt",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_kunne_høre_ham_jamre_svagt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg løber, men det regner",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_løber,_men_det_regner.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg savner dig",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_savner_dig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg sværger, jeg ved ikke noget",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_sværger,_jeg_ved_ikke_noget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg vil gerne",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_vil_gerne.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg vil gerne bestille et stykke med rejer",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_vil_gerne_bestille_et_stykke_med_rejer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg vil gerne vide hvad min saldo er",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_vil_gerne_vide_hvad_min_saldo_er.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg vil have skullet",
+    "category": "anki_transfered",
+    "type": "sentence",
+    "audio_files": [
+      "audio/anki_transfered/pronunciation_da_jeg_vil_have_skullet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hage-chin",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_hage-chin.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hals-neck",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_hals-neck.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hår-hair",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_hår-hair.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "læber",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_læber.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mund-mouth",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_mund-mouth.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "næse-nose",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_næse-nose.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skæg-beard",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_skæg-beard.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tunge-tongue",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_tunge-tongue.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tænder-teeth",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_tænder-teeth.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øje-eye",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_øje-eye.mp3",
+      "audio/vowels/pronunciation_da_øje-eye.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øjenbryn-eyebrow",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_øjenbryn-eyebrow.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øjenvippe-eyelash",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_øjenvippe-eyelash.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øre-ear",
+    "category": "Head/Noun",
+    "type": "word",
+    "audio_files": [
+      "audio/Head/Noun/pronunciation_da_øre-ear.mp3",
+      "audio/vowels/pronunciation_da_øre-ear.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "alt eller intet",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_alt_eller_intet.mp3",
+      "audio/image_word_companions/pronunciation_da_alt_eller_intet2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "alt godt fra havet-all the best from the sea",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_alt_godt_fra_havet-all_the_best_from_the_sea.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ankel-ankle",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ankel-ankle.mp3"
+    ],
+    "image": "Images/ankel-ankle.png"
+  },
+  {
+    "danish": "at bide - bed - bidt-bite",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_bide_-_bed_-_bidt-bite.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at forestille- forestillede- forestillet-to imagine",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_forestille-_forestillede-_forestillet-to_imagine.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at gabe-to yawn",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_gabe-to_yawn.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at hævde - hævdede - hævdet-to argue",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_hævde_-_hævdede_-_hævdet-to_argue.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at høre-to hear",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_høre-to_hear.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at klage - klagede - klaget-to complain",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_klage_-_klagede_-_klaget-to_complain.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at lytte-to listen",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_lytte-to_listen.mp3"
+    ],
+    "image": "Images/at_lytte-to_listen.png"
+  },
+  {
+    "danish": "at nævne-to call-to mention",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_nævne-to_call-to_mention.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at ringe - ringede - ringet-to call on the phone",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_ringe_-_ringede_-_ringet-to_call_on_the_phone.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at rynke - rynkede - rynket-wrinkle",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_rynke_-_rynkede_-_rynket-wrinkle.mp3"
+    ],
+    "image": "Images/at rynke - rynkede - rynket-wrinkle.jpg"
+  },
+  {
+    "danish": "at råbe-to yell",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_råbe-to_yell.mp3"
+    ],
+    "image": "Images/at_råbe-to_yell.jpg"
+  },
+  {
+    "danish": "at se-to see",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_se-to_see.mp3"
+    ],
+    "image": "Images/at_se-to_see.jpg"
+  },
+  {
+    "danish": "at sove - sov - sovet-to sleep",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_sove_-_sov_-_sovet-to_sleep.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at sværge-to swear",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_sværge-to_swear.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at tale-to speak",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_tale-to_speak.mp3"
+    ],
+    "image": "Images/at_tale-to_speak.jpg"
+  },
+  {
+    "danish": "at tåle-to tolerate",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_tåle-to_tolerate.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at tænke - tænkte - tænkt-to think",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_tænke_-_tænkte_-_tænkt-to_think.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "at ånde - åndede - åndet-breathe",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_at_ånde_-_åndede_-_åndet-breathe.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "balder-buttocks",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_balder-buttocks.mp3"
+    ],
+    "image": "Images/balder-buttocks.jpg"
+  },
+  {
+    "danish": "bande-to swear",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bande-to_swear.mp3"
+    ],
+    "image": "Images/bande-to_swear.png"
+  },
+  {
+    "danish": "belæg",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_belæg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "belæg - belægget - belæggene",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_belæg_-_belægget_-_belæggene.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bil-car",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bil-car.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "blinke-blink",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_blinke-blink.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "blæksprutte-octopus",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_blæksprutte-octopus.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "blæse",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_blæse.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "boble",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_boble.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bryst-chest",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bryst-chest.mp3"
+    ],
+    "image": "Images/bryst-chest.jpg"
+  },
+  {
+    "danish": "bug-belly",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bug-belly.mp3"
+    ],
+    "image": "Images/bug-belly.jpg"
+  },
+  {
+    "danish": "bus-bus",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bus-bus.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "båd-boat",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_båd-boat.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bål-bonfire",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bål-bonfire.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bæver-beaver",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bæver-beaver.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bølgerne-waves",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bølgerne-waves.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bølgerne fra havet-the waves from the sea",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_bølgerne_fra_havet-the_waves_from_the_sea.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "cykel-bike",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_cykel-bike.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "delfin-dolphin",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_delfin-dolphin.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "drikke - drak - drukket",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_drikke_-_drak_-_drukket.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "drille-to tease",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_drille-to_tease.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "drømme-to dream",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_drømme-to_dream.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fingre-finger",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_fingre-finger.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "flyvemaskine-airplane",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_flyvemaskine-airplane.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fod - fødder - fødderne-foot",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_fod_-_fødder_-_fødderne-foot.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "forstå - forestå-to understand",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_forstå_-_forestå-to_understand.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fortov-sidewalk",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_fortov-sidewalk.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fredag",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_fredag1.mp3",
+      "audio/image_word_companions/pronunciation_da_fredag2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fårekylling-cricket",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_fårekylling-cricket.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "færge-ferry",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_færge-ferry1.mp3",
+      "audio/image_word_companions/pronunciation_da_færge-ferry2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "genkende-to recognize",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_genkende-to_recognize.mp3"
+    ],
+    "image": "Images/genkende-to_recognize.jpg"
+  },
+  {
+    "danish": "glemme-to forget",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_glemme-to_forget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "glo-to stare gawk",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_glo-to_stare_gawk.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "grimasse-grimace",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_grimasse-grimace.mp3"
+    ],
+    "image": "Images/grimasse-grimace.png"
+  },
+  {
+    "danish": "grine-to laugh",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_grine-to_laugh.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "græde - græd - grædt-cry",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_græde_-_græd_-_grædt-cry.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "græshoppe-grasshopper",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_græshoppe-grasshopper.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "græsset-grass",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_græsset-grass.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "græsset er blevet grønt-the grass has turned green",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_græsset_er_blevet_grønt-the_grass_has_turned_green.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "guldsmed-dragonfly",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_guldsmed-dragonfly.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gå-walk-go",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_gå-walk-go.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "havet-sea",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_havet-sea1.mp3",
+      "audio/image_word_companions/pronunciation_da_havet-sea2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "helikopter-helicopter",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_helikopter-helicopter.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "himmel-sky",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_himmel-sky.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hofte-hip",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hofte-hip.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hoste-cough",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hoste-cough.mp3"
+    ],
+    "image": "Images/hoste-cough.png"
+  },
+  {
+    "danish": "hummer-lobster",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hummer-lobster.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "huske-to remember",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_huske-to_remember.mp3"
+    ],
+    "image": "Images/huske-to_remember.png"
+  },
+  {
+    "danish": "hvad slags cykel leder du efter-what kind of bikes are you looking for",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hvad_slags_cykel_leder_du_efter-what_kind_of_bikes_are_you_looking_for.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hval-whale",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hval-whale.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hviske-to whisper",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hviske-to_whisper.mp3"
+    ],
+    "image": "Images/hviske-to_whisper.jpg"
+  },
+  {
+    "danish": "hvor kan jeg praje en taxa-where can I hail a taxi",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hvor_kan_jeg_praje_en_taxa-where_can_I_hail_a_taxi.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvor lang tid tager det på cykel-how long does it take by bike",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hvor_lang_tid_tager_det_på_cykel-how_long_does_it_take_by_bike.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvor skal jeg skifte tog-where do I change trains",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hvor_skal_jeg_skifte_tog-where_do_I_change_trains.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvornår kører det sidste tog-where does the last train run",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hvornår_kører_det_sidste_tog-where_does_the_last_train_run.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hån-ridicule",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hån-ridicule.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hånd-hand",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hånd-hand.mp3",
+      "audio/image_word_companions/pronunciation_da_hånd-hand2.mp3"
+    ],
+    "image": "Images/hånd-hand.jpg"
+  },
+  {
+    "danish": "håndled-wrist",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_håndled-wrist.mp3"
+    ],
+    "image": "Images/håndled-wrist.png"
+  },
+  {
+    "danish": "håne-to mock",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_håne-to_mock.mp3"
+    ],
+    "image": "Images/håne-to_mock.jpg"
+  },
+  {
+    "danish": "håne - hånede - hånet",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_håne_-_hånede_-_hånet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hæl-heel",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_hæl-heel.mp3"
+    ],
+    "image": "Images/hæl-heel.png"
+  },
+  {
+    "danish": "intet mindre end",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_intet_mindre_end.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg elsker dit smil",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_jeg_elsker_dit_smil.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg har ikke råd til at købe en bil-I can not afford a car",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_jeg_har_ikke_råd_til_at_købe_en_bil-I_can_not_afford_a_car.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg måtte blive siddende",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_jeg_måtte_blive_siddende.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg samlede et agern op under træet-to pickup an acron under the tree",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_jeg_samlede_et_agern_op_under_træet-to_pickup_an_acron_under_the_tree.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jolle-rowboat",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_jolle-rowboat.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jorden-dirt",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_jorden-dirt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "klimaet",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_klimaet.mp3",
+      "audio/uncategorized/pronunciation_da_klimaet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "knæ-knee",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_knæ-knee.mp3"
+    ],
+    "image": "Images/knæ-knee.png"
+  },
+  {
+    "danish": "knæk-elbow",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_knæk-elbow.mp3"
+    ],
+    "image": "Images/knæk-elbow.jpg"
+  },
+  {
+    "danish": "koral-coral",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_koral-coral.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "krabbe-krab",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_krabbe-krab.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "krage-crow",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_krage-crow.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kysse-kiss",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_kysse-kiss.mp3"
+    ],
+    "image": "Images/kysse-kiss.jpg"
+  },
+  {
+    "danish": "kænguru-kangaroo",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_kænguru-kangaroo.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "købe-to buy",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_købe-to_buy.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "larve-caterpillar",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_larve-caterpillar.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lastbil-truck",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_lastbil-truck.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lugte-to smell",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_lugte-to_smell.mp3"
+    ],
+    "image": "Images/lugte-to_smell.jpg"
+  },
+  {
+    "danish": "lår - låret - lårene-thigh",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_lår_-_låret_-_lårene-thigh1.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "læg - lægget - læggene-calf",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_læg_-_lægget_-_læggene-calf.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lørdag-saturday",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_lørdag-saturday.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mandag-monday",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mandag-monday.mp3",
+      "audio/image_word_companions/pronunciation_da_mandag-monday2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mane i jorden-drive into the ground",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mane_i_jorden-drive_into_the_ground.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mariehøne-ladybug",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mariehøne-ladybug.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mave-stomach",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mave-stomach.mp3"
+    ],
+    "image": "Images/mave-stomach.png"
+  },
+  {
+    "danish": "men han har jo ikke noget paa",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_men_han_har_jo_ikke_noget_paa.mp3",
+      "audio/uncategorized_phrases/pronunciation_da_men_han_har_jo_ikke_noget_paa.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "metro-underground train",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_metro-underground_train.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mobbe-to bully",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mobbe-to_bully.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "motorcykel-motorcycle",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_motorcykel-motorcycle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mumle-mumble",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mumle-mumble.mp3"
+    ],
+    "image": "Images/mumle-mumble.png"
+  },
+  {
+    "danish": "måne-moon",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_måne-moon.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "månen-moon",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_månen-moon.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "møl-moth",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_møl-moth.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mølle-mill",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_mølle-mill.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "møtrik-mutter",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_møtrik-mutter.mp3"
+    ],
+    "image": "Images/møtrik-mutter.jpg"
+  },
+  {
+    "danish": "navle-navel",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_navle-navel.mp3"
+    ],
+    "image": "Images/navle-navel.jpg"
+  },
+  {
+    "danish": "negl-nail",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_negl-nail.mp3"
+    ],
+    "image": "Images/negl-nail.jpg"
+  },
+  {
+    "danish": "nikke-to nod",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_nikke-to_nod.mp3"
+    ],
+    "image": "Images/nikke-to_nod.jpg"
+  },
+  {
+    "danish": "numse-butt",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_numse-butt.mp3"
+    ],
+    "image": "Images/numse-butt.jpg"
+  },
+  {
+    "danish": "nyse - nyser - nøs - nyst-to sneeze",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_nyse_-_nyser_-_nøs_-_nyst-to_sneeze.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "odder-otter",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_odder-otter.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "odense",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_odense.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "onsdag-wednesday",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_onsdag-wednesday.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "orm-worm",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_orm-worm.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "plankton-plankton",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_plankton-plankton.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "planterne-plant",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_planterne-plant.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ravn-raven",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ravn-raven.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "reje-shrimp",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_reje-shrimp.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ryg-back",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ryg-back.mp3"
+    ],
+    "image": "Images/ryg-back.png"
+  },
+  {
+    "danish": "ryste-to shake",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ryste-to_shake.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sandet-sand",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_sandet-sand.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skinneben-shin",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_skinneben-shin.mp3"
+    ],
+    "image": "Images/skinneben-shin.png"
+  },
+  {
+    "danish": "skrige-scream",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_skrige-scream.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skulder-shoulder",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_skulder-shoulder.mp3"
+    ],
+    "image": "Images/skulder-shoulder.png"
+  },
+  {
+    "danish": "skyerne-clouds",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_skyerne-clouds.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "slikke-to lick",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_slikke-to_lick.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sluge - slugte - slugt-to swallow",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_sluge_-_slugte_-_slugt-to_swallow.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "smag-to taste",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_smag-to_taste.mp3"
+    ],
+    "image": "Images/smag-to taste.jpg"
+  },
+  {
+    "danish": "smil-smile",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_smil-smile.mp3"
+    ],
+    "image": "Images/smil-smile.jpg"
+  },
+  {
+    "danish": "snuse-sniff",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_snuse-sniff.mp3"
+    ],
+    "image": "Images/snuse-sniff.jpg"
+  },
+  {
+    "danish": "solen-sun",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_solen-sun.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "spise - spidse-to eat",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_spise_-_spidse-to_eat.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sporvogn-tram",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_sporvogn-tram.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stamme-stutter",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_stamme-stutter.mp3"
+    ],
+    "image": "Images/stamme-stutter.jpg"
+  },
+  {
+    "danish": "stirre-to stare",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_stirre-to_stare.mp3"
+    ],
+    "image": "Images/stirre-to_stare.png"
+  },
+  {
+    "danish": "stjernerne-stars",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_stjernerne-stars.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stranden-beach",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_stranden-beach.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "suk",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_suk.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "svane-swan",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_svane-swan.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sværge - svor - svoret-to swear",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_sværge_-_svor_-_svoret-to_swear.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "synge - sang - sunget-sing",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_synge_-_sang_-_sunget-sing.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "søndag-sunday",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_søndag-sunday1.mp3",
+      "audio/image_word_companions/pronunciation_da_søndag-sunday2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "søstjerne-starfish",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_søstjerne-starfish.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "talje-waist",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_talje-waist.mp3"
+    ],
+    "image": "Images/talje-waist.jpg"
+  },
+  {
+    "danish": "taxa-taxi",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_taxa-taxi.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tirsdag-tuesday",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_tirsdag-tuesday.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tog-train",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_tog-train.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "torsdag-thursday",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_torsdag-thursday.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "trailer-trailer",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_trailer-trailer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "træet-tree",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_træet-tree.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tygge-to chew",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_tygge-to_chew.mp3"
+    ],
+    "image": "Images/tygge-to_chew.png"
+  },
+  {
+    "danish": "tå-toe",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_tå-toe.mp3"
+    ],
+    "image": "Images/tå-toe.jpg"
+  },
+  {
+    "danish": "tæer-toes",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_tæer-toes.mp3"
+    ],
+    "image": "Images/Tæer-toes.jpg"
+  },
+  {
+    "danish": "under sandet-under the sand",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_under_sandet-under_the_sand.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "underarm-forearm",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_underarm-forearm.mp3"
+    ],
+    "image": "Images/underarm-forearm.png"
+  },
+  {
+    "danish": "vandmand-jellyfish",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_vandmand-jellyfish.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "varebil-suv",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_varebil-suv.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "varevogn-van",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_varevogn-van.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vide-to know",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_vide-to_know.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vraget lå på bunden af havet-the wreck lay on the seabed",
+    "category": "image_word_companions",
+    "type": "sentence",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_vraget_lå_på_bunden_af_havet-the_wreck_lay_on_the_seabed.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "åben-open",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_åben-open.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ål-eel",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ål-eel.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ålborg",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ålborg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ånd-spirit",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ånd-spirit.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "årlig-yearly",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_årlig-yearly.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "åse",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_åse.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "æde-to eat",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_æde-to_eat.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ørred-trout",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_ørred-trout.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "østers-oyster",
+    "category": "image_word_companions",
+    "type": "word",
+    "audio_files": [
+      "audio/image_word_companions/pronunciation_da_østers-oyster.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "de",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_de.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ferie",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ferie.mp3",
+      "audio/uncategorized/pronunciation_da_ferie2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fjols",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_fjols.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "glemt",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_glemt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "goddag",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_goddag.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gulerødder",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_gulerødder.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gylle",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_gylle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gør",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_gør.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_han.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "havelågen",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_havelågen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "her",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_her.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hjælpe",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_hjælpe.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hjørnet",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_hjørnet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hurtigt",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_hurtigt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvad",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_hvad.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "håret",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_håret.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "højere",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_højere.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ikke",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ikke.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ja",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ja.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jeg",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_jeg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "jo",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_jo.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kierkegaard",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_kierkegaard.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kobber",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_kobber.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kode",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_kode.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kommune",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_kommune.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kål",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_kål.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kæle",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_kæle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lavere",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_lavere.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lige",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_lige.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lytter",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_lytter.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "løg",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_løg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "med",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_med.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "men",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_men.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mig",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_mig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "min",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_min.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "motionerer",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_motionerer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "muligt",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_muligt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "musselmalet",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_musselmalet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nogle",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_nogle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nyrer",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_nyrer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "om",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_om.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "opvarmet",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_opvarmet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "overmoden",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_overmoden.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "overtræde",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_overtræde.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "overtræde færdselsreglerne",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_overtræde_færdselsreglerne.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "på",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_på.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "pænere",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_pænere.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ramt",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ramt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "rejer",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_rejer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "rester",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_rester.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "retning",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_retning.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sent",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_sent.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ser",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ser.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skal",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_skal.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skelettet",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_skelettet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "skål",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_skål.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "som regel",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_som_regel.mp3",
+      "audio/uncategorized/pronunciation_da_som_regel2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "spørg",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_spørg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "spørgsmål",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_spørgsmål.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stedet",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_stedet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stor",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_stor.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stuetemperatur",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_stuetemperatur.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stykke",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_stykke.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "svaghed",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_svaghed.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "så",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_så.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sådan",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_sådan.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tiden",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_tiden.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tidligt",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_tidligt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "til",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_til.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ulæseligt",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ulæseligt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vand",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_vand.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "var",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_var.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ved",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_ved.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "veksle",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_veksle.mp3",
+      "audio/uncategorized/pronunciation_da_veksle2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "velvillig",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_velvillig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vorte",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_vorte.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øm",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_øm.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øster egesborg",
+    "category": "uncategorized",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized/pronunciation_da_øster_egesborg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fem flade flødeboller på et fladt fad",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_fem_flade_flødeboller_på_et_fladt_fad.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "forstå at gøre noget",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_forstå_at_gøre_noget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fortsæt ikke længere end",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_fortsæt ikke_længere_end.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "give sig ud for at gøre noget",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_give_sig_ud_for_at_gøre_noget.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gulerødder, blomkål, løg og kinakål angribes af flyvende skadedyr",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_gulerødder,_blomkål,_løg_og_kinakål_angribes_af_flyvende_skadedyr.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gå en tur",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_gå_en_tur.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gå op ad trapperne",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_gå_op_ad_trapperne.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han er en meget gammel mand. han er 98år gammel",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_er_en_meget_gammel_mand._han_er_98år_gammel.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han er lavere end mig, jeg er højere end ham",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_er_lavere_end_mig,_jeg_er_højere_end_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han får ikke velvillig assistance",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_får_ikke_velvillig_assistance.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han gik ud til terminalen",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_gik_ud_til_terminalen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han kom med tre øller",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_kom_med_tre_øller.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han må vænne sig af med at være opfarende",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_må_vænne_sig_af_med_at_være_opfarende.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "han vidste, at de ikke brød sig om ham",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_han_vidste,_at_de_ikke_brød_sig_om_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "havelågen stod og klaprede i stormen",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_havelågen_stod_og_klaprede_i_stormen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "her er stuen",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_her_er_stuen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hold op med at være et røvhul",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hold_op_med_at_være_et_røvhul.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun blev ramt af amors pil",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_blev_ramt_af_amors_pil.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun bliver stiktosset",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_bliver_stiktosset.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun er her",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_er_her.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun er vred",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_er_vred.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun føjer sig",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_føjer sig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun havde med overlæg forgiftet ham",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_havde_med_overlæg_forgiftet_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun hev ham i håret",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_hev_ham_i_håret.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun hjalp ham",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_hjalp_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hun kunne være i fred med sig selv",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hun_kunne_være_i_fred_med_sig_selv.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvad arbejder du som",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvad_arbejder_du_som_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvad er gebyret for overførslen",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvad_er_gebyret_for_overførslen_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvad foretrækker du",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvad_foretrækker_du_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvad skal vi gøre",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvad_skal_vi_gøre.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvad ved jeg",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvad_ved_jeg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvem skal være afløser for ulla i aften",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvem_skal_være_afløser_for_ulla_i_aften_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvem som helst",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvem_som_helst.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvor bliver de af",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvor_bliver_de_af_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvor længe kan man være varetægtsfængslet",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvor_længe_kan_man_være_varetægtsfængslet_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvor mange ture gælder dette togkort for",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvor_mange_ture gælder_dette_togkort_for_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvorfor gjorde hun dog det",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvorfor_gjorde_hun_dog_det.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hvorfor skal du være sådan en kælling",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_hvorfor_skal_du_være_sådan_en_kælling_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ingen ænser ham",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_ingen_ænser_ham.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kan jeg få den lagt op",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_kan_jeg_få_den_lagt_op_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kunne du hjælpe mig med at finde den rigtige størrelse",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_kunne_du_hjælpe_mig_med_at_finde_den_rigtige_størrelse_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kør mig til hospitalet",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_kør_mig_til_hospitalet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lad være med at tænke for meget over det",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_lad_være_med_at_tænke_for_meget_over_det.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lige rundt om hjørnet herfra",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_lige_rundt_om_hjørnet_herfra.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lille rørbæk",
+    "category": "uncategorized_phrases",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_lille_rørbæk.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lod du døren være åben",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_lod_du_døren_være_åben_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "men gearet virker ikke",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_men_gearet_virker_ikke.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "men roserne visnede hurtigt",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_men_roserne_visnede_hurtigt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "min veninde bolette kender jeg fra folkeskolen",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_min_veninde_bolette_kender_jeg_fra_folkeskolen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ned med ham!",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_ned_med_ham!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nej, får får ikke får, får får lam",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nej,_får_får_ikke_får,_får_får_lam.mp3",
+      "audio/uncategorized_phrases/pronunciation_da_nej,_får_får_ikke_får,_får_får_lam2.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nej, hr. hvordan kan de sige sådan noget",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nej,_hr._hvordan_kan_de_sige_sådan_noget_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nej, jeg synes den var kedelig",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nej,_jeg_synes_den_var_kedelig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nej for helvede!",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nej_for_helvede!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nogen noget nogle",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nogen_noget_nogle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nu skal jeg lade dig være i fred",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nu_skal_jeg_lade_dig_være_i_fred.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nå ja, det havde jeg glemt!",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nå_ja,_det_havde_jeg_glemt!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nåh, ja, han er begravet på assistens ki",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_nåh,_ja,_han_er_begravet_på_assistens_ki.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "og ret som midnatshanen gol, blev jakobs stjerne til en sol",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_og_ret_som_midnatshanen_gol,_blev_jakobs_stjerne_til_en_sol.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "på den ene kind havde han en stor, håret vorte",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_på_den_ene_kind_havde_han_en_stor,_håret_vorte.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "på tide",
+    "category": "uncategorized_phrases",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_på_tide.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "rembrandts yndlingsmotiv var portrætter",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_rembrandts_yndlingsmotiv_var_portrætter.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "rud thygesen",
+    "category": "uncategorized_phrases",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_rud_thygesen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "rødgrød med fløde",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_rødgrød_med_fløde.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "satte ild til",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_satte_ild_til.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "stykke med rejer",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_stykke_med_rejer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sydøst- og sønderjylland",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_sydøst-_og_sønderjylland.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "så hurtigt som muligt",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_så_hurtigt_som_muligt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sådan en gang gylle",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_sådan_en_gang_gylle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tag mod øst af hovedvejen",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_tag_mod_øst_af_hovedvejen.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tag motorvejen i vestlig retning",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_tag_motorvejen_i_vestlig_retning.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tag nu bare noget mere!",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_tag_nu_bare_noget_mere!.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "til leje",
+    "category": "uncategorized_phrases",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_til_leje.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tillader de",
+    "category": "uncategorized_phrases",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_tillader_de_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "uglerne er ikke, hvad de ser ud til at være",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_uglerne_er_ikke,_hvad_de_ser_ud_til_at_være.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "var det varde, hva  var det, hva",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_var_det_varde,_hva__var_det,_hva_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vi fortalte ham, at han kunne komme i fedtefadet",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vi_fortalte_ham,_at_han_kunne_komme_i_fedtefadet.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vi gjorde det",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vi_gjorde_det.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vi har stedet for os selv",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vi_har_stedet_for_os_selv.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vi skal meget langt væk på ferie",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vi_skal_meget_langt_væk_på_ferie.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil de være venlig at gå med mig",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_de_være_venlig_at_gå_med_mig_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil de være venlig at hjælpe mig",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_de_være_venlig_at_hjælpe_mig_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil de være venlig at reservere billetter til mig",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_de_være_venlig_at_reservere_billetter_til_mig_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil du gifte dig med mig",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_du_gifte_dig_med_mig_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil du hjælpe mig med at veksle nogle penge",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_du_hjælpe_mig_med_at_veksle_nogle_penge_.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil du ikke være sød og",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_du_ikke_være_sød_og.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vil gerne have",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vil_gerne_have.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vær nu ikke sådan et fjols",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_vær_nu_ikke_sådan_et_fjols.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "være anderledes fra",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_være_anderledes_fra.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "være ked af",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_være_ked_af.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "være uenig",
+    "category": "uncategorized_phrases",
+    "type": "word",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_da_være_uenig.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "pronunciation sv far får får får  nej, får får lamm",
+    "category": "uncategorized_phrases",
+    "type": "sentence",
+    "audio_files": [
+      "audio/uncategorized_phrases/pronunciation_sv_far_får_får_får__nej,_får_får_lamm.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "af-by-of",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_af-by-of.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "anderledes",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_anderledes.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "antal-number",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_antal-number.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "appelsin-orange",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_appelsin-orange.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bagved-behind",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_bagved-behind.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bed-bite",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_bed-bite.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ben-legs",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ben-legs.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bog-book",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_bog-book.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "by-town",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_by-town.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "bøg-beechtree",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_bøg-beechtree.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "efter-after",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_efter-after.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "en-a-one",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_en-a-one.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "engelsk-english",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_engelsk-english.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "finde-find",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_finde-find.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "for-for",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_for-for.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fra-from",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_fra-from.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "fuld-full",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_fuld-full.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "gol-goal",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_gol-goal.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "hus-house",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_hus-house.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "i-in-of-at",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_i-in-of-at.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ikke-not",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ikke-not.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ild-fire",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ild-fire.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "inde-inside",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_inde-inside.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "is-ice",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_is-ice.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "især-especially",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_især-especially.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "kys-kiss",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_kys-kiss.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lyng-heatherflower",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_lyng-heatherflower.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lys-light-candle",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_lys-light-candle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "lærer-teacher",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_lærer-teacher.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mand",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_mand.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mel-flour",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_mel-flour.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mellem-middle",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_mellem-middle.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mit-my-mine",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_mit-my-mine.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "mod-against",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_mod-against.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "nummer-number",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_nummer-number.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ny-new",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ny-new.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "om-about",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_om-about.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "omkring-around",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_omkring-around.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "op-up",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_op-up.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "oppe-up",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_oppe-up.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ord-word",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ord-word.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ost-cheese",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ost-cheese.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "oven-above",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_oven-above.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ovn-oven",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ovn-oven.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "på-on-at-in-upon-into",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_på-on-at-in-upon-into.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sol-sun",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_sol-sun.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sø-lake",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_sø-lake.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "sø2-lake",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_sø2-lake.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "søm-seam-needle-hem",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_søm-seam-needle-hem.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tage",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_tage.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "to-two",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_to-two.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tung-heavy",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_tung-heavy.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tværs-across",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_tværs-across.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tåge",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_tåge.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "tænde-light-to turn on",
+    "category": "vowels",
+    "type": "sentence",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_tænde-light-to_turn_on.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ud-out",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ud-out.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "uden for-outside",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_uden_for-outside.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "uge-week",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_uge-week.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "under-under",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_under-under.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ung-young",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ung-young.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ur-watch-clock",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ur-watch-clock.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ur - uger-watch-weeks",
+    "category": "vowels",
+    "type": "sentence",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ur_-_uger-watch-weeks.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ved-at-by-through-about",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ved-at-by-through-about.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "veninde-girlfriend",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_veninde-girlfriend.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "vin-wine",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_vin-wine.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "værelse-room",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_værelse-room.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "yde-provide",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_yde-provide.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ymer-yogurt",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ymer-yogurt.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "yngre-younger",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_yngre-younger.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "æble-apple",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_æble-apple.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "æg-egg",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_æg-egg.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ældre-older",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ældre-older.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ærlig-honest",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ærlig-honest.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ø-island",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ø-island.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øl-beer",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_øl-beer.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "ønske-wish",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_ønske-wish.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "øst",
+    "category": "vowels",
+    "type": "word",
+    "audio_files": [
+      "audio/vowels/pronunciation_da_øst.mp3"
+    ],
+    "image": ""
+  },
+  {
+    "danish": "pronunciation nl yde-provide",
+    "category": "vowels",
+    "type": "sentence",
+    "audio_files": [
+      "audio/vowels/pronunciation_nl_yde-provide.mp3"
+    ],
+    "image": ""
+  }
+]
