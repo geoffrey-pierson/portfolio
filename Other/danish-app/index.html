@@ -2533,11 +2533,13 @@ async function seed() {
       const items = await res.json();
       const byCat = {};
       for (const it of items) {
+        for (const it of items) {
         if (!it.danish) continue;
+        it.danish = it.danish.split(/\s*-\s*/)[0].trim();
         if (it.type === 'word') {
           const k = keyOf('da-DK', it.danish);
           const r = getWord(k, 'da-DK', it.danish);
-          if (it.audio_files && it.audio_files.length) r.forvo = it.audio_files;
+          if (it.audio_files && it.audio_files.length) { r.forvo = it.audio_files; r.clip = { pack: true }; }
           if (it.image && !r.img) r.img = encodeURI(it.image);
           if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
           words.set(k, r);
