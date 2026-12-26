@@ -1,0 +1,645 @@
+## A1 Beginner
+
+### A1 Nouns (273)
+
+
+- en dag
+- et år
+- en tid
+- en mand
+- et barn
+- en far
+- en vej
+- en mor
+- en ting
+- en ven
+- penge (plural)
+- en kvinde
+- en pige
+- et menneske
+- et arbejde
+- et navn
+- et problem
+- en by
+- en bil
+- en aften
+- en side
+- en familie
+- en hjælp
+- en time
+- et hus
+- en morgen
+- en uge
+- et land
+- en hånd
+- et billede
+- et øje
+- en dreng
+- en søn
+- en bog
+- et spørgsmål
+- en skole
+- et ord
+- en mad
+- et minut
+- Danmark
+- en måned
+- et job
+- et vand
+- et hoved
+- en film
+- en kone
+- en datter
+- en bror
+- en tur
+- en dør
+- et nummer
+- en pris
+- et svar
+- en læge
+- et spil
+- en hund
+- en forælder
+- et ben
+- en telefon
+- en seng
+- et fly
+- en fest
+- en kæreste
+- en chef
+- en søster
+- et tøj
+- et værelse
+- en kaffe
+- en krop
+- et bord
+- en opgave
+- et hav
+- et vejr
+- et hår
+- en kirke
+- et træ
+- en lejlighed
+- en bank
+- en fod
+- en baby
+- et kontor
+- en gade
+- et hotel
+- en klokke
+- en mund
+- en have
+- et dyr
+- en park
+- en sommer
+- en klasse
+- en hest
+- en gave
+- en øl
+- et hospital
+- en skov
+- en sol
+- en båd
+- en elev
+- en rejse
+- en nøgle
+- et brev
+- en sko
+- en lærer
+- et vindue
+- en finger
+- en fodbold
+- en is
+- en avis
+- en jul
+- en ryg
+- en computer
+- et sprog
+- en alder
+- en tand
+- en weekend
+- en ferie
+- en arm
+- et tog
+- en middag
+- en kat
+- en farve
+- en fødselsdag
+- en butik
+- en station
+- et papir
+- et hjem
+- en vin
+- en vind
+- en onkel
+- en sport
+- et glas
+- en blomst
+- et universitet
+- en frokost
+- en bus
+- en sø
+- et øre
+- en fisk
+- en strand
+- en krone
+- en fredag
+- en lørdag
+- en kage
+- en søndag
+- en lufthavn
+- et marked
+- en kollega
+- en adresse
+- en fugl
+- en taske
+- en restaurant
+- en hals
+- et kød
+- et æg
+- en billet
+- en stol
+- en næse
+- bukser (plural)
+- et køkken
+- en flaske
+- et toilet
+- en nabo
+- en mandag
+- en veninde
+- en kniv
+- en morgenmad
+- et museum
+- en eftermiddag
+- en kop
+- et forår
+- en kjole
+- en mave
+- en hat
+- en vinter
+- en torsdag
+- et efterår
+- et bibliotek
+- en tirsdag
+- en kylling
+- en jakke
+- en onsdag
+- en sofa
+- en cykel
+- en frugt
+- en chokolade
+- en ko
+- en mælk
+- et tæppe
+- et skab
+- en tante
+- en bedstemor
+- et fjernsyn
+- en gris
+- et brød
+- en bedstefar
+- et badeværelse
+- et soveværelse
+- et kursus
+- en trøje
+- en biograf
+- en skjorte
+- et sukker
+- en ost
+- en taxa
+- en aftensmad
+- en stue
+- et æble
+- en lektie
+- en café
+- en regn
+- en mormor
+- et slik
+- en støvle
+- en børnehave
+- en lampe
+- en kartoffel
+- en juice
+- et salt
+- en tallerken
+- en farfar
+- et efternavn
+- et apotek
+- en suppe
+- en frakke
+- et supermarked
+- en nat
+- en salat
+- en student
+- en formiddag
+- en grøntsag
+- en bluse
+- en farmor
+- en morfar
+- en påske
+- en ris
+- en mobil
+- en banan
+- et løg
+- en tomat
+- en gulerod
+- et fornavn
+- en blyant
+- en appelsin
+- en kuglepen
+- en strømpe
+- en nederdel
+- en pasta
+- en gaffel
+- en hue
+- en agurk
+- et rugbrød
+- en reol
+- januar
+- februar
+- marts
+- april
+- maj
+- juni
+- juli
+- august
+- september
+- oktober
+- november
+- december
+- en te
+- et smør
+- en ske
+- en sne
+- dansk
+- engelsk
+- en musik
+- en e-mail
+- et internet
+
+### A1 Verbs (92)
+
+
+
+
+
+- være
+- have
+- kunne
+- ville
+- skulle
+- blive
+- se
+- komme
+- gøre
+- gå
+- sige
+- tage
+- finde
+- tro
+- give
+- vide
+- høre
+- bruge
+- lave
+- tænke
+- fortælle
+- stå
+- tale
+- vente
+- hjælpe
+- kende
+- elske
+- vise
+- lide
+- køre
+- forstå
+- sætte
+- arbejde
+- skrive
+- spille
+- sende
+- huske
+- sidde
+- møde
+- ligge
+- læse
+- begynde
+- ønske
+- ringe
+- spørge
+- lægge
+- købe
+- bo
+- glemme
+- spise
+- betale
+- hedde
+- snakke
+- lukke
+- håbe
+- kigge
+- lære
+- starte
+- hente
+- sælge
+- miste
+- rejse
+- løbe
+- sove
+- stille
+- åbne
+- drikke
+- hade
+- lytte
+- svare
+- bringe
+- regne
+- flyve
+- besøge
+- koste
+- lege
+- synge
+- danse
+- smage
+- studere
+- slutte
+- bestille
+- tegne
+- vaske
+- svømme
+- skinne
+- cykle
+- sne
+- børste
+- måtte
+- få
+- synes
+
+### A1 Adjectives (79)
+
+
+
+
+
+
+- god
+- få
+- mange
+- hel
+- ny
+- lille
+- dansk
+- rigtig
+- gammel
+- høj
+- hurtig
+- vigtig
+- dårlig
+- sød
+- glad
+- svær
+- lang
+- smuk
+- rolig
+- kort
+- færdig
+- dejlig
+- stærk
+- fuld
+- hvid
+- sort
+- forkert
+- åben
+- let
+- dum
+- ren
+- rød
+- gift
+- syg
+- tom
+- halv
+- lav
+- træt
+- venlig
+- varm
+- blå
+- nem
+- lækker
+- kold
+- klog
+- grøn
+- tysk
+- dyr
+- engelsk
+- billig
+- rig
+- hyggelig
+- langsom
+- pæn
+- fransk
+- svag
+- grim
+- svensk
+- trist
+- gul
+- ung
+- tyk
+- fattig
+- beskidt
+- sulten
+- spansk
+- rask
+- travl
+- tynd
+- brun
+- norsk
+- grå
+- flink
+- lyserød
+- orange
+- lilla
+- tørstig
+- stor
+- meget
+
+### A1 Other words (160)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- jeg
+- det
+- i
+- en
+- du
+- og
+- at
+- ikke
+- af
+- til
+- på
+- vi
+- de
+- med
+- for
+- den
+- der
+- han
+- så
+- som
+- hvad
+- om
+- men
+- nogen
+- min
+- her
+- ved
+- fra
+- din
+- nu
+- hvor
+- hvis
+- ud
+- bare
+- denne
+- ja
+- også
+- man
+- sig
+- anden
+- efter
+- eller
+- op
+- da
+- ingen
+- når
+- over
+- nej
+- hvordan
+- hvorfor
+- selv
+- jo
+- ind
+- kun
+- sin
+- okay
+- deres
+- måske
+- igen
+- sammen
+- hvem
+- aldrig
+- fordi
+- mod
+- hej
+- altid
+- ned
+- uden
+- gerne
+- under
+- hvilken
+- hos
+- to
+- mellem
+- ude
+- langt
+- tre
+- fem
+- alt
+- hvornår
+- bag
+- hjemme
+- inde
+- ofte
+- farvel
+- seks
+- foran
+- ingenting
+- syv
+- nede
+- oppe
+- otte
+- tillykke
+- værsgo
+- tredje
+- godmorgen
+- dens
+- godnat
+- goddag
+- ni
+- dets
+- tolv
+- alle
+- elleve
+- fire
+- tredive
+- fjorten
+- femten
+- halvtreds
+- tretten
+- atten
+- sytten
+- os
+- seksten
+- hjem
+- tres
+- nitten
+- firs
+- halvfems
+- halvfjerds
+- ti
+- hundrede
+- nul
+- tak
+- første
+- tyve
+- tusind
+- fyrre
+- disse
+- et
+- hun
+- I
+- mig
+- dig
+- ham
+- hende
+- jer
+- dem
+- hans
+- hendes
+- vores
+- jeres
+- dette
+- før
+- i dag
+- i morgen
+- i går
+- i aften
+- nogle gange
+- noget
+- samme
+- mere
+- mest
+- undskyld
+- velkommen
+- ja tak
+- nej tak
+- venstre
+- højre
+- lige
