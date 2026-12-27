@@ -2614,7 +2614,7 @@ async function seed() {
         }
       } catch (e) {}
 
-      for (let n = 1; n <= 20; n++) {
+      for (let n = 1; n <= 500; n++) {
         try {
           const sr = await fetch(`stories-${n}.json`);
           if (!sr.ok) break;
