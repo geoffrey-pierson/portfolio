@@ -1,7 +1,3 @@
-A Beginner.
-A Elementary.
-B Intermediate.
-Total.
 dag.
 år.
 tid.
@@ -11,7 +7,7 @@ vej.
 mor.
 ting.
 ven.
-penge plural.
+penge.
 kvinde.
 pige.
 menneske.
@@ -1239,11 +1235,11 @@ klub.
 sæson.
 fængsel.
 dollar.
+sæt.
 stemme.
 sikkerhed.
 resultat.
 tidspunkt.
-sæt.
 system.
 præsident.
 angreb.
