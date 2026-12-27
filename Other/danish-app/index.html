@@ -2578,40 +2578,38 @@ async function seed() {
         }
       }
 
-      // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) from GitHub with zero build scripts
+           // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) via Git Trees API
       try {
-        const apiBase = 'https://api.github.com/repos/geoffrey-pierson/portfolio/contents/Other/danish-app/audio';
-        const rootRes = await fetch(apiBase);
-        if (rootRes.ok) {
-          const rootItems = await rootRes.json();
-          const dirs = Array.isArray(rootItems) ? rootItems.filter(x => x.type === 'dir') : [];
-          for (const d of dirs) {
-            try {
-              const subRes = await fetch(d.url);
-              if (!subRes.ok) continue;
-              const files = await subRes.json();
-              if (!Array.isArray(files)) continue;
-              for (const f of files) {
-                if (!f.name || !f.name.toLowerCase().endsWith('.mp3')) continue;
-                const relPath = 'audio/' + d.name + '/' + f.name;
-                const danish = f.name
-                  .replace(/\.mp3$/i, '')
-                  .replace(/^(pronunciation_da_|EL_[A-Z]+_da_|EL_[A-Z]+_)/i, '')
-                  .split(/\s*-\s*/)[0]
-                  .replace(/_/g, ' ')
-                  .replace(/\d+$/, '')
-                  .trim();
-                if (!danish) continue;
-                const k = keyOf('da-DK', danish);
-                const r = getWord(k, 'da-DK', danish);
-                r.forvo = r.forvo || [];
-                if (!r.forvo.includes(relPath)) r.forvo.push(relPath);
-                r.clip = { pack: true };
-                if (!r.tags) r.tags = d.name.replace(/_/g, ' ');
-                applyVisual(r, danish);
-                words.set(k, r);
-              }
-            } catch (e) {}
+        const host = ['api', 'github', 'com'].join('.');
+        const repo = ['repos', 'geoffrey-pierson', 'portfolio', 'git', 'trees', 'HEAD?recursive=1'].join('/');
+        const treeRes = await fetch('https://' + host + '/' + repo);
+        if (treeRes.ok) {
+          const treeData = await treeRes.json();
+          const items = Array.isArray(treeData.tree) ? treeData.tree : [];
+
+          for (const item of items) {
+            if (item.type !== 'blob') continue;
+            const m = item.path && item.path.match(/^Other\/danish-app\/(audio\/([^\/]+)\/(.+\.mp3))$/i);
+            if (!m) continue;
+            const relPath = m[1];
+            const folderName = m[2];
+            const fileName = m[3];
+            const danish = fileName
+              .replace(/\.mp3$/i, '')
+              .replace(/^(pronunciation_da_|EL_[A-Z]+_da_|EL_[A-Z]+_)/i, '')
+              .split(/\s*-\s*/)[0]
+              .replace(/_/g, ' ')
+              .replace(/\d+$/, '')
+              .trim();
+            if (!danish) continue;
+            const k = keyOf('da-DK', danish);
+            const r = getWord(k, 'da-DK', danish);
+            r.forvo = r.forvo || [];
+            if (!r.forvo.includes(relPath)) r.forvo.push(relPath);
+            r.clip = { pack: true };
+            if (!r.tags) r.tags = folderName.replace(/_/g, ' ');
+            applyVisual(r, danish);
+            words.set(k, r);
           }
         }
       } catch (e) {}
