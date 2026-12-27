@@ -1,0 +1,67 @@
+Build a comprehensive, interactive **FAA Part 107 Tactical Mission & Spatial Systems Simulator** as a single-file React + Tailwind CSS web application (rendered directly as an interactive Artifact). 
+
+Do NOT build a basic quiz dashboard or wall of text. Design this as a dense, interconnected, dark-mode **Mission Planning & Diagnostic Workbench** built for a spatial, systems-level thinker. Every module must require active calculation, visual map manipulation, or multi-variable go/no-go decision-making using the official FAA documents I have uploaded (`FAA-G-8082-22`, `FAA-S-ACS-10B`, `FAA-CT-8080-2H`, and `UAG Sample Questions`).
+
+Build these **6 interconnected interactive engines** inside a tabbed or split-screen workstation:
+
+### 1. Interactive SVG Sectional Chart & 3D Airspace Slice Lab
+- Build an interactive, clickable **2D Top-Down Sectional Map + Live Side-Profile Cross-Section Visualizer** (rendered with clean SVG).
+- Let me toggle and click through simulated airspace sectors modeled directly on the FAA Testing Supplement (`FAA-CT-8080-2H` Figures 20–26, 59, 69): Class B upside-down wedding cake shelves (`100/30`, `70/15`, `SFC`), Class C (`40/15`, `SFC`), Class D (`[25]`, `[-25]`), Class E magenta vignettes (`700 ft AGL` floor) vs. dashed magenta (`SFC`), Restricted Areas, MOAs, and charted obstacles (`1549 (425)`).
+- Include a draggable **Mission Pin / Drone Altitude Slider**: As I move my drone horizontally across airspace rings and vertically from `0` to `1,000 ft AGL`, dynamically update the **Side-Profile Elevation Cutaway** showing terrain elevation (MSL), the 400-foot obstacle shield bubble (`14 CFR § 107.51(b)`), overlying airspace floors, and an instant live readout of whether I am in legal Class G, require LAANC authorization, or am busting airspace.
+
+### 2. Live METAR / TAF & Micro-Weather Go/No-Go Workbench
+- Build an interactive **Aviation Weather Parser & Mission Window Simulator** with 15+ realistic, complex METAR and TAF strings (including `FM`, `TEMPO`, `PROB30`, `VRB`, gusts, `VV`, `BR`, `HZ`, and tight temp/dewpoint spreads).
+- Give me interactive controls to:
+  1. Scrub a **Mission Timeline Slider** across a 24-hour TAF forecast window to see where temporary (`TEMPO`) or permanent (`FM`) changes drop visibility below `3 SM` or ceilings (`BKN`/`OVC`) below `900 ft AGL`.
+  2. Adjust local **Elevation, Temperature, and Altimeter Setting** to see real-time changes in **Pressure Altitude** and **Density Altitude**, paired with a visual diagnostic of how high density altitude degrades rotor thrust, battery voltage sag, and climb rate.
+
+### 3. Aerodynamics, Load Factor & CG Failure Simulator
+- Build an interactive **Turn & Bank Load Factor Calculator** (`Load Factor = 1 / cos(Bank Angle)`): Let me scrub bank angle from `0°` to `75°` and adjust aircraft gross weight to see the live G-load multiplier, stall speed spike, and structural overstress threshold on a dynamic vector graph.
+- Include an interactive **Weight & Balance / Center of Gravity (CG) Shift Sandbox**: Let me toggle payloads (e.g., thermal/multispectral sensor, heavy battery pack, off-center gimbal mount) on a drone frame diagram to see how forward vs. aft CG shifts affect pitch stability, motor amp draw, and recovery from turbulence.
+
+### 4. End-to-End Mission Go/No-Go Scenario Engine (Multi-Variable Triage)
+- Instead of isolated trivia, generate **10 complex, multi-step Field Mission Briefings** (e.g., mapping a fire perimeter near a Class D airport with a nearby 600-ft radio tower, gusty winds, an approaching front in the TAF, and Operations Over People/Remote ID constraints).
+- Require me to audit 4 variables before launching: **(A) Airspace & LAANC Ceiling, (B) Weather Window & Max Legal AGL, (C) Crew/ADM/Physiology & Remote ID Compliance, and (D) Emergency Contingency (Lost Link / Flyaway / Fire Hazard)**.
+- After I submit my Go/No-Go audit, run a **Post-Mortem Failure Analysis** showing exact regulatory citations (`14 CFR Part 107`) and explaining the cascading chain of errors if I missed a hidden trap.
+
+### 5. Radio Comms, CTAF & Airport Traffic Pattern Visualizer
+- Build an interactive **Non-Towered Airport Traffic Pattern & Runway Diagram** (using runway numbers like `09/27` and `14/32` alongside wind direction sliders).
+- Challenge me to identify the active runway, visualize standard left-hand vs. right-hand traffic patterns (`RP`), spot where manned aircraft are descending on final/base legs, and decode real CTAF radio callouts so I know how to clear airspace during manned transitions.
+
+### 6. High-Yield Exam Trap & ACS Diagnostic Matrix
+- Include a searchable, filterable **FAA-S-ACS-10B Rule & Calculation Matrix** covering the most-missed edge cases: Operations Over People (Categories 1–4), Night Operations (3 SM anti-collision strobe rule + civil twilight definition), Remote ID broadcast vs. FRIA rules, Accident Reporting thresholds (`$500` property damage excluding the drone itself vs. serious injury, `10 calendar days`), and Drug/Alcohol/ADM rules.
+- Pair this with an adaptive **Exam Drill Mode** containing at least 30 high-difficulty FAA-style questions (3 choices: A, B, C) citing exact figures from `FAA-CT-8080-2H`, plus a button to generate infinite new batches focused on whatever module I fail most.
+
+Build the complete, working application in one artifact with clean state management, rich visual diagrams, and zero placeholder code.
+
+
+Additional:
+
+Build a single-file, interactive FAA Part 107 Remote Pilot Knowledge Test prep web application using React and Tailwind CSS (render it directly as an interactive Artifact). 
+
+I want an active-recall, scenario-based study system—not a passive wall of text. Design the app with a clean, dark-mode "Flight Deck / Executive Dashboard" aesthetic.
+
+Include the following core modules and features:
+
+7. **Interactive Dashboard & Readiness Tracker:**
+   - Track my accuracy percentage across the 5 official FAA Part 107 testing domains:
+     1. Regulations (14 CFR Part 107)
+     2. Airspace & Requirements (Sectional Charts, Controlled/Uncontrolled)
+     3. Weather (METARs, TAFs, Density Altitude, Stability)
+     4. Loading & Performance (Weight & Balance, Load Factor, Stalls)
+     5. Operations (Airport Operations, Radio Comms, ADM/CRM, Physiology)
+   - Highlight my weakest category automatically so I know what to drill next.
+
+8. **Scenario-Based Question Engine (Practice Mode):**
+   - Generate realistic, FAA-style multiple-choice questions (3 options: A, B, C, matching the actual exam format) that test applied decision-making rather than pure rote memorization.
+   - Include a "Show FAA Reference & Spatial Breakdown" button after answering that explains *why* the right answer is correct, *why* the distractors are traps, and cites the specific regulation (e.g., 14 CFR § 107.51) or FAA Airman Knowledge Testing Supplement figure.
+   - Include a "Flag for Review" toggle that saves missed or tricky questions into a dedicated "Post-Mortem" deck.
+
+9. **Interactive Decoding & Chart Drills (Mini-Tools):**
+   - **METAR / TAF Decoder:** Give me raw aviation weather strings (e.g., `KACV 271253Z 31015G24KT 10SM FEW015 BKN040 12/06 A3012`) and let me interactively break down wind, visibility, cloud ceilings, and altimeter settings, with instant pass/fail feedback on whether it meets Part 107 VFR minimums (3 SM visibility, 500 ft below, 2000 ft horizontally).
+   - **Airspace & Weather Minimums Quick-Matrix:** An interactive reference grid where I can click any Airspace Class (B, C, D, E, G) or flight condition to immediately view floor/ceiling rules, LAANC authorization requirements, and cloud clearances.
+
+10. **Timed Mock Exam Mode:**
+   - A 60-question, 2-hour countdown simulator weighted to match the official FAA topic distribution, calculating my final score (70% passing threshold) and generating a post-test breakdown by topic.
+
+Do not give me a placeholder prototype or ask me to write code. Write the complete, fully functional application with at least 25 pre-loaded, high-difficulty FAA questions across all 5 categories, plus a button to generate fresh batches of questions on demand.
