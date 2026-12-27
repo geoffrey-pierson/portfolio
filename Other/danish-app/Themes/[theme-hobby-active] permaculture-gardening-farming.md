@@ -1,0 +1,365 @@
+# Permaculture, gardening and farming
+
+330 Danish words and phrases. Nouns have their article (**en** or **et**), and each line ends with a short English meaning.
+
+Words marked * are my best Danish wording for a specialist term, and the ones I am least sure of. Most other words were not checked one by one either, so check key terms with a Danish colleague before relying on them at work.
+
+## Permaculture
+
+- en permakultur — permaculture
+- et designprincip — design principle
+- en zone — zone
+- en zoneplan — zone plan
+- et økosystem — ecosystem
+- et kredsløb — cycle
+- en biodiversitet — biodiversity
+- en mangfoldighed — diversity
+- en skovhave — forest garden
+- et skovlandbrug — agroforestry
+- en samdyrkning — companion planting, intercropping
+- en flerårig plante — perennial plant
+- en bunddækkeplante — ground cover plant
+- en kvælstoffikserende plante — nitrogen-fixing plant
+- et jorddække — mulch, soil cover
+- et højbed — raised bed
+- et hügelbed — hügel bed
+- et kompostbed — compost bed
+- et gravefrit havebrug* — no-dig gardening
+- en regnvandsopsamling — rainwater harvesting
+- en regnvandstønde — rain barrel
+- en grøft — ditch
+- en vold — berm, bank
+- et gråt spildevand — grey water
+- et vindue mod syd — south-facing window
+- et mikroklima — microclimate
+- en læplantning — windbreak planting
+- et levende hegn — hedgerow
+- et insekthotel — insect hotel
+- en bestøver — pollinator
+- et nyttedyr — beneficial animal
+- en selvforsyning — self-sufficiency
+- en genanvendelse — recycling
+- en frøbank — seed bank
+- en frødeling* — seed sharing
+- en vild urt — wild herb
+- bæredygtig — sustainable
+- økologisk — organic
+- selvsående — self-seeding
+- genbruge — to reuse
+- iagttage — to observe
+
+## Soil and compost
+
+- en jord — soil
+- en muldjord — topsoil
+- et sand — sand
+- et ler — clay
+- en silt — silt
+- en humus — humus
+- en jordstruktur — soil structure
+- en jordprøve — soil sample
+- et jordliv — soil life
+- en regnorm — earthworm
+- en svamperod — mycorrhiza
+- en surhedsgrad — acidity
+- en ph-værdi — pH value
+- en kalk — lime
+- en gødning — fertiliser
+- en kunstgødning — artificial fertiliser
+- en husdyrgødning — animal manure
+- et møg — dung
+- et næringsstof — nutrient
+- et kvælstof — nitrogen
+- en fosfor — phosphorus
+- et kalium — potassium
+- en kompost — compost
+- en kompostbunke — compost heap
+- en ormekompost — worm compost
+- en grøngødning — green manure
+- et køkkenaffald — kitchen waste
+- næringsrig — nutrient-rich
+- sur — acidic
+- kalkholdig — chalky
+- gøde — to fertilise
+- vende komposten — to turn the compost
+
+## Garden tools and structures
+
+- et haveredskab — garden tool
+- en spade — spade
+- en skovl — shovel
+- en greb — garden fork
+- en rive — rake
+- en hakke — hoe, mattock
+- et lugejern — weeding hoe
+- en plantepind — dibber
+- en planteske — trowel
+- en beskærersaks — secateurs
+- en hækkesaks — hedge shears
+- en grensav — pruning saw
+- en le — scythe
+- en segl — sickle
+- en trillebør — wheelbarrow
+- en vandkande — watering can
+- en haveslange — garden hose
+- en spreder — sprinkler
+- en plæneklipper — lawnmower
+- en havehandske — gardening glove
+- et drivhus — greenhouse
+- en mistbænk — cold frame
+- et redskabsskur — tool shed
+- en fiberdug — fleece row cover
+- et espalier — trellis
+- en urtepotte — flowerpot
+- en såbakke — seed tray
+- en plantesæk — grow bag
+- et bed — bed
+- en køkkenhave — kitchen garden
+- en urtehave — herb garden
+- en kolonihave — allotment garden
+- en frugthave — orchard
+- en græsplæne — lawn
+- en hæk — hedge
+- en havegang — garden path
+
+## Growing work
+
+- en såning — sowing
+- en spiring — germination
+- en udplantning — planting out
+- en høst — harvest
+- et vækstskifte — crop rotation
+- et sædskifte — crop rotation
+- en beskæring — pruning
+- en podning — grafting
+- en stikling — cutting
+- en vanding — watering
+- en frostfri dato — frost-free date
+- en nattefrost — night frost
+- en vækstsæson — growing season
+- så — to sow
+- forspire — to pre-sprout
+- spire — to sprout
+- plante — to plant
+- plante ud — to plant out
+- prikle — to prick out seedlings
+- omplante — to transplant
+- vande — to water
+- luge — to weed
+- hakke — to hoe
+- grave — to dig
+- rive — to rake
+- beskære — to prune
+- binde op — to tie up
+- pode — to graft
+- høste — to harvest
+- plukke — to pick
+- dække til — to cover
+- slå græs — to mow grass
+- klippe hæk — to trim the hedge
+- visne — to wither
+- blomstre — to bloom
+
+## Plants
+
+- et frø — seed
+- et løg — bulb, onion
+- en rod — root
+- en stængel — stem
+- et blad — leaf
+- en knop — bud
+- en gren — branch
+- en stamme — trunk
+- en bark — bark
+- en blomst — flower
+- en busk — bush
+- et træ — tree
+- et frugttræ — fruit tree
+- en sommerblomst — annual flower
+- en staude — perennial
+- en klatreplante — climbing plant
+- et ukrudt — weeds
+- en brændenælde — nettle
+- en mælkebøtte — dandelion
+- en tidsel — thistle
+- en skvalderkål — ground elder
+- en kløver — clover
+- en solsikke — sunflower
+- en morgenfrue — marigold (calendula)
+- en tallerkensmækker — nasturtium
+- en lavendel — lavender
+
+## Vegetables, herbs and fruit
+
+- en kartoffel — potato
+- en gulerod — carrot
+- en rødbede — beetroot
+- en pastinak — parsnip
+- en radise — radish
+- en porre — leek
+- et hvidløg — garlic
+- en hvidkål — white cabbage
+- en grønkål — kale
+- en blomkål — cauliflower
+- en broccoli — broccoli
+- en spinat — spinach
+- en bladbede — chard
+- en salat — lettuce
+- en ært — pea
+- en bønne — bean
+- en hestebønne — broad bean
+- en squash — courgette, squash
+- et græskar — pumpkin
+- en agurk — cucumber
+- en tomat — tomato
+- en majs — maize
+- en asparges — asparagus
+- en rabarber — rhubarb
+- en jordskok — Jerusalem artichoke
+- en persille — parsley
+- en dild — dill
+- et purløg — chives
+- en timian — thyme
+- en mynte — mint
+- en basilikum — basil
+- en salvie — sage
+- en rosmarin — rosemary
+- et jordbær — strawberry
+- et hindbær — raspberry
+- et solbær — blackcurrant
+- et ribs — redcurrant
+- et stikkelsbær — gooseberry
+- et brombær — blackberry
+- en hyld — elder
+- et æble — apple
+- en pære — pear
+- en blomme — plum
+- et kirsebær — cherry
+- en hasselnød — hazelnut
+- en valnød — walnut
+
+## Pests and disease
+
+- et skadedyr — pest
+- en plantesygdom — plant disease
+- en dræbersnegl — Spanish slug
+- en snegl — snail, slug
+- en bladlus — aphid
+- en larve — larva, caterpillar
+- en muldvarp — mole
+- en mosegris — water vole
+- en meldug — mildew
+- en kartoffelskimmel — potato blight
+- en rust — rust
+- en svampesygdom — fungal disease
+- en mariehøne — ladybird
+- en bi — bee
+- en humlebi — bumblebee
+- et sprøjtemiddel — pesticide
+- et ukrudtsmiddel — herbicide
+- angribe — to attack
+- bekæmpe — to control, to fight
+- sprøjte — to spray
+
+## Farm and land
+
+- et landbrug — agriculture
+- en gård — farm
+- en bondegård — farm
+- en landmand — farmer
+- en landbrugsmedhjælper — farm hand
+- en mark — field
+- en ager — arable field
+- en eng — meadow
+- en græsmark — pasture
+- en fold — paddock
+- et hegn — fence
+- et elhegn — electric fence
+- en stald — stable, barn
+- en lade — barn
+- en silo — silo
+- en kostald — cowshed
+- et hønsehus — henhouse
+- en mødding — dung heap
+- en gylle — slurry
+- en gylletank — slurry tank
+- et økologisk landbrug — organic farming
+- en frilandsgris — free-range pig
+- en gårdbutik — farm shop
+- et landbrugstilskud — farm subsidy
+- et andelsselskab — cooperative
+- en afgrøde — crop
+- et udbytte — yield
+
+## Crops and machinery
+
+- et korn — grain
+- en hvede — wheat
+- en byg — barley
+- en rug — rye
+- en havre — oats
+- en raps — rapeseed
+- en lucerne — alfalfa
+- en roe — beet
+- et hø — hay
+- en halm — straw
+- en halmballe — straw bale
+- en ensilage — silage
+- et foder — feed
+- en traktor — tractor
+- en trailer — trailer
+- en anhænger — trailer
+- en plov — plough
+- en harve — harrow
+- en såmaskine — seed drill
+- en mejetærsker — combine harvester
+- en ballepresser — baler
+- en gyllevogn — slurry tanker
+- en malkemaskine — milking machine
+- et markvandingsanlæg — irrigation system
+- pløje — to plough
+- harve — to harrow
+- tærske — to thresh
+- køre traktor — to drive a tractor
+
+## Farm animals
+
+- et husdyr — livestock animal, farm animal
+- et kvæg — cattle
+- en ko — cow
+- en kalv — calf
+- en tyr — bull
+- en kvie — heifer
+- en gris — pig
+- en so — sow
+- en smågris — piglet
+- et får — sheep
+- et lam — lamb
+- en vædder — ram
+- en ged — goat
+- en buk — billy goat
+- et gedekid — goat kid
+- en hest — horse
+- et føl — foal
+- en høne — hen
+- en hane — cockerel
+- en kylling — chick, chicken
+- en and — duck
+- en gås — goose
+- en kanin — rabbit
+- et bistade — beehive
+- en biavl — beekeeping
+- en biavler — beekeeper
+- en hyrdehund — sheepdog
+- en flok — flock, herd
+- en dyrlæge — vet
+- en dyrevelfærd — animal welfare
+- fodre — to feed
+- malke — to milk
+- klippe får — to shear sheep
+- græsse — to graze
+- avle — to breed
+- kælve — to calve
+- læmme — to lamb
+- udmuge — to muck out
+- slagte — to slaughter

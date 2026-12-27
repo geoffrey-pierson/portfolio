@@ -1,0 +1,5001 @@
+# Danish words from A1 to B2
+
+4,904 words in dictionary form. Nouns are listed with their article (**en** or **et**), which is part of learning the word.
+
+| Level | Words |
+|---|---|
+| A1 Beginner | 604 |
+| A2 Elementary | 798 |
+| B1 Intermediate | 1,561 |
+| B2 Upper intermediate | 1,941 |
+| **Total** | **4,904** |
+
+There is no official Danish word list by CEFR level that this could be copied from, so the levels are estimates. A1 and A2 are everyday words chosen by topic. B1 and B2 are mostly ordered by how often a word is used in Danish film subtitles and general text, plus common work and society words. Within each group, the most used words come first. Names, slurs and strong swear words are left out.
+
+## A1 Beginner
+
+### A1 Nouns (273)
+
+
+- en dag
+- et år
+- en tid
+- en mand
+- et barn
+- en far
+- en vej
+- en mor
+- en ting
+- en ven
+- penge (plural)
+- en kvinde
+- en pige
+- et menneske
+- et arbejde
+- et navn
+- et problem
+- en by
+- en bil
+- en aften
+- en side
+- en familie
+- en hjælp
+- en time
+- et hus
+- en morgen
+- en uge
+- et land
+- en hånd
+- et billede
+- et øje
+- en dreng
+- en søn
+- en bog
+- et spørgsmål
+- en skole
+- et ord
+- en mad
+- et minut
+- Danmark
+- en måned
+- et job
+- et vand
+- et hoved
+- en film
+- en kone
+- en datter
+- en bror
+- en tur
+- en dør
+- et nummer
+- en pris
+- et svar
+- en læge
+- et spil
+- en hund
+- en forælder
+- et ben
+- en telefon
+- en seng
+- et fly
+- en fest
+- en kæreste
+- en chef
+- en søster
+- et tøj
+- et værelse
+- en kaffe
+- en krop
+- et bord
+- en opgave
+- et hav
+- et vejr
+- et hår
+- en kirke
+- et træ
+- en lejlighed
+- en bank
+- en fod
+- en baby
+- et kontor
+- en gade
+- et hotel
+- en klokke
+- en mund
+- en have
+- et dyr
+- en park
+- en sommer
+- en klasse
+- en hest
+- en gave
+- en øl
+- et hospital
+- en skov
+- en sol
+- en båd
+- en elev
+- en rejse
+- en nøgle
+- et brev
+- en sko
+- en lærer
+- et vindue
+- en finger
+- en fodbold
+- en is
+- en avis
+- en jul
+- en ryg
+- en computer
+- et sprog
+- en alder
+- en tand
+- en weekend
+- en ferie
+- en arm
+- et tog
+- en middag
+- en kat
+- en farve
+- en fødselsdag
+- en butik
+- en station
+- et papir
+- et hjem
+- en vin
+- en vind
+- en onkel
+- en sport
+- et glas
+- en blomst
+- et universitet
+- en frokost
+- en bus
+- en sø
+- et øre
+- en fisk
+- en strand
+- en krone
+- en fredag
+- en lørdag
+- en kage
+- en søndag
+- en lufthavn
+- et marked
+- en kollega
+- en adresse
+- en fugl
+- en taske
+- en restaurant
+- en hals
+- et kød
+- et æg
+- en billet
+- en stol
+- en næse
+- bukser (plural)
+- et køkken
+- en flaske
+- et toilet
+- en nabo
+- en mandag
+- en veninde
+- en kniv
+- en morgenmad
+- et museum
+- en eftermiddag
+- en kop
+- et forår
+- en kjole
+- en mave
+- en hat
+- en vinter
+- en torsdag
+- et efterår
+- et bibliotek
+- en tirsdag
+- en kylling
+- en jakke
+- en onsdag
+- en sofa
+- en cykel
+- en frugt
+- en chokolade
+- en ko
+- en mælk
+- et tæppe
+- et skab
+- en tante
+- en bedstemor
+- et fjernsyn
+- en gris
+- et brød
+- en bedstefar
+- et badeværelse
+- et soveværelse
+- et kursus
+- en trøje
+- en biograf
+- en skjorte
+- et sukker
+- en ost
+- en taxa
+- en aftensmad
+- en stue
+- et æble
+- en lektie
+- en café
+- en regn
+- en mormor
+- et slik
+- en støvle
+- en børnehave
+- en lampe
+- en kartoffel
+- en juice
+- et salt
+- en tallerken
+- en farfar
+- et efternavn
+- et apotek
+- en suppe
+- en frakke
+- et supermarked
+- en nat
+- en salat
+- en student
+- en formiddag
+- en grøntsag
+- en bluse
+- en farmor
+- en morfar
+- en påske
+- en ris
+- en mobil
+- en banan
+- et løg
+- en tomat
+- en gulerod
+- et fornavn
+- en blyant
+- en appelsin
+- en kuglepen
+- en strømpe
+- en nederdel
+- en pasta
+- en gaffel
+- en hue
+- en agurk
+- et rugbrød
+- en reol
+- januar
+- februar
+- marts
+- april
+- maj
+- juni
+- juli
+- august
+- september
+- oktober
+- november
+- december
+- en te
+- et smør
+- en ske
+- en sne
+- dansk
+- engelsk
+- en musik
+- en e-mail
+- et internet
+
+### A1 Verbs (92)
+
+
+
+
+
+- være
+- have
+- kunne
+- ville
+- skulle
+- blive
+- se
+- komme
+- gøre
+- gå
+- sige
+- tage
+- finde
+- tro
+- give
+- vide
+- høre
+- bruge
+- lave
+- tænke
+- fortælle
+- stå
+- tale
+- vente
+- hjælpe
+- kende
+- elske
+- vise
+- lide
+- køre
+- forstå
+- sætte
+- arbejde
+- skrive
+- spille
+- sende
+- huske
+- sidde
+- møde
+- ligge
+- læse
+- begynde
+- ønske
+- ringe
+- spørge
+- lægge
+- købe
+- bo
+- glemme
+- spise
+- betale
+- hedde
+- snakke
+- lukke
+- håbe
+- kigge
+- lære
+- starte
+- hente
+- sælge
+- miste
+- rejse
+- løbe
+- sove
+- stille
+- åbne
+- drikke
+- hade
+- lytte
+- svare
+- bringe
+- regne
+- flyve
+- besøge
+- koste
+- lege
+- synge
+- danse
+- smage
+- studere
+- slutte
+- bestille
+- tegne
+- vaske
+- svømme
+- skinne
+- cykle
+- sne
+- børste
+- måtte
+- få
+- synes
+
+### A1 Adjectives (79)
+
+
+
+
+
+
+- god
+- få
+- mange
+- hel
+- ny
+- lille
+- dansk
+- rigtig
+- gammel
+- høj
+- hurtig
+- vigtig
+- dårlig
+- sød
+- glad
+- svær
+- lang
+- smuk
+- rolig
+- kort
+- færdig
+- dejlig
+- stærk
+- fuld
+- hvid
+- sort
+- forkert
+- åben
+- let
+- dum
+- ren
+- rød
+- gift
+- syg
+- tom
+- halv
+- lav
+- træt
+- venlig
+- varm
+- blå
+- nem
+- lækker
+- kold
+- klog
+- grøn
+- tysk
+- dyr
+- engelsk
+- billig
+- rig
+- hyggelig
+- langsom
+- pæn
+- fransk
+- svag
+- grim
+- svensk
+- trist
+- gul
+- ung
+- tyk
+- fattig
+- beskidt
+- sulten
+- spansk
+- rask
+- travl
+- tynd
+- brun
+- norsk
+- grå
+- flink
+- lyserød
+- orange
+- lilla
+- tørstig
+- stor
+- meget
+
+### A1 Other words (160)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- jeg
+- det
+- i
+- en
+- du
+- og
+- at
+- ikke
+- af
+- til
+- på
+- vi
+- de
+- med
+- for
+- den
+- der
+- han
+- så
+- som
+- hvad
+- om
+- men
+- nogen
+- min
+- her
+- ved
+- fra
+- din
+- nu
+- hvor
+- hvis
+- ud
+- bare
+- denne
+- ja
+- også
+- man
+- sig
+- anden
+- efter
+- eller
+- op
+- da
+- ingen
+- når
+- over
+- nej
+- hvordan
+- hvorfor
+- selv
+- jo
+- ind
+- kun
+- sin
+- okay
+- deres
+- måske
+- igen
+- sammen
+- hvem
+- aldrig
+- fordi
+- mod
+- hej
+- altid
+- ned
+- uden
+- gerne
+- under
+- hvilken
+- hos
+- to
+- mellem
+- ude
+- langt
+- tre
+- fem
+- alt
+- hvornår
+- bag
+- hjemme
+- inde
+- ofte
+- farvel
+- seks
+- foran
+- ingenting
+- syv
+- nede
+- oppe
+- otte
+- tillykke
+- værsgo
+- tredje
+- godmorgen
+- dens
+- godnat
+- goddag
+- ni
+- dets
+- tolv
+- alle
+- elleve
+- fire
+- tredive
+- fjorten
+- femten
+- halvtreds
+- tretten
+- atten
+- sytten
+- os
+- seksten
+- hjem
+- tres
+- nitten
+- firs
+- halvfems
+- halvfjerds
+- ti
+- hundrede
+- nul
+- tak
+- første
+- tyve
+- tusind
+- fyrre
+- disse
+- et
+- hun
+- I
+- mig
+- dig
+- ham
+- hende
+- jer
+- dem
+- hans
+- hendes
+- vores
+- jeres
+- dette
+- før
+- i dag
+- i morgen
+- i går
+- i aften
+- nogle gange
+- noget
+- samme
+- mere
+- mest
+- undskyld
+- velkommen
+- ja tak
+- nej tak
+- venstre
+- højre
+- lige
+
+## A2 Elementary
+
+### A2 Nouns (420)
+
+- et sted
+- et får
+- et liv
+- en del
+- et hold
+- en ret
+- en verden
+- en grund
+- en kamp
+- en historie
+- en plads
+- en skat
+- et område
+- et tag
+- et politi
+- en fyr
+- en plan
+- en kommune
+- en slags
+- et møde
+- et øjeblik
+- en jord
+- et mål
+- en fejl
+- en lov
+- en skyld
+- en leder
+- et stykke
+- en mulighed
+- en herre
+- en mening
+- en aftale
+- en dame
+- en regel
+- en virksomhed
+- et hjerte
+- en kærlighed
+- en idé
+- en gruppe
+- en fremtid
+- en konge
+- et ansigt
+- en sandhed
+- et skib
+- et råd
+- et blod
+- et program
+- et lys
+- en besked
+- en artikel
+- en tanke
+- en nyhed
+- et eksempel
+- en bygning
+- en følelse
+- en type
+- en forskel
+- en sang
+- en uddannelse
+- en grænse
+- en grad
+- en hjemmeside
+- en drøm
+- et firma
+- en ø
+- et ansvar
+- en and
+- en meter
+- et sekund
+- en ring
+- en luft
+- et rum
+- et held
+- en serie
+- en soldat
+- en advokat
+- en mark
+- et besøg
+- en kunde
+- en patient
+- en løgn
+- et kort
+- et kamera
+- en gæst
+- et pas
+- en stjerne
+- en sten
+- en sygdom
+- et guld
+- en kasse
+- en bro
+- en borger
+- en dronning
+- en medicin
+- en natur
+- en smerte
+- en himmel
+- et tilbud
+- et mørke
+- en fordel
+- en træning
+- en retning
+- en størrelse
+- en nød
+- et bjerg
+- et blad
+- en træner
+- en brand
+- et bryllup
+- et gulv
+- en ild
+- et bryst
+- en medarbejder
+- en radio
+- en væg
+- en begyndelse
+- en bold
+- en journalist
+- en pause
+- en afstand
+- en ejer
+- en præst
+- et ur
+- en forfatter
+- en ulykke
+- en flod
+- en vare
+- en karakter
+- en koncert
+- et hjørne
+- en kilometer
+- et miljø
+- en slutning
+- en skål
+- en gård
+- en trafik
+- en betjent
+- en tyv
+- en kunstner
+- en hovedstad
+- en regning
+- en landsby
+- en hud
+- en rose
+- en vinder
+- en konto
+- en prinsesse
+- en prins
+- en sygeplejerske
+- et knæ
+- et humør
+- et smil
+- en dato
+- en skuespiller
+- et kys
+- et teater
+- et eventyr
+- en olie
+- en skærm
+- en tradition
+- et maleri
+- en etage
+- en udstilling
+- en skulder
+- en løn
+- en fætter
+- en måne
+- en pille
+- en abe
+- en håndbold
+- et kvarter
+- en bjørn
+- et centrum
+- en kælder
+- et flag
+- et gymnasium
+- en lomme
+- en lastbil
+- en pose
+- en fabrik
+- et kilo
+- en kyst
+- et sand
+- en vært
+- en å
+- en slange
+- en sky
+- en ulv
+- et ophold
+- en chauffør
+- en passager
+- et metal
+- et bad
+- et loft
+- en motorvej
+- en eksamen
+- en sundhed
+- en nakke
+- et græs
+- et fag
+- en opskrift
+- en kalender
+- en kok
+- en ambulance
+- et legetøj
+- et spejl
+- en bi
+- et lån
+- en matematik
+- et sølv
+- en forsikring
+- et landskab
+- en læbe
+- en benzin
+- en mønt
+- en mus
+- en uniform
+- en knap
+- et teenager
+- en kuffert
+- en elevator
+- en liter
+- en tunge
+- et værksted
+- et kørekort
+- en hovedpine
+- en kanin
+- en tiger
+- en turist
+- et måltid
+- en tå
+- en løve
+- et køleskab
+- et affald
+- en dukke
+- en ansøgning
+- en motorcykel
+- en invitation
+- en seddel
+- et telt
+- en udgift
+- en nevø
+- en ovn
+- en pølse
+- en sekretær
+- en skuffe
+- en ingeniør
+- en guitar
+- en tvilling
+- en garage
+- en tandlæge
+- et jakkesæt
+- en kusine
+- en storm
+- en pande
+- en musiker
+- en feber
+- en dessert
+- en trappe
+- et støv
+- en handske
+- en pude
+- en hylde
+- en husleje
+- en bagage
+- et kreditkort
+- et gram
+- en udlænding
+- en elefant
+- et håndklæde
+- en brille
+- en vask
+- en haj
+- en tavle
+- en kind
+- en parkeringsplads
+- en sodavand
+- en dåse
+- en flue
+- en høne
+- en bacon
+- en landmand
+- en halskæde
+- en tjener
+- et klaver
+- en sanger
+- en plante
+- en ged
+- en ordbog
+- en hval
+- en honning
+- en ægtemand
+- et bælte
+- en fritid
+- et torv
+- en motion
+- en sommerfugl
+- et slips
+- et undertøj
+- en hjort
+- en hobby
+- en edderkop
+- en færge
+- et nytår
+- en håndværker
+- en bøf
+- et lyn
+- en fryser
+- en ski
+- et nabolag
+- en juleaften
+- et gardin
+- en niece
+- en ulempe
+- en kvittering
+- en sæbe
+- en tåge
+- en vits
+- en hane
+- et mel
+- en majs
+- en biologi
+- en julegave
+- en latter
+- en årstid
+- en gryde
+- en frisør
+- en influenza
+- en legeplads
+- en tegnebog
+- en albue
+- en citron
+- en brandmand
+- en mekaniker
+- en skraldespand
+- en plastik
+- et brusebad
+- en udflugt
+- en recept
+- en dyne
+- et lagen
+- en reje
+- en adgangskode
+- en slagter
+- en jordbær
+- et øjenbryn
+- en hage
+- et juletræ
+- en laks
+- en svane
+- en pære
+- et skæg
+- et fortov
+- et krydderi
+- en fjernbetjening
+- en lejer
+- et indkøbscenter
+- en sauce
+- en skinke
+- en svigermor
+- en kakao
+- en torden
+- en violin
+- en ært
+- jeans (plural)
+- en nytårsaften
+- en saks
+- et hvidløg
+- et bageri
+- en pensionist
+- en svømmehal
+- et komfur
+- en bønne
+- en drue
+- en svigerfar
+- en tandbørste
+- en kiosk
+- en tømrer
+- en elektriker
+- et værtshus
+- en altan
+- en myg
+- en peber
+- en yoghurt
+- en fløde
+- et toiletpapir
+- en geografi
+- en forkølelse
+- en bager
+- en perron
+- en cykelsti
+- et blåbær
+- et syltetøj
+- en shampoo
+- en tandpasta
+- en myre
+- en marmelade
+- en vandmelon
+- en sandal
+- en benzintank
+- en støvsuger
+- et hindbær
+- en vaskemaskine
+- en nødudgang
+- et lyskryds
+- en opvaskemaskine
+- en champignon
+- et halstørklæde
+- en gær
+- en vante
+- et stoppested
+- et strygejern
+- et hakkekød
+- en stikkontakt
+- en hoste
+- et viskelæder
+- en leverpostej
+- et knus
+- en tennis
+- en voksen
+
+### A2 Verbs (151)
+
+- holde
+- mene
+- prøve
+- undskylde
+- nå
+- dø
+- føle
+- kalde
+- bede
+- passe
+- klare
+- vinde
+- vælge
+- falde
+- behøve
+- handle
+- stoppe
+- ændre
+- flytte
+- søge
+- forsøge
+- samle
+- trække
+- fortsætte
+- forlade
+- kede
+- tabe
+- lede
+- bryde
+- bygge
+- takke
+- tjekke
+- røre
+- rette
+- hænge
+- savne
+- bære
+- fyre
+- forklare
+- brænde
+- gemme
+- tjene
+- stjæle
+- føde
+- dele
+- forvente
+- modtage
+- lyve
+- styre
+- skifte
+- ryge
+- kaste
+- ansætte
+- mærke
+- glæde
+- beslutte
+- vågne
+- opleve
+- gifte
+- skære
+- planlægge
+- skynde
+- hoppe
+- invitere
+- interessere
+- undgå
+- behandle
+- overraske
+- dreje
+- beskrive
+- blande
+- pakke
+- slukke
+- låne
+- græde
+- spænde
+- træne
+- lugte
+- råbe
+- spare
+- grine
+- ankomme
+- tænde
+- fejre
+- male
+- kysse
+- vække
+- foreslå
+- gribe
+- anbefale
+- smadre
+- tilgive
+- rydde
+- hilse
+- diskutere
+- gentage
+- plante
+- bytte
+- aflevere
+- le
+- leje
+- tælle
+- lande
+- skubbe
+- smile
+- oversætte
+- hvile
+- løfte
+- undervise
+- øve
+- rense
+- uddanne
+- underskrive
+- aflyse
+- bage
+- krydse
+- fryse
+- feste
+- koge
+- kramme
+- stege
+- dufte
+- tørre
+- sy
+- parkere
+- reparere
+- anmelde
+- vandre
+- stave
+- bade
+- hælde
+- fiske
+- downloade
+- svede
+- skåle
+- barbere
+- fotografere
+- chatte
+- hoste
+- klikke
+- overnatte
+- plukke
+- printe
+- ansøge
+- ro
+- strikke
+- nyse
+- støvsuge
+- skændes
+- mødes
+- ske
+
+### A2 Adjectives (121)
+
+- sidst
+- klar
+- sen
+- fin
+- sikker
+- sjov
+- tidlig
+- forskellig
+- fantastisk
+- fri
+- flot
+- bange
+- mulig
+- særlig
+- hård
+- perfekt
+- kær
+- nær
+- personlig
+- offentlig
+- ærlig
+- almindelig
+- dyb
+- farlig
+- social
+- speciel
+- amerikansk
+- stille
+- tør
+- heldig
+- privat
+- interessant
+- stolt
+- nødvendig
+- sur
+- ekstra
+- skøn
+- international
+- mærkelig
+- dygtig
+- umulig
+- forsigtig
+- aktiv
+- lykkelig
+- frisk
+- populær
+- normal
+- lys
+- moderne
+- forfærdelig
+- enkel
+- gravid
+- mørk
+- bred
+- tung
+- nervøs
+- kedelig
+- europæisk
+- fjern
+- sund
+- daglig
+- alvorlig
+- russisk
+- berømt
+- vred
+- blød
+- skarp
+- ledig
+- kinesisk
+- italiensk
+- flad
+- modig
+- praktisk
+- ensom
+- våd
+- nysgerrig
+- japansk
+- græsk
+- elektronisk
+- kompliceret
+- tyrkisk
+- nordlig
+- sydlig
+- rå
+- arabisk
+- smal
+- optaget
+- bitter
+- kølig
+- høflig
+- doven
+- polsk
+- tålmodig
+- genert
+- munter
+- hollandsk
+- rådden
+- finsk
+- salt
+- islandsk
+- uhøflig
+- rund
+- usund
+- firkantet
+- ugift
+- spids
+- solrig
+- vegetarisk
+- ældre
+- spændende
+- ens
+- jaloux
+- skilt
+- forelsket
+- regnfuld
+- blæsende
+- gratis
+- næst
+- gammeldags
+- stegt
+- kogt
+
+### A2 Other words (106)
+
+- nok
+- tilbage
+- end
+- siden
+- væk
+- hver
+- vel
+- endnu
+- dog
+- derfor
+- ellers
+- altså
+- allerede
+- omkring
+- snart
+- gennem
+- begge
+- både
+- næsten
+- engang
+- indtil
+- hinanden
+- rundt
+- igennem
+- tit
+- forbi
+- nogensinde
+- hellere
+- især
+- selvom
+- helst
+- desværre
+- indenfor
+- udenfor
+- enhver
+- derefter
+- tidligere
+- nemlig
+- straks
+- enten
+- hallo
+- derude
+- ganske
+- dengang
+- overfor
+- hverken
+- bagefter
+- overalt
+- herinde
+- per
+- heldigvis
+- cirka
+- simpelthen
+- plus
+- derovre
+- ovenpå
+- langs
+- derhjemme
+- fjerde
+- godaften
+- bagved
+- herovre
+- femte
+- nedenunder
+- halvanden
+- udendørs
+- sjette
+- syvende
+- indendørs
+- minus
+- velbekomme
+- niende
+- ottende
+- tiende
+- i forgårs
+- i overmorgen
+- i nat
+- sjældent
+- stadig
+- først
+- senere
+- pludselig
+- imens
+- mens
+- al
+- selvfølgelig
+- faktisk
+- helt
+- sådan
+- alene
+- hvilket
+- nogenlunde
+- ingen steder
+- et eller andet
+- skål
+- på gensyn
+- million
+- hvem som helst
+- ved siden af
+- på grund af
+- ligesom
+- som om
+- så snart
+- direkte
+- egentlig
+- virkelig
+
+## B1 Intermediate
+
+### B1 Nouns (756)
+
+- en gang
+- en tak
+- et folk
+- en helt
+- en brug
+- en måde
+- en gud
+- et par
+- en sag
+- en tale
+- en person
+- en masse
+- en død
+- et stop
+- et valg
+- en orden
+- et forhold
+- et løb
+- en chance
+- en rest
+- en krig
+- en række
+- et medlem
+- en forbindelse
+- en form
+- et helvede
+- et tal
+- en regering
+- et fald
+- en klub
+- en sæson
+- et fængsel
+- en dollar
+- en stemme
+- en sikkerhed
+- et resultat
+- et tidspunkt
+- et sæt
+- et system
+- en præsident
+- et angreb
+- et antal
+- en kraft
+- en lyst
+- en start
+- et spor
+- en kaptajn
+- et selskab
+- en tjeneste
+- en dansker
+- en udvikling
+- et stof
+- en top
+- en lykke
+- en kontakt
+- en agent
+- en video
+- et tilfælde
+- et ønske
+- en stat
+- et samfund
+- et slut
+- et træk
+- en fred
+- en spiller
+- en situation
+- et offer
+- et samarbejde
+- en skade
+- et parti
+- et projekt
+- et fedt
+- et mord
+- en el
+- en ordre
+- en model
+- en idiot
+- en periode
+- en pistol
+- en stil
+- en stand
+- en david
+- en kontrol
+- en hær
+- et forsøg
+- en beslutning
+- en rolle
+- en magt
+- en lyd
+- en hjerne
+- en bane
+- en styrke
+- en interesse
+- en dommer
+- et forslag
+- en løsning
+- en baggrund
+- en fjende
+- en forretning
+- en information
+- en oplysning
+- en smule
+- en adgang
+- et bevis
+- en afdeling
+- en tvivl
+- en liste
+- et hul
+- et niveau
+- en virkelighed
+- en vagt
+- en formand
+- et krav
+- en fare
+- en enhed
+- et medium
+- en samtale
+- en politik
+- en morder
+- et lig
+- en mangel
+- en general
+- en betydning
+- et afsnit
+- et fokus
+- en ro
+- et team
+- en økonomi
+- en politiker
+- en sejr
+- en fart
+- en mester
+- en prøve
+- en succes
+- et formål
+- en værdi
+- en stilling
+- et point
+- et mærke
+- en snak
+- et tegn
+- en ære
+- et håb
+- en direktør
+- en respekt
+- en undersøgelse
+- en maskine
+- en sjæl
+- en nærhed
+- en kultur
+- en indsats
+- et slag
+- en halvdel
+- et data
+- en post
+- en linje
+- en energi
+- en årsag
+- en evne
+- en hemmelighed
+- et behov
+- en støtte
+- en partner
+- en søvn
+- et salg
+- et net
+- en drink
+- en scene
+- en tro
+- en region
+- en mission
+- et skud
+- en doktor
+- en forening
+- en organisation
+- en procent
+- en grav
+- en operation
+- en rapport
+- et produkt
+- en glæde
+- en ledelse
+- en frihed
+- en konkurrence
+- et minde
+- en risiko
+- en oberst
+- en profil
+- en omgang
+- et udtryk
+- et emne
+- en rod
+- en handling
+- et ægteskab
+- en motor
+- en fornøjelse
+- et værk
+- en erfaring
+- en behandling
+- en professor
+- en bombe
+- en opmærksomhed
+- en forskning
+- en kunst
+- en kontrakt
+- en art
+- en udgave
+- en kugle
+- en frue
+- et bud
+- en myndighed
+- en ed
+- et vidne
+- en bund
+- en mængde
+- en oplevelse
+- en effekt
+- en bevægelse
+- et materiale
+- en tilladelse
+- et skridt
+- en detalje
+- en position
+- en fortid
+- en kilde
+- en metode
+- en ejendom
+- en produktion
+- et signal
+- en karriere
+- en ramme
+- en skæbne
+- en ændring
+- en frygt
+- en handel
+- et tab
+- et køb
+- et center
+- et bånd
+- en amerikaner
+- et punkt
+- en vilje
+- en trussel
+- en version
+- en højde
+- en overraskelse
+- en vækst
+- en borgmester
+- et sår
+- et rygte
+- en konsekvens
+- en teori
+- en tekst
+- en vogn
+- en stakkel
+- en sammenhæng
+- en aktivitet
+- et mod
+- en udfordring
+- et album
+- et pres
+- en tilstand
+- en bestyrelse
+- en tillid
+- en lejr
+- en service
+- en kanal
+- en forsker
+- en bolig
+- en ånd
+- en planet
+- en runde
+- en kammerat
+- en ekspert
+- en leg
+- en kvalitet
+- et forsvar
+- en forklaring
+- en beskrivelse
+- et middel
+- et design
+- et selvmord
+- en befolkning
+- en pointe
+- en minister
+- et folketing
+- en single
+- en titel
+- en viden
+- en generation
+- en sal
+- en dom
+- en dans
+- et netværk
+- en port
+- et felt
+- et interview
+- en strøm
+- en udsigt
+- et foto
+- et indhold
+- en debat
+- et uheld
+- en engel
+- en celle
+- et anlæg
+- en bakke
+- et talent
+- en jagt
+- en undskyldning
+- en undervisning
+- en analyse
+- en plade
+- en teknologi
+- en samling
+- en holdning
+- en stopper
+- et udland
+- et landbrug
+- en funktion
+- en optagelse
+- et stik
+- en mur
+- et udstyr
+- en proces
+- en kritik
+- et led
+- et opkald
+- en finale
+- et univers
+- en major
+- en pakke
+- en status
+- et begreb
+- et hensyn
+- en vægt
+- en rettighed
+- en skygge
+- en morte
+- en transport
+- en midte
+- et århundrede
+- en kant
+- en indflydelse
+- en ride
+- et væsen
+- en bar
+- en hustru
+- en standard
+- en forbrydelse
+- et sind
+- et brud
+- en varme
+- en kommentar
+- et rige
+- et fællesskab
+- en kandidat
+- en overflade
+- et band
+- en anmeldelse
+- et alternativ
+- et publikum
+- en modstander
+- en anledning
+- en beskyttelse
+- en begivenhed
+- en klient
+- en reaktion
+- en fil
+- en pilot
+- en heks
+- en presse
+- en kurs
+- en pligt
+- en jøde
+- en rute
+- en roman
+- et fund
+- et kors
+- et slot
+- et element
+- en bruger
+- et tryk
+- en stress
+- en liga
+- en tegning
+- en længde
+- en mølle
+- en flok
+- en afslutning
+- en deltager
+- en havn
+- en kopi
+- et grundlag
+- en reklame
+- et indlæg
+- et blik
+- en dæmon
+- et dæk
+- et køn
+- en figur
+- en begravelse
+- et dna
+- en alarm
+- en placering
+- en mail
+- en fange
+- en app
+- en kommunikation
+- et princip
+- en ballade
+- et laboratorium
+- en mode
+- en kampagne
+- en gæld
+- en videnskab
+- en check
+- et college
+- et udgangspunkt
+- en stige
+- et dokument
+- et flertal
+- et studie
+- et forbund
+- en pizza
+- en djævel
+- en alvor
+- en temperatur
+- en episode
+- en omstændighed
+- en teknik
+- et trick
+- et sygehus
+- et tema
+- en fortælling
+- en russer
+- en konflikt
+- en angriber
+- en tysker
+- en fantasi
+- en part
+- et klima
+- en vold
+- en institution
+- en oversættelse
+- en aktie
+- et spøgelse
+- en forandring
+- en forestilling
+- en smag
+- en virus
+- en religion
+- en maske
+- et studium
+- et grin
+- et lager
+- et løfte
+- en base
+- en diskussion
+- en praksis
+- en race
+- en officer
+- en forstand
+- en fornemmelse
+- et udvalg
+- en bøn
+- en nation
+- en egn
+- en rock
+- en tråd
+- en køber
+- en anelse
+- en festival
+- en identitet
+- en advarsel
+- en tone
+- et symbol
+- en broder
+- en drift
+- en kø
+- en boss
+- en beboer
+- en flygtning
+- en kategori
+- en favorit
+- en robot
+- en knogle
+- et døgn
+- en spænding
+- et batteri
+- et motiv
+- et initiativ
+- et erhverv
+- en affære
+- en tunnel
+- en hastighed
+- et ar
+- en sorg
+- et udseende
+- en hændelse
+- en assistent
+- en betingelse
+- et drab
+- en pension
+- en helikopter
+- en moder
+- en bande
+- en andel
+- en senator
+- et mareridt
+- en skønhed
+- en retssag
+- en kræft
+- et overskud
+- et indtryk
+- en fødsel
+- en nåde
+- et budskab
+- et barnebarn
+- en dialog
+- en branche
+- en anvendelse
+- et skift
+- en modstand
+- en flugt
+- et tårn
+- et lag
+- en stemning
+- en arbejdsplads
+- en dækning
+- en genstand
+- en krise
+- en hule
+- en læser
+- en inspiration
+- en anklager
+- en udgang
+- en rotte
+- et overblik
+- en terrorist
+- en egenskab
+- en bekymring
+- en hov
+- et stadion
+- en alkohol
+- en blanding
+- et venskab
+- et digt
+- et køretøj
+- en medalje
+- en rekord
+- en retfærdighed
+- et symptom
+- et magasin
+- en bolle
+- et byggeri
+- en kriger
+- en formue
+- et frø
+- en vinge
+- et kapitel
+- en deltagelse
+- et nederlag
+- en bølge
+- en vinkel
+- en fond
+- en besætning
+- en forhandling
+- en sætning
+- et demokrati
+- en hukommelse
+- et areal
+- en legende
+- en lidelse
+- en kommando
+- en statsminister
+- en spids
+- en afgang
+- en industri
+- en hytte
+- en udtalelse
+- en undtagelse
+- et sæde
+- et militær
+- en lovgivning
+- en åbning
+- en indgang
+- en statistik
+- en kejser
+- en bøde
+- et citat
+- en eksplosion
+- et bal
+- en hverdag
+- en virkning
+- et trin
+- et personale
+- en villa
+- en konference
+- et hjul
+- en forside
+- et beløb
+- en samvittighed
+- en efterforskning
+- en muslim
+- et mesterskab
+- et mirakel
+- et arrangement
+- et gæt
+- en struktur
+- et værktøj
+- et mønster
+- en øvelse
+- en hævn
+- et uhyre
+- en bibel
+- et budget
+- en trop
+- en repræsentant
+- et omfang
+- en strategi
+- en sti
+- en opførsel
+- en betaling
+- et perspektiv
+- en røg
+- en turnering
+- en stigning
+- en ridder
+- en investering
+- en ondskab
+- en erstatning
+- en forståelse
+- en forventning
+- en katastrofe
+- en opfattelse
+- et syn
+- et årti
+- en lås
+- en folkeskole
+- en julemand
+- en fornuft
+- en cigaret
+- et fort
+- en redder
+- et indbrud
+- en modsætning
+- et lokale
+- et drama
+- en arbejder
+- en champagne
+- en straf
+- en faktor
+- et pund
+- en sektor
+- en kombination
+- en boks
+- en balance
+- et vilkår
+- en rytter
+- en personlighed
+- en spion
+- et røveri
+- en arena
+- en fejltagelse
+- en fotograf
+- en kæde
+- en meddelelse
+- en chip
+- en hensigt
+- en kommission
+- en jæger
+- et eksperiment
+- en bonde
+- en verdenskrig
+- et kryds
+- en relation
+- en fase
+- et gidsel
+- en note
+- en overvågning
+- en ressource
+- en manager
+- en whisky
+- et fingeraftryk
+- en zone
+- en skive
+- en diamant
+- en præmie
+- et landshold
+- en myte
+- en tatovering
+- en vurdering
+- en kerne
+- et gevær
+- en flåde
+- en lillebror
+- en pool
+- en ørken
+- et institut
+- et bind
+- en platform
+- en tåre
+- en æde
+- et bogstav
+- en skilsmisse
+- en cirkel
+- en mistanke
+- en info
+- en mobiltelefon
+- en lugt
+- en union
+- en rådighed
+- en sans
+- et chok
+- et fremskridt
+- en evighed
+- en kommissær
+- en blok
+- en instruktør
+- en administration
+- en golf
+- en journal
+- en forbandelse
+- et kor
+- et smykke
+- en vision
+- en adfærd
+- en producent
+- en menneskehed
+- en klinik
+- et bidrag
+- en sælger
+- et koncept
+- et foredrag
+- en hvile
+- en tendens
+- en humor
+- en afgørelse
+- en knibe
+- et portræt
+- et privatliv
+- en offentlighed
+- en svaghed
+- et objekt
+- en database
+- et tempel
+- en ambassadør
+- en omgivelse
+- et organ
+- et regnskab
+- en kongres
+- et hegn
+- et klap
+- en kiste
+- en kriminalitet
+
+### B1 Verbs (462)
+
+- lade
+- føre
+- slå
+- dræbe
+- leve
+- betyde
+- følge
+- virke
+- skyde
+- lyde
+- ende
+- skabe
+- redde
+- ligne
+- love
+- vende
+- slette
+- slippe
+- ødelægge
+- forsvinde
+- smide
+- ramme
+- kæmpe
+- fange
+- tie
+- live
+- beskytte
+- kræve
+- mangle
+- foregå
+- gide
+- bekymre
+- beklage
+- nævne
+- sørge
+- stole
+- dække
+- nøde
+- skylde
+- vokse
+- fjerne
+- fylde
+- sikre
+- ane
+- overleve
+- opdage
+- udvikle
+- stikke
+- undersøge
+- gælde
+- efterlade
+- nyde
+- fungere
+- deltage
+- bestå
+- bide
+- fortjene
+- anvende
+- skaffe
+- skræmme
+- løse
+- eje
+- støtte
+- overveje
+- pleje
+- tvinge
+- udføre
+- tilbyde
+- teste
+- danne
+- springe
+- begå
+- droppe
+- stige
+- melde
+- forestille
+- flygte
+- indeholde
+- opføre
+- beholde
+- ordne
+- skamme
+- myrde
+- skjule
+- træde
+- minde
+- bestemme
+- dukke
+- levere
+- optage
+- bevise
+- byde
+- præsentere
+- trænge
+- tillade
+- bevæge
+- fatte
+- tilhøre
+- true
+- drive
+- skille
+- øge
+- afsløre
+- acceptere
+- afslutte
+- smutte
+- skade
+- dømme
+- foretage
+- opnå
+- afgøre
+- spilde
+- overtage
+- trykke
+- imponere
+- eksistere
+- date
+- omfatte
+- frygte
+- anholde
+- bekræfte
+- klæde
+- skride
+- forsvare
+- knuse
+- binde
+- indgå
+- udgive
+- udsætte
+- stemme
+- narre
+- lække
+- drømme
+- nægte
+- basere
+- vride
+- gætte
+- forelske
+- træffe
+- foretrække
+- benytte
+- forberede
+- gennemføre
+- låse
+- betjene
+- påvirke
+- rive
+- standse
+- score
+- gengælde
+- udnytte
+- placere
+- kontakte
+- røve
+- rykke
+- presse
+- forhindre
+- banke
+- bemærke
+- involvere
+- udvælge
+- sværge
+- begrave
+- overbevise
+- indse
+- indrømme
+- klippe
+- kontrollere
+- straffe
+- sejle
+- hygge
+- brække
+- producere
+- fokusere
+- mistænke
+- snyde
+- advare
+- oprette
+- afholde
+- fejle
+- opgive
+- afvise
+- sprede
+- vare
+- godkende
+- begrænse
+- udgøre
+- bevare
+- angribe
+- opstå
+- såre
+- jage
+- arrangere
+- betragte
+- gennemgå
+- nærme
+- liste
+- svigte
+- afbryde
+- forstyrre
+- overstå
+- inspirere
+- forbinde
+- skuffe
+- forblive
+- dyrke
+- ryste
+- genkende
+- forandre
+- sigte
+- identificere
+- rulle
+- servere
+- flyde
+- sænke
+- repræsentere
+- hæve
+- risikere
+- skrige
+- håndtere
+- udvide
+- irritere
+- forvirre
+- sammenligne
+- tvivle
+- etablere
+- fortryde
+- hive
+- samarbejde
+- tilføje
+- fremstille
+- forbedre
+- sprænge
+- linke
+- bidrage
+- designe
+- vurdere
+- blæse
+- tilbringe
+- befinde
+- sparke
+- indføre
+- opdatere
+- respektere
+- rumme
+- påstå
+- oplyse
+- indtage
+- måle
+- angå
+- pege
+- garantere
+- anerkende
+- undre
+- tiltrække
+- overføre
+- putte
+- antage
+- erstatte
+- støde
+- anklage
+- rapportere
+- arve
+- skrue
+- reagere
+- udtale
+- havne
+- udfordre
+- anse
+- filme
+- besætte
+- hyre
+- google
+- jagte
+- satse
+- varme
+- knække
+- passere
+- styrke
+- koncentrere
+- forhandle
+- knytte
+- udtrykke
+- bekæmpe
+- forårsage
+- optræde
+- reducere
+- overvåge
+- ignorere
+- forsinke
+- smitte
+- registrere
+- styrte
+- offentliggøre
+- arrestere
+- medføre
+- udsende
+- adskille
+- erklære
+- lokke
+- drukne
+- stinke
+- opfinde
+- indlede
+- udelukke
+- opfylde
+- indsætte
+- rose
+- forfølge
+- meddele
+- forlove
+- forvandle
+- lette
+- angive
+- tyde
+- vælte
+- fremme
+- definere
+- klage
+- formode
+- genere
+- udstyre
+- besejre
+- overfalde
+- medvirke
+- tippe
+- afhænge
+- præge
+- befri
+- værdsætte
+- besvare
+- lyse
+- bortse
+- udpege
+- indstille
+- storme
+- tiltale
+- beregne
+- udløse
+- glide
+- vedtage
+- overgive
+- beskæftige
+- vænne
+- eksplodere
+- veje
+- operere
+- indlægge
+- gavne
+- omtale
+- snuppe
+- tilkalde
+- slæbe
+- tilpasse
+- blokere
+- opfordre
+- opfatte
+- forlænge
+- svinge
+- bøje
+- snige
+- overlade
+- vove
+- investere
+- forråde
+- hævde
+- kvalificere
+- matche
+- anbringe
+- vedrøre
+- variere
+- rage
+- bløde
+- aftale
+- markere
+- aktivere
+- slikke
+- forbyde
+- indsamle
+- opbygge
+- smøre
+- udvise
+- overtale
+- tiltage
+- strække
+- grundlægge
+- smelte
+- forlange
+- insistere
+- ydmyge
+- kravle
+- ofre
+- overordne
+- organisere
+- råde
+- tildele
+- tømme
+- overse
+- løslade
+- vedkomme
+- nedlægge
+- fordele
+- inkludere
+- plage
+- rase
+- panikke
+- fascinere
+- hævne
+- formå
+- antyde
+- sprøjte
+- henvise
+- isolere
+- forekomme
+- vædde
+- synke
+- lufte
+- hugge
+- forholde
+- dominere
+- udkomme
+- beordre
+- bakke
+- informere
+- omgive
+- nedsætte
+- undslippe
+- sejre
+- overgå
+- æde
+- efterfølge
+- kvæle
+- yde
+- vidne
+- forsikre
+- spekulere
+- glo
+- kombinere
+- erkende
+- notere
+- bekende
+- shoppe
+- kidnappe
+- forene
+- stirre
+- analysere
+- finansiere
+- udlevere
+- afgive
+- introducere
+- helbrede
+- blinke
+- sladre
+- underholde
+- fornemme
+- drille
+- udfylde
+- opsøge
+- påbegynde
+- indrette
+- suge
+- tilstå
+
+### B1 Adjectives (224)
+
+- død
+- egen
+- eneste
+- tæt
+- ond
+- fast
+- gal
+- sand
+- vis
+- præcis
+- vild
+- kendt
+- utrolig
+- politisk
+- fed
+- rar
+- bestemt
+- enig
+- lokal
+- øvrig
+- underlig
+- økonomisk
+- slem
+- sej
+- skør
+- seriøs
+- voksen
+- ægte
+- ret
+- smart
+- hemmelig
+- fuldstændig
+- sjælden
+- bar
+- generel
+- positiv
+- total
+- professionel
+- ordentlig
+- teknisk
+- typisk
+- løs
+- falsk
+- evig
+- korrekt
+- åbenbar
+- absolut
+- naturlig
+- sindssyg
+- digital
+- vanvittig
+- mobil
+- klassisk
+- kraftig
+- frivillig
+- national
+- primær
+- tilfreds
+- tydelig
+- simpel
+- dobbelt
+- fysisk
+- central
+- uskyldig
+- enorm
+- vidunderlig
+- historisk
+- årlig
+- menneskelig
+- oprindelig
+- hellig
+- ansvarlig
+- ulovlig
+- indre
+- kvindelig
+- nøgen
+- skyldig
+- væsentlig
+- konstant
+- rimelig
+- såkaldt
+- voldsom
+- blind
+- parat
+- negativ
+- kristen
+- latterlig
+- frygtelig
+- reel
+- nylig
+- ukendt
+- global
+- selvstændig
+- udenlandsk
+- effektiv
+- morsom
+- afhængig
+- nordisk
+- britisk
+- traditionel
+- original
+- usædvanlig
+- ringe
+- kritisk
+- elendig
+- seksuel
+- herlig
+- umiddelbar
+- magisk
+- sædvanlig
+- fræk
+- ligegyldig
+- kriminel
+- genial
+- tilfældig
+- ekstrem
+- officiel
+- brugt
+- nøjagtig
+- glædelig
+- midlertidig
+- romantisk
+- unik
+- tilgængelig
+- fornuftig
+- vanskelig
+- bekendt
+- mild
+- markant
+- forbudt
+- skæv
+- konservativ
+- pinlig
+- relativ
+- gylden
+- uafhængig
+- villig
+- medicinsk
+- mystisk
+- religiøs
+- betydelig
+- lovlig
+- relevant
+- videnskabelig
+- uhyggelig
+- modsat
+- stram
+- desperat
+- aktuel
+- opmærksom
+- civil
+- delvis
+- demokratisk
+- elektrisk
+- juridisk
+- konkret
+- grundig
+- rigelig
+- mægtig
+- intern
+- værdifuld
+- stabil
+- udmærket
+- specifik
+- adskillig
+- vågen
+- køn
+- vestlig
+- omvendt
+- urolig
+- kulturel
+- faglig
+- kommunal
+- tryg
+- kreativ
+- komplet
+- grov
+- liberal
+- fremtidig
+- psykisk
+- massiv
+- kongelig
+- ubehagelig
+- radikal
+- mental
+- sandsynlig
+- uheldig
+- solid
+- beskeden
+- tilstrækkelig
+- kunstig
+- utro
+- usikker
+- anonym
+- intelligent
+- ærgerlig
+- kemisk
+- mandlig
+- voldelig
+- permanent
+- automatisk
+- følsom
+- taknemmelig
+- alternativ
+- spændt
+- dødelig
+- etnisk
+- uenig
+- muslimsk
+- bevidst
+- ekstern
+- formel
+- kærlig
+- strategisk
+- loyal
+- jødisk
+- øjeblikkelig
+- uendelig
+- usynlig
+- biologisk
+- retfærdig
+- åndssvag
+- økologisk
+- afdød
+
+### B1 Other words (119)
+
+- længe
+- frem
+- hen
+- heller
+- samt
+- blandt
+- imod
+- ad
+- alligevel
+- ihjel
+- herfra
+- via
+- netop
+- uanset
+- desuden
+- ifølge
+- fx
+- dermed
+- overhovedet
+- afsted
+- trods
+- naturligvis
+- herunder
+- endda
+- derinde
+- tja
+- efterhånden
+- udover
+- muligvis
+- medmindre
+- efterfølgende
+- idet
+- derfra
+- vidt
+- nærmest
+- selve
+- derudover
+- henne
+- herefter
+- fremad
+- derhen
+- ovre
+- nå
+- derimod
+- dernede
+- temmelig
+- derind
+- sandsynligvis
+- stadigvæk
+- tydeligvis
+- deroppe
+- eksempelvis
+- tværs
+- forleden
+- herhen
+- hvorfra
+- udelukkende
+- nødvendigvis
+- undtagen
+- snarere
+- hidtil
+- gudskelov
+- hernede
+- just
+- hermed
+- desto
+- undervejs
+- udenom
+- indeni
+- fremover
+- hjemmefra
+- heroppe
+- særdeles
+- sommetider
+- forgæves
+- hvorhen
+- herhjemme
+- nedenfor
+- tilfældigvis
+- inklusive
+- tværtimod
+- opad
+- omtrent
+- indimellem
+- halvvejs
+- tilsammen
+- øv
+- ovenfor
+- på trods af
+- i stedet for
+- i forhold til
+- i løbet af
+- i forbindelse med
+- endelig
+- formentlig
+- åbenbart
+- knap
+- jævnligt
+- for nylig
+- bortset fra
+- for eksempel
+- blandt andet
+- og så videre
+- dvs.
+- med andre ord
+- på forhånd
+- gradvist
+- hurtigst muligt
+- samtidig
+- for det meste
+- som regel
+- trods alt
+- i hvert fald
+- i virkeligheden
+- i gang
+- til stede
+- til rådighed
+- adskillige
+- milliard
+
+## B2 Upper intermediate
+
+### B2 Nouns (1139)
+
+- en inspektør
+- en dagbog
+- en gevinst
+- en nutid
+- et hjemsted
+- et geni
+- en skurk
+- en tilskuer
+- en forstærkning
+- et forum
+- et stål
+- et potentiale
+- en indbygger
+- et hovedkvarter
+- en vane
+- et skrivebord
+- et sommerhus
+- en hvalp
+- en bevidsthed
+- en kirkegård
+- et reb
+- et dødsfald
+- et brændstof
+- en novelle
+- en svensker
+- en alliance
+- en måling
+- en indianer
+- et arkiv
+- et horn
+- en forbryder
+- en betragtning
+- en muskel
+- en afstemning
+- kontanter (plural)
+- en angst
+- en bredde
+- en påstand
+- en cup
+- en greve
+- en palme
+- et amt
+- et argument
+- en ankomst
+- en revolution
+- en protest
+- en lunge
+- en puls
+- en læsning
+- en løgner
+- en tålmodighed
+- en dragt
+- en software
+- en forbedring
+- en plet
+- en tilgang
+- et fænomen
+- en reform
+- en opdatering
+- et event
+- et gennemsnit
+- et ministerium
+- en terapi
+- en tilstedeværelse
+- en aktion
+- en beretning
+- en gerning
+- et insekt
+- en etape
+- et instrument
+- en rådgiver
+- en hammer
+- en bonus
+- en indtægt
+- et logo
+- en sammenligning
+- en klovn
+- en udgivelse
+- et spark
+- en arkitekt
+- et skuespil
+- en gren
+- en flamme
+- et websted
+- et ry
+- et opslag
+- en litteratur
+- en kineser
+- en svamp
+- en viking
+- et sogn
+- en stund
+- en negl
+- et kongerige
+- en psykolog
+- et tempo
+- en last
+- en atmosfære
+- et bureau
+- en sandwich
+- et gerningssted
+- en mikrofon
+- en ubåd
+- en hilsen
+- et rør
+- et forlag
+- en definition
+- en trup
+- en dannelse
+- en rabat
+- en hjelm
+- et møbel
+- en rude
+- en gerningsmand
+- en streg
+- en udvej
+- et gen
+- en pastor
+- et skilt
+- en munk
+- en takt
+- en præstation
+- en domstol
+- en mellemtid
+- en forsyning
+- en overgang
+- en satellit
+- en rækkevidde
+- en nål
+- en ydelse
+- en anbefaling
+- et paradis
+- en underholdning
+- en stilhed
+- en mappe
+- en debut
+- en konkurrent
+- et distrikt
+- en hjemmebane
+- en forsinkelse
+- et mysterium
+- en jungle
+- en plakat
+- en konklusion
+- et fartøj
+- en forbruger
+- et kendskab
+- en ambassade
+- et individ
+- en enke
+- en udsendelse
+- en fremgang
+- et medlemskab
+- en sludder
+- en hal
+- et forbud
+- en klage
+- et helbred
+- en ledning
+- en dal
+- en demonstration
+- en strid
+- et kabel
+- en stribe
+- en omkostning
+- en franskmand
+- en metro
+- en burger
+- en euro
+- en sektion
+- en garanti
+- et format
+- en dagsorden
+- et byråd
+- en afgift
+- et løft
+- et forbrug
+- en procedure
+- en test
+- en tragedie
+- en synder
+- en nerve
+- en bakterie
+- en løber
+- et bål
+- en forberedelse
+- en stolthed
+- en æske
+- et motel
+- et notat
+- en krog
+- en nørd
+- et fotografi
+- en ambition
+- en spøg
+- en udvidelse
+- en investor
+- en skytte
+- en taber
+- en underskrift
+- en lighed
+- en pave
+- en skala
+- et rådhus
+- en klassiker
+- et galleri
+- en frekvens
+- en amatør
+- en forlængelse
+- en beliggenhed
+- en planlægning
+- en dybde
+- en politimand
+- et jubilæum
+- et kredsløb
+- en licens
+- en brik
+- en premiere
+- en misforståelse
+- et testamente
+- et udbrud
+- en opbakning
+- en fisker
+- en omtale
+- et arbejdsmarked
+- et jern
+- et manuskript
+- en konstruktion
+- en styring
+- en fodboldspiller
+- en reference
+- en eksistens
+- et apparat
+- en forræder
+- en ilt
+- et telefonnummer
+- en fødevare
+- et oplæg
+- et tivoli
+- en besiddelse
+- en loyalitet
+- en pandekage
+- en opløsning
+- en beregning
+- en deling
+- et opgør
+- et tyveri
+- en portal
+- en omsætning
+- en kemi
+- et foster
+- en bagside
+- et udsagn
+- en konkurs
+- en rigdom
+- en ødelæggelse
+- en højhed
+- et synspunkt
+- en infektion
+- et mandskab
+- en rektor
+- en taxi
+- en socialdemokrat
+- en indvandrer
+- et mandat
+- en hale
+- en tilhænger
+- en makeup
+- et ritual
+- en zombie
+- en overskrift
+- et parlament
+- en moral
+- en tabel
+- en pirat
+- en kulde
+- en busk
+- en spejder
+- en størstedel
+- et redskab
+- en årgang
+- en match
+- en pil
+- en tegneserie
+- en opdagelse
+- et søm
+- en centimeter
+- et klik
+- en arbejdskraft
+- en timing
+- en omegn
+- en filosofi
+- en ordning
+- en væske
+- en sommerferie
+- en henvisning
+- en anmodning
+- et cirkus
+- en genre
+- en fusion
+- et sigte
+- et varsel
+- en dværg
+- en brite
+- en rutine
+- en intelligens
+- en betegnelse
+- en samler
+- en infrastruktur
+- en vælger
+- et palads
+- en voldtægt
+- en raket
+- en auktion
+- en markedsføring
+- et eksemplar
+- en svend
+- en englænder
+- en dimension
+- en redaktør
+- en elite
+- en kompetence
+- en borgerkrig
+- en menu
+- et gear
+- et vrøvl
+- en kørsel
+- en instruktion
+- en bænk
+- et håndjern
+- en rækkefølge
+- et gennembrud
+- en jernbane
+- en bivirkning
+- en sum
+- en besættelse
+- en annonce
+- en fører
+- en mose
+- et højdepunkt
+- en fjord
+- en pen
+- en forretningsmand
+- en variant
+- en målmand
+- en protokol
+- en begrænsning
+- en efterskole
+- en slægtning
+- et udløb
+- en erklæring
+- en innovation
+- en indkomst
+- en modtagelse
+- en dråbe
+- et kloster
+- en videnskabsmand
+- en drone
+- et plejehjem
+- en disciplin
+- en indstilling
+- en sok
+- et rumvæsen
+- en overvejelse
+- en depression
+- et stød
+- en tilknytning
+- en graviditet
+- et udbud
+- en fagforening
+- en efterspørgsel
+- en højskole
+- en kapacitet
+- en opfyldelse
+- en strækning
+- en moms
+- en enighed
+- en granat
+- en bamse
+- en integration
+- en maling
+- en sandsynlighed
+- et skænderi
+- en statue
+- et jordskælv
+- et erhvervsliv
+- en klan
+- en variation
+- et speciale
+- en generalforsamling
+- et tilsyn
+- en pædagog
+- et aftryk
+- et terræn
+- et aktiv
+- en klo
+- et forløb
+- en gåde
+- en koncentration
+- en bod
+- en bestemmelse
+- et besvær
+- en melodi
+- en diagnose
+- en høring
+- en ballon
+- en forudsætning
+- en anholdelse
+- et indslag
+- en bydel
+- et fundament
+- en ceremoni
+- en redaktion
+- et territorium
+- et link
+- et udfald
+- en stang
+- en facilitet
+- et fravær
+- en realitet
+- en vanskelighed
+- en skandale
+- en psykiater
+- et akademi
+- et protein
+- en hæl
+- et fiskeri
+- en vejledning
+- en arkitektur
+- en anklage
+- et ego
+- en container
+- en facade
+- en rede
+- en yoga
+- en fremstilling
+- en kreds
+- en gangster
+- en belønning
+- en bemærkning
+- en norm
+- en arbejdsgiver
+- en opfordring
+- en byrde
+- en perle
+- en anerkendelse
+- en tredjedel
+- en fiasko
+- en larm
+- en kommunist
+- en opfindelse
+- et anfald
+- en pels
+- en vindmølle
+- en blødning
+- en rente
+- en rytme
+- en røver
+- et senat
+- en admiral
+- en indsigt
+- en undergang
+- en orm
+- et kammer
+- en politibetjent
+- en oversigt
+- en civilisation
+- en idræt
+- et stadium
+- en tortur
+- en uro
+- en omsorg
+- en garde
+- et bagagerum
+- et ark
+- en levetid
+- en hofte
+- en forstyrrelse
+- en terror
+- en trekant
+- en tekniker
+- et væddemål
+- et dagblad
+- et snit
+- en mil
+- et kæledyr
+- en ansættelse
+- en rygsæk
+- en opvarmning
+- en hash
+- en lektion
+- en overlevelse
+- en retur
+- en elektricitet
+- et anker
+- en eksport
+- en frisure
+- en storebror
+- en vicepræsident
+- en destination
+- en indsamling
+- en helhed
+- en detektiv
+- et daggry
+- en invasion
+- en premierminister
+- en taktik
+- en ruin
+- et instinkt
+- en seer
+- en søgning
+- en velsignelse
+- en købmand
+- en stråling
+- en afsked
+- en modtager
+- en koloni
+- en nisse
+- en opera
+- en snack
+- en romer
+- en nyre
+- en vaccine
+- en solnedgang
+- en autoritet
+- en forpligtelse
+- en højesteret
+- en trold
+- en kvalifikation
+- en orlov
+- en krystal
+- en lift
+- en sild
+- en biskop
+- en erindring
+- en reserve
+- en ventetid
+- en atlet
+- en statsborger
+- en beskæftigelse
+- et aspekt
+- et lem
+- et sving
+- et forræderi
+- en sensor
+- et indgreb
+- et bræt
+- en overbevisning
+- en påvirkning
+- en abort
+- en klemme
+- en overtrædelse
+- en lillesøster
+- en oprindelse
+- en prioritet
+- en latin
+- en tryghed
+- en koma
+- en fitness
+- et skred
+- en ørn
+- en nummerplade
+- en embedsmand
+- en sammensætning
+- et orkester
+- et skub
+- en ryger
+- en færdighed
+- en opbygning
+- en tærte
+- en færd
+- en bebyggelse
+- en kapital
+- et handicap
+- en ensomhed
+- en brønd
+- en republik
+- en observation
+- en accent
+- en kompliment
+- en frost
+- en vittighed
+- en harpe
+- en læring
+- en tromme
+- en revisor
+- en landevej
+- en godkendelse
+- et socialdemokrati
+- et nyhedsbrev
+- en illusion
+- en svømning
+- et anliggende
+- et ærinde
+- en karantæne
+- en poker
+- en fløj
+- en gudstjeneste
+- en kro
+- et misbrug
+- et håndtag
+- en ankel
+- en levering
+- et håndværk
+- en åre
+- en psykologi
+- et spring
+- en jura
+- en blodprøve
+- en skrift
+- en fortjeneste
+- en ros
+- en storby
+- en kirurg
+- en knude
+- en generator
+- en patrulje
+- et kriterium
+- en menneskerettighed
+- en tankegang
+- en sømand
+- en logik
+- en tilværelse
+- en lygte
+- underbukser (plural)
+- et oprør
+- et kompromis
+- en jazz
+- et korn
+- en efterretning
+- en natklub
+- en hovedperson
+- et overfald
+- et præg
+- en assistance
+- et glimt
+- et minimum
+- en bedrift
+- en parfume
+- et engagement
+- en værdighed
+- en ekspedition
+- en styrelse
+- et flyselskab
+- en velfærd
+- en formel
+- en usikkerhed
+- en overensstemmelse
+- en fordeling
+- en skuffelse
+- et kup
+- en forvirring
+- en efterretningstjeneste
+- en tilgivelse
+- en selvtillid
+- et skrald
+- en leverandør
+- et vers
+- et håndled
+- et skema
+- en skadestue
+- en komedie
+- en elskerinde
+- en sæk
+- et armbånd
+- en melding
+- en digter
+- en bilulykke
+- en provins
+- en præsentation
+- et rumskib
+- en pokal
+- en oprettelse
+- en patron
+- et hjerteanfald
+- en klode
+- en henrettelse
+- en forurening
+- en konsulent
+- en kur
+- et underskud
+- et patent
+- et låg
+- et tilskud
+- et lovforslag
+- en psykiatri
+- en justitsminister
+- en sikring
+- en redning
+- en lettelse
+- et slagsmål
+- en hovedvej
+- en intention
+- et register
+- en pagt
+- en livstid
+- en reception
+- en replik
+- en stald
+- en komponent
+- en diesel
+- en spand
+- et overhoved
+- et udbytte
+- en central
+- et kodeord
+- et skrig
+- en dokumentar
+- en grotte
+- et skelet
+- en bølle
+- en overførsel
+- en etablering
+- en nødsituation
+- en eg
+- en barnepige
+- en småkage
+- en harddisk
+- en stråle
+- et kompleks
+- en besparelse
+- et mudder
+- et dusin
+- et filter
+- en cigar
+- en baghave
+- et ocean
+- en horisont
+- et badekar
+- en varevogn
+- et sundhedsvæsen
+- en korruption
+- en sympati
+- en livsstil
+- et arbejdsmiljø
+- en trailer
+- en reparation
+- en velgørenhed
+- en turisme
+- en koncern
+- et børnehjem
+- en flyvning
+- et studio
+- en tablet
+- en japaner
+- en tænkning
+- en græker
+- en juan
+- en tidsplan
+- en lektor
+- en børs
+- en bridge
+- en rang
+- en bestilling
+- et mellemrum
+- et beredskab
+- en seværdighed
+- en udskiftning
+- en prototype
+- en tilfældighed
+- en ræv
+- en bartender
+- en sushi
+- en pleje
+- en urt
+- en økologi
+- en middelalder
+- et kemikalie
+- en lidenskab
+- et ærme
+- et forlig
+- en kreativitet
+- et ribben
+- en opgørelse
+- en søjle
+- en poesi
+- en arbejdsløshed
+- en skulptur
+- et vitamin
+- en motivation
+- en ingrediens
+- en sponsor
+- en kidnapning
+- en menighed
+- en fiktion
+- en grundlov
+- en deadline
+- en stamme
+- et vandløb
+- en dinosaur
+- en overlæge
+- et greb
+- en distance
+- et fyrværkeri
+- et skifte
+- en opstilling
+- en kapsel
+- en opførelse
+- et stempel
+- en ærlighed
+- en massage
+- en variabel
+- et spørgsmålstegn
+- en isolation
+- en forfatning
+- et lår
+- en ligestilling
+- en køretur
+- en rygning
+- en grafik
+- en valuta
+- en gudinde
+- en politistation
+- en forsamling
+- et udenrigsministerium
+- et syndrom
+- et krudt
+- en eng
+- en sundhedsstyrelse
+- en fortolkning
+- en demokrat
+- en bugt
+- en indånding
+- et temperament
+- en indretning
+- en tavshed
+- en illustration
+- en økonom
+- et tidsskrift
+- drikkepenge (plural)
+- en kaution
+- en gennemgang
+- en nødvendighed
+- en profit
+- en parade
+- en eftersøgning
+- en beholder
+- en terapeut
+- en begrundelse
+- et bly
+- en rådgivning
+- en kendsgerning
+- en afgrøde
+- en dyrlæge
+- en rædsel
+- en udkant
+- en luge
+- en klud
+- en porto
+- en udenrigsminister
+- et indkøb
+- en traktat
+- en italiener
+- en tilståelse
+- en feedback
+- en halvleg
+- en nationalpark
+- en formular
+- en pung
+- en bille
+- en attitude
+- en forhindring
+- en campus
+- et vandfald
+- en organisme
+- en nydelse
+- en udtale
+- en semifinale
+- en praktik
+- et ydre
+- et bur
+- et tyggegummi
+- en badminton
+- en læbestift
+- et fodspor
+- et broderskab
+- en hare
+- en venlighed
+- en udformning
+- en afhøring
+- en pingvin
+- et mindretal
+- en landsret
+- et justitsministerium
+- en salon
+- en finansiering
+- en trøst
+- en gnist
+- en klinge
+- en dødsstraf
+- en ekskone
+- et udkast
+- en bistand
+- en trend
+- en indledning
+- et herred
+- en opringning
+- en spade
+- en finans
+- en passage
+- et tørklæde
+- et privilegium
+- en diameter
+- en vulkan
+- en pyramide
+- en boksning
+- en manual
+- en begejstring
+- en mursten
+- en tremme
+- en fiber
+- en arbejdstid
+- en tyngdekraft
+- en tømmermand
+- en madlavning
+- en hede
+- et omdømme
+- en udveksling
+- en veteran
+- en introduktion
+- en lodtrækning
+- en håndfuld
+- et ror
+- et forbillede
+- en bagdør
+- en march
+- et comeback
+- et spyd
+- en bæk
+- en komiker
+- en skydning
+- en opposition
+- en kalkun
+- en uenighed
+- en dødsårsag
+- en praktikant
+- en opvækst
+- en anfører
+- en skipper
+- en efterkommer
+- et bestyrelsesmedlem
+- en superhelt
+- en servitrice
+- et gummi
+- et lægemiddel
+- en bremse
+- en valgkamp
+- en kredit
+- en folkekirke
+- en rival
+- en republikaner
+- en varetægt
+- en musical
+- et kontinent
+- politifolk (plural)
+- et interiør
+- et hjemland
+- et rovdyr
+- en slægt
+- en pressemeddelelse
+- en forvaltning
+- en tegnefilm
+- et kollektiv
+- en statsadvokat
+- en håndtering
+- et sammenstød
+- en boble
+- en charme
+- en dominans
+- et image
+- et mineral
+- en madras
+- en ideologi
+- et gebyr
+- et selvforsvar
+- en effektivitet
+- en mobning
+- en rødvin
+- en dokumentation
+- en kvartfinale
+- et bytte
+- en skabelse
+- en evakuering
+- en dyd
+- en terning
+- en næstformand
+- en bedring
+- et gavekort
+- en afhandling
+- en overenskomst
+- en årrække
+- en folkeafstemning
+- en ombygning
+- et panel
+- en pub
+- popcorn (plural)
+- en renovering
+- en lukning
+- en terminal
+- et kunstværk
+- en orkan
+- et afløb
+- en politichef
+- en hyldest
+- en plantage
+- en fæstning
+- en bekæmpelse
+- en varighed
+- en passion
+- et kar
+- en troskab
+- et familiemedlem
+- en hoveddør
+- en ørering
+- en revolver
+- en linse
+- en kommunalbestyrelse
+- en bryllupsdag
+- en potte
+- et slutspil
+- et væv
+- et statsborgerskab
+- en fridag
+- en skik
+- en alkoholiker
+- en farm
+- en astronaut
+- en skildpadde
+- en forstad
+- en flytning
+- en podcast
+- en vedligeholdelse
+- en uafhængighed
+- et kobber
+- en scanning
+- en fremgangsmåde
+- en rengøring
+- en kæbe
+- en kolonne
+- en frustration
+- et kompas
+- en spredning
+- en gåtur
+- en ægtefælle
+- en bryllupsrejse
+- en instruks
+- en bagdel
+- et kapel
+- en menstruation
+- en terrorisme
+- en medlidenhed
+- en kardinal
+- en iværksætter
+- en aflevering
+- en omverden
+- en førsteplads
+- et afbud
+- en registrering
+- en akt
+- et dagslys
+- en obduktion
+- en ejendomsmægler
+- en bilist
+- en tilføjelse
+- en medfølelse
+- en antenne
+- en fordom
+- en trivsel
+- en redegørelse
+- en forebyggelse
+- en indvandring
+- en ytringsfrihed
+- en afhængighed
+- en opdragelse
+- en inflation
+- en barsel
+- et nærvær
+- en ansøger
+- en jobsamtale
+- en bæredygtighed
+- en frist
+- en grammatik
+- en opsigelse
+- en meningsmåling
+- en højtid
+- en erhvervsuddannelse
+- et kosttilskud
+- en opholdstilladelse
+- en klimaforandring
+- en lønmodtager
+- en energikilde
+- et samvær
+- et genbrug
+- en mangfoldighed
+- et indskud
+- en talemåde
+- en samarbejdspartner
+- en helbredelse
+- et ordforråd
+- et depositum
+- et selvværd
+- en velfærdsstat
+- en kulturarv
+- en ernæring
+- et folketingsvalg
+- en praktikplads
+- et boligmarked
+- en kost
+- en retssikkerhed
+- en lejebolig
+- en lejekontrakt
+- et levevilkår
+- et samliv
+- en drivhusgas
+- en overvægt
+- en videreuddannelse
+- et velfærdssamfund
+- en bøjning
+- et spørgeskema
+- en pressefrihed
+- en arv
+- en hygge
+- en arbejdstager
+- en arbejdserfaring
+- en læreplads
+- en studerende
+- et folkestyre
+- en stemmeret
+- en kildekritik
+- et modargument
+- et løsningsforslag
+- en valutakurs
+- en andelsbolig
+- en ejerbolig
+- et fagudtryk
+- en frivillighed
+- en barndom
+- en ungdom
+- en alderdom
+
+### B2 Verbs (418)
+
+- stifte
+- beundre
+- indhente
+- indblande
+- klappe
+- stråle
+- overdrive
+- opretholde
+- bebrejde
+- chokere
+- sluge
+- splitte
+- berolige
+- spytte
+- indkalde
+- udbrede
+- tåle
+- misforstå
+- slagte
+- kopiere
+- omhandle
+- opholde
+- grave
+- fodre
+- opstille
+- udslette
+- sagsøge
+- charmere
+- efterforske
+- tøve
+- forsætte
+- installere
+- kommunikere
+- relatere
+- opkalde
+- benægte
+- opbevare
+- opdrage
+- anlægge
+- note
+- resultere
+- frigive
+- hakke
+- engagere
+- transportere
+- føje
+- udskrive
+- forsyne
+- henrette
+- fuldføre
+- observere
+- fremhæve
+- tilmelde
+- bedrage
+- kritisere
+- fastslå
+- friste
+- spøge
+- fremstå
+- udstille
+- aflægge
+- prioritere
+- udskifte
+- indebære
+- medbringe
+- afsætte
+- uddele
+- misbruge
+- lancere
+- tilslutte
+- anføre
+- klatre
+- kommentere
+- udarbejde
+- anmode
+- skåne
+- pumpe
+- forstærke
+- fremlægge
+- strømme
+- udøve
+- omvende
+- afvente
+- deprimere
+- prikke
+- skylle
+- omgå
+- udrydde
+- undvære
+- fremgå
+- bortføre
+- blomstre
+- tilknytte
+- iværksætte
+- koble
+- slide
+- overholde
+- logge
+- bremse
+- udstede
+- stryge
+- ophæve
+- forgifte
+- dumpe
+- adlyde
+- flirte
+- forudse
+- kendetegne
+- udnævne
+- sammensætte
+- returnere
+- larme
+- høste
+- dæmpe
+- varetage
+- skænke
+- eksperimentere
+- døbe
+- forpligte
+- inddrage
+- montere
+- adoptere
+- tilfredsstille
+- erobre
+- ledsage
+- fastholde
+- pynte
+- manipulere
+- forløbe
+- berøre
+- regere
+- efterlyse
+- bestikke
+- rådgive
+- evakuere
+- interviewe
+- afhøre
+- bukke
+- farve
+- fordømme
+- dykke
+- påtage
+- frustrere
+- modstå
+- gro
+- tilbageholde
+- afløse
+- konstatere
+- overdrage
+- indikere
+- tillægge
+- beskadige
+- beskylde
+- drøfte
+- konkurrere
+- besidde
+- proppe
+- citere
+- opløse
+- svække
+- undlade
+- lure
+- omringe
+- afvikle
+- idømme
+- understrege
+- fornærme
+- dokumentere
+- underrette
+- kurere
+- vige
+- genskabe
+- opdele
+- overvinde
+- krybe
+- stramme
+- vinke
+- fortabe
+- tigge
+- fastsætte
+- betegne
+- afprøve
+- hviske
+- nominere
+- hylde
+- støje
+- udgå
+- hindre
+- bedøve
+- avancere
+- reservere
+- tilintetgøre
+- svæve
+- forhøje
+- udforske
+- færdiggøre
+- smugle
+- distrahere
+- ophidse
+- orke
+- orientere
+- administrere
+- udmatte
+- bore
+- forkæle
+- opklare
+- nedbryde
+- forbløffe
+- udskyde
+- understøtte
+- ophøre
+- forøge
+- opmuntre
+- annoncere
+- krænke
+- forfremme
+- belønne
+- mindske
+- henvende
+- prale
+- klø
+- tolke
+- betro
+- nære
+- undtage
+- uddybe
+- mulde
+- læne
+- rekruttere
+- besvime
+- overtræde
+- skelne
+- unde
+- donere
+- forny
+- provokere
+- afslå
+- motivere
+- puste
+- undervurdere
+- gennemsøge
+- fragte
+- trodse
+- vogte
+- afspejle
+- afskaffe
+- pudse
+- pålægge
+- regulere
+- målrette
+- dedikere
+- riste
+- udbetale
+- bedømme
+- demonstrere
+- frigøre
+- amme
+- specialisere
+- opfange
+- illustrere
+- undertrykke
+- trøste
+- indspille
+- revne
+- sække
+- kollapse
+- forme
+- invadere
+- integrere
+- eftersøge
+- indbygge
+- erhverve
+- folde
+- bevogte
+- sortere
+- fuldende
+- supplere
+- fastlægge
+- afskære
+- justere
+- instruere
+- brygge
+- opgradere
+- forudsige
+- aflede
+- påpege
+- fordoble
+- omdanne
+- inficere
+- genoptage
+- feje
+- fratage
+- protestere
+- foragte
+- formulere
+- opgøre
+- omkomme
+- begejstre
+- udveksle
+- formene
+- forsegle
+- løsne
+- rådne
+- glatte
+- hamre
+- referere
+- stresse
+- skrabe
+- udrette
+- udspringe
+- marchere
+- renovere
+- koordinere
+- vejlede
+- forurolige
+- komplicere
+- fremkalde
+- vrøvle
+- stride
+- konfrontere
+- udbyde
+- generere
+- pensionere
+- bearbejde
+- forklæde
+- fløjte
+- forhøre
+- praktisere
+- indvie
+- stævne
+- fremsætte
+- nikke
+- stræbe
+- overvære
+- overskride
+- forebygge
+- forske
+- forurene
+- konkludere
+- vedligeholde
+- lokalisere
+- tilsætte
+- hjemsøge
+- overvælde
+- påføre
+- pågribe
+- erfare
+- udforme
+- genopbygge
+- genoplive
+- ombestemme
+- fremtræde
+- bosætte
+- genvinde
+- forsørge
+- klemme
+- kassere
+- opfostre
+- gabe
+- værne
+- tygge
+- heppe
+- tæske
+- konstruere
+- tilbede
+- programmere
+- vifte
+- skovle
+- gennemskue
+- agere
+- væve
+- assistere
+- opvokse
+- genoprette
+- argumentere
+- forære
+- spejle
+- suspendere
+- befale
+- eliminere
+- belaste
+- rangere
+- udløbe
+- taste
+- fremføre
+- afgå
+- faste
+- afspille
+- navngive
+- forveksle
+- tilføre
+- medtage
+- anstrenge
+- fængsle
+- beslaglægge
+- berettige
+- afvige
+- frelse
+- sløre
+- præstere
+- massere
+- forudsætte
+- genbruge
+- redegøre
+- opsige
+- tilrettelægge
+- fraråde
+- begrunde
+- skyldes
+- lykkes
+- mislykkes
+- trives
+- findes
+- færdes
+- enes
+- mindes
+- omgås
+- længes
+
+### B2 Adjectives (336)
+
+- elegant
+- fortrolig
+- tosset
+- streng
+- intens
+- rodet
+- moralsk
+- nyttig
+- brutal
+- synlig
+- bæredygtig
+- manuel
+- behagelig
+- dramatisk
+- hjemløs
+- lesbisk
+- vældig
+- borgerlig
+- fredelig
+- pragtfuld
+- tåbelig
+- besværlig
+- foreløbig
+- gennemsnitlig
+- uventet
+- sørgelig
+- tragisk
+- giftig
+- åbenlys
+- ulækker
+- regional
+- værdig
+- potentiel
+- håbløs
+- stiv
+- psykologisk
+- magtfuld
+- sårbar
+- aggressiv
+- blodig
+- ulykkelig
+- kommerciel
+- ivrig
+- forrige
+- enlig
+- fornem
+- violet
+- afrikansk
+- kvik
+- bogstavelig
+- diskret
+- rosa
+- finansiel
+- teoretisk
+- logisk
+- statslig
+- attraktiv
+- kompleks
+- pædagogisk
+- genetisk
+- udsat
+- følelsesmæssig
+- ydre
+- individuel
+- grusom
+- skjult
+- visuel
+- administrativ
+- almen
+- moden
+- uretfærdig
+- bærbar
+- barsk
+- kontant
+- mislykket
+- spredt
+- åndelig
+- homoseksuel
+- neutral
+- arbejdsløs
+- fjendtlig
+- realistisk
+- mexicansk
+- ynkelig
+- sidstnævnte
+- kunstnerisk
+- blond
+- regelmæssig
+- indisk
+- hyppig
+- maksimal
+- ædru
+- grafisk
+- hullet
+- asiatisk
+- pålidelig
+- erfaren
+- ultimativ
+- velkendt
+- uundgåelig
+- skriftlig
+- ufattelig
+- succesfuld
+- naiv
+- ekstraordinær
+- romersk
+- unødvendig
+- islamisk
+- pervers
+- jævn
+- irsk
+- musikalsk
+- ædel
+- storslået
+- meningsløs
+- akademisk
+- øm
+- blid
+- psykiatrisk
+- indirekte
+- akut
+- ironisk
+- nuttet
+- stædig
+- flov
+- trofast
+- paranoid
+- organisk
+- mekanisk
+- fugtig
+- eventuel
+- bevidstløs
+- utallig
+- guddommelig
+- taktisk
+- ustabil
+- canadisk
+- smertefuld
+- lam
+- oprigtig
+- suveræn
+- brugbar
+- katolsk
+- utilfreds
+- klinisk
+- eksklusiv
+- ambitiøs
+- mistænkelig
+- iskold
+- passiv
+- tavs
+- jævnlig
+- tapper
+- angivelig
+- fuldkommen
+- forståelig
+- bemærkelsesværdig
+- ideel
+- israelsk
+- systematisk
+- ugentlig
+- illegal
+- kronisk
+- østlig
+- optimal
+- omhyggelig
+- kontroversiel
+- spontan
+- geografisk
+- uklar
+- identisk
+- offensiv
+- egoistisk
+- separat
+- korrupt
+- usandsynlig
+- menig
+- afslappet
+- primitiv
+- intakt
+- misundelig
+- lodret
+- føderal
+- gensidig
+- avanceret
+- skrøbelig
+- indvendig
+- legendarisk
+- gigantisk
+- skandinavisk
+- hjemmelavet
+- olympisk
+- yndig
+- kæmpestor
+- udsolgt
+- talentfuld
+- forældreløs
+- langsigtet
+- betydningsfuld
+- indfødt
+- skrækkelig
+- livlig
+- agtig
+- uafgjort
+- dyster
+- sproglig
+- vellykket
+- intellektuel
+- detaljeret
+- gradvis
+- ubrugelig
+- tvivlsom
+- begejstret
+- nydelig
+- troværdig
+- glat
+- objektiv
+- radioaktiv
+- kraftfuld
+- sølle
+- kompetent
+- materiel
+- akavet
+- øde
+- nedre
+- obligatorisk
+- risikabel
+- allergisk
+- litterær
+- uønsket
+- statistisk
+- skadelig
+- palæstinensisk
+- arrogant
+- udødelig
+- fejlagtig
+- karakteristisk
+- indviklet
+- eksotisk
+- etisk
+- stejl
+- intensiv
+- handicappet
+- snæver
+- syrisk
+- himmelsk
+- kollektiv
+- anstændig
+- moderat
+- intim
+- pudsig
+- overlegen
+- ubetydelig
+- berygtet
+- døv
+- skaldet
+- fleksibel
+- basal
+- uacceptabel
+- langvarig
+- teknologisk
+- rationel
+- autentisk
+- bevæbnet
+- begavet
+- kostbar
+- uartig
+- talrig
+- storartet
+- generøs
+- industriel
+- overfladisk
+- humoristisk
+- australsk
+- socialistisk
+- problematisk
+- oplagt
+- mindreårig
+- socialdemokratisk
+- parallel
+- ondskabsfuld
+- ulig
+- flittig
+- overnaturlig
+- festlig
+- grønlandsk
+- barnlig
+- sekundær
+- ordinær
+- besynderlig
+- dyrebar
+- syntetisk
+- varig
+- urimelig
+- interaktiv
+- diplomatisk
+- racistisk
+- antik
+- omstridt
+- fordelagtig
+- veluddannet
+- uoverskuelig
+- tosproget
+- faglært
+- gavnlig
+- ansvarsfuld
+- hensynsfuld
+- fordomsfri
+- afgørende
+- omfattende
+- velbegrundet
+- ufaglært
+- overskuelig
+- målrettet
+- krævende
+- udfordrende
+- selvkritisk
+- åbensindet
+- overbevisende
+- løbende
+- stigende
+- faldende
+- nuværende
+- daværende
+- pågældende
+- enestående
+- tilsvarende
+- omgående
+- kommende
+- afslappende
+- irriterende
+- skuffende
+- overraskende
+- imponerende
+- rystende
+- charmerende
+
+### B2 Other words (48)
+
+- næppe
+- såsom
+- såvel
+- tilsyneladende
+- ligeså
+- eftersom
+- endvidere
+- imidlertid
+- derved
+- diverse
+- hvorefter
+- heraf
+- hvoraf
+- bagud
+- henholdsvis
+- foruden
+- forud
+- udefra
+- hvori
+- hvorvidt
+- dernæst
+- hvorpå
+- indefra
+- tilmed
+- nedad
+- omsider
+- deraf
+- hovedsageligt
+- hvorved
+- hvortil
+- indbyrdes
+- heriblandt
+- hvorimod
+- hvorledes
+- herudover
+- navnlig
+- endog
+- undertiden
+- selveste
+- såfremt
+- deriblandt
+- fortrinsvis
+- på vegne af
+- med hensyn til
+- med henblik på
+- delvist
+- i det mindste
+- under alle omstændigheder

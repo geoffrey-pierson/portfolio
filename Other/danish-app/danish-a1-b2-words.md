@@ -16,6 +16,7 @@ There is no official Danish word list by CEFR level that this could be copied fr
 
 ### A1 Nouns (273)
 
+
 - en dag
 - et år
 - en tid
@@ -292,6 +293,10 @@ There is no official Danish word list by CEFR level that this could be copied fr
 
 ### A1 Verbs (92)
 
+
+
+
+
 - være
 - have
 - kunne
@@ -387,6 +392,11 @@ There is no official Danish word list by CEFR level that this could be copied fr
 
 ### A1 Adjectives (79)
 
+
+
+
+
+
 - god
 - få
 - mange
@@ -468,6 +478,24 @@ There is no official Danish word list by CEFR level that this could be copied fr
 - meget
 
 ### A1 Other words (160)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 - jeg
 - det

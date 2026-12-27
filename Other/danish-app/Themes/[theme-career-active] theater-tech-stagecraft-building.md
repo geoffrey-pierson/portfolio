@@ -1,0 +1,389 @@
+# Technical theater, stagecraft, building and demolition
+
+351 Danish words and phrases. Nouns have their article (**en** or **et**), and each line ends with a short English meaning.
+
+Words marked * are my best Danish wording for a specialist term, and the ones I am least sure of. Most other words were not checked one by one either, so check key terms with a Danish colleague before relying on them at work.
+
+## The theater and stage
+
+- et teater — theater
+- en teatersal — auditorium
+- en scene — stage
+- et scenegulv — stage floor
+- en forscene — apron, forestage
+- en bagscene — backstage
+- en sidescene — wing, side stage
+- en sceneåbning — proscenium opening
+- en prosceniumsbue — proscenium arch
+- en orkestergrav — orchestra pit
+- et snoreloft — fly loft, grid
+- en loftsbro — fly gallery, catwalk
+- en kælder — basement
+- en lem — trapdoor
+- en drejescene — revolve, revolving stage
+- en skråscene* — raked stage
+- en black box — black box theater
+- en prøvesal — rehearsal room
+- en garderobe — dressing room, cloakroom
+- et kulisselager — scenery store
+- et værksted — workshop
+- en indgang til scenen — stage entrance
+- et publikum — audience
+- en række — row
+- en balkon — balcony
+
+## Crew and roles
+
+- en scenetekniker — stage technician
+- en teatertekniker — theater technician
+- en scenemester — head of stage crew
+- en maskinmester — technical chief, chief engineer
+- en lysdesigner — lighting designer
+- en lysmester — head of lighting
+- en lystekniker — lighting technician
+- en lyddesigner — sound designer
+- en lydtekniker — sound technician
+- en videodesigner — video designer
+- en scenograf — set designer
+- en rigger — rigger
+- en rekvisitør — props master
+- en sminkør — make-up artist
+- en frisør — hairdresser
+- en påklæder — dresser
+- en skrædder — tailor
+- en kostumier — costume maker
+- en snedker — joiner
+- en tømrer — carpenter
+- en smed — metalworker
+- en teatermaler — scenic painter
+- en instruktør — director
+- en instruktørassistent — assistant director
+- en forestillingsleder — stage manager
+- en sufflør — prompter
+- en produktionsleder — production manager
+- en teknisk chef — technical director
+- et scenehold — stage crew
+
+## Rehearsals and shows
+
+- en prøve — rehearsal
+- en gennemspilning — run-through
+- en teknisk prøve — technical rehearsal
+- en lysprøve — lighting rehearsal
+- en lydprøve — sound check
+- en generalprøve — dress rehearsal
+- en forpremiere — preview
+- en premiere — opening night
+- en forestilling — performance
+- en turné — tour
+- et sceneskift — scene change
+- en sceneomstilling* — scene changeover
+- et cue — cue
+- en cueliste — cue list
+- et stikord — cue line
+- et manuskript — script
+- en markering — spike mark, blocking
+- en entré — entrance
+- en sortie — exit
+- en pause — interval
+- et fremkald — curtain call
+- et bifald — applause
+- et opsætningsarbejde — set-up work
+- en nedtagning — strike, taking down
+- gøre klar — to stand by, to get ready
+- give cue — to give a cue
+- kalde forestillingen — to call the show
+- Klar på scenen — Stand by on stage
+- Knæk og bræk — Break a leg
+
+## Scenery and props
+
+- en scenografi — set design
+- en kulisse — scenery flat, set piece
+- et sætstykke — set piece
+- en dekoration — set, scenery
+- et bagtæppe — backdrop
+- et fortæppe — front curtain
+- et sidetæppe — leg, side drape
+- en soffit — border
+- et jerntæppe — safety curtain
+- et mellemtæppe* — mid-stage curtain
+- et gazetæppe — gauze, scrim
+- en rundhorisont — cyclorama
+- en horisont — cyclorama, sky cloth
+- molton — duvetyne, black drape cloth
+- et podie — platform, riser
+- et praktikabel — rostrum, folding platform
+- en rampe — ramp
+- en trappe — stairs
+- en rekvisit — prop
+- et rekvisitbord — props table
+- et møbel — piece of furniture
+- et kostume — costume
+- en paryk — wig
+- en maske — mask
+- en model — model
+- en modelkasse — model box
+- en arbejdstegning — working drawing
+- en plantegning — floor plan
+- en patinering — ageing, breaking down
+- en teatermaling — scenic paint
+- et teaterblod — stage blood
+
+## Rigging and flying
+
+- en rigning — rigging
+- et trækværk — fly system
+- et træk — fly bar, line set
+- en trækstang — batten, pipe
+- et kontravægtstræk — counterweight system
+- en kontravægt — counterweight
+- et motortræk — motorised fly bar
+- en kædetalje — chain hoist
+- et spil — winch
+- en talje — block and tackle
+- en wire — wire rope
+- en sjækkel — shackle
+- en rundstrop — round sling
+- en karabinhage — carabiner
+- en truss — truss
+- en trosse — heavy rope
+- en klemme — clamp
+- en krog — hook
+- en sikkerhedswire — safety cable
+- et ophængningspunkt — hanging point
+- en belastning — load
+- en maksimal last — maximum load
+- en faldsele — fall-arrest harness
+- hejse — to hoist
+- sænke — to lower
+- ophænge — to hang
+- sikre — to secure
+- Pas på hovedet — Heads up
+
+## Lighting
+
+- en belysning — lighting
+- et scenelys — stage lighting
+- en lyssætning — lighting design
+- en lysplan — lighting plan
+- en lampe — lamp, fixture
+- en projektør — spotlight, floodlight
+- en profilspot — profile spot, ellipsoidal
+- en fresnellampe — fresnel
+- en parlampe — PAR can
+- en følgespot — follow spot
+- en moving head — moving head
+- en led-lampe — LED fixture
+- et arbejdslys — work light
+- et sallys — house lights
+- et frontlys — front light
+- et sidelys — side light
+- et modlys — backlight
+- et toplys — top light
+- et rampelys — footlights, limelight
+- en lysbro — lighting bridge
+- en lyspult — lighting console
+- en dæmper — dimmer
+- en kanal — channel
+- en lysgruppe — lighting group
+- en lysstemning — lighting state
+- et lysskift — lighting change
+- et blackout — blackout
+- en overgang — transition
+- en fade — fade
+- et farvefilter — colour gel
+- en gobo — gobo
+- en linse — lens
+- en blænde — shutter, aperture
+- en klap — barn door flap
+- en pære — bulb
+- en røgmaskine — smoke machine
+- en hazer — haze machine
+- et stroboskoplys — strobe light
+- en farvetemperatur — colour temperature
+- en lysstyrke — brightness
+- en stråle — beam
+- en skygge — shadow
+- rette lamper — to focus lights
+- dæmpe — to dim
+- tænde — to switch on
+- slukke — to switch off
+- programmere — to program
+- belyse — to light
+
+## Projection, video and sound
+
+- en projektion — projection
+- en projektor — projector
+- en videoprojektor — video projector
+- et lærred — screen
+- en bagprojektion — rear projection
+- en projection mapping — projection mapping
+- en led-skærm — LED screen
+- en medieserver — media server
+- en opløsning — resolution
+- en billedkvalitet — picture quality
+- et objektiv — lens
+- en kastelængde* — throw distance
+- en keystone-korrektion — keystone correction
+- en skarphed — sharpness
+- en maskering — masking
+- en afspilning — playback
+- en højttaler — loudspeaker
+- en monitor — stage monitor
+- en mikrofon — microphone
+- en trådløs mikrofon — wireless microphone
+- en mixerpult — mixing desk
+- en forstærker — amplifier
+- en lydeffekt — sound effect
+- en feedback — feedback
+- et intercom — intercom
+- et headset — headset
+- projicere — to project
+- stille skarpt — to focus
+- afspille — to play back
+
+## Power and cables
+
+- en strøm — power
+- en stikkontakt — socket
+- et stik — plug
+- en forlængerledning — extension cable
+- en kabeltromle — cable drum
+- en kabelbro — cable ramp
+- et trefasestik — three-phase plug
+- en sikring — fuse
+- en eltavle — distribution board
+- en kortslutning — short circuit
+- en jordforbindelse — ground, earth
+- et dmx-kabel — DMX cable
+- en gaffatape — gaffer tape
+- en batteripakke — battery pack
+- trække kabler — to run cables
+- sætte strøm til — to power up
+
+## Building
+
+- et byggeri — construction
+- en byggeplads — building site
+- et byggemateriale — building material
+- et stillads — scaffolding
+- en stige — ladder
+- en lift — lift, cherry picker
+- et rullestillads — mobile scaffold
+- en konstruktion — structure
+- en ramme — frame
+- en bjælke — beam
+- en lægte — batten, lath
+- et bræt — board
+- en planke — plank
+- en krydsfiner — plywood
+- en mdf-plade — MDF board
+- en spånplade — chipboard
+- et stål — steel
+- et aluminium — aluminium
+- en gips — plaster
+- en gipsplade — plasterboard
+- en beton — concrete
+- en mursten — brick
+- et skumgummi — foam rubber
+- en hammer — hammer
+- et søm — nail
+- en skrue — screw
+- en møtrik — nut
+- en bolt — bolt
+- en skive — washer
+- en skruetrækker — screwdriver
+- en skruemaskine — cordless driver
+- en boremaskine — drill
+- et bor — drill bit
+- en sav — saw
+- en rundsav — circular saw
+- en stiksav — jigsaw
+- en kapsav — mitre saw
+- et stemmejern — chisel
+- en høvl — plane
+- en slibemaskine — sander
+- et sandpapir — sandpaper
+- en tommestok — folding rule
+- et vaterpas — spirit level
+- en vinkel — square, angle
+- en skruetvinge — clamp
+- en sømpistol — nail gun
+- en hæftepistol — staple gun
+- en svejser — welder
+- en lim — glue
+- en maling — paint
+- en pensel — brush
+- en malerrulle — paint roller
+- bygge — to build
+- måle — to measure
+- save — to saw
+- skære — to cut
+- bore — to drill
+- skrue — to screw
+- sømme — to nail
+- lime — to glue
+- svejse — to weld
+- slibe — to sand
+- male — to paint
+- samle — to assemble
+- montere — to mount
+
+## Demolition and load-out
+
+- en nedrivning — demolition
+- et nedrivningsarbejde — demolition work
+- en nedriver — demolition worker
+- en adskillelse — dismantling
+- et koben — crowbar
+- en mukkert — sledgehammer
+- en nedbrydningshammer — demolition hammer
+- en bajonetsav — reciprocating saw
+- en vinkelsliber — angle grinder
+- en boltsaks — bolt cutter
+- en container — skip, container
+- et byggeaffald — construction waste
+- murbrokker — rubble (plural)
+- et støv — dust
+- en asbest — asbestos
+- et genbrugstræ — reclaimed wood
+- en affaldssortering — waste sorting
+- en transportkasse — flight case
+- en sækkevogn — hand truck
+- en palleløfter — pallet jack
+- en gaffeltruck — forklift
+- en lastbil — truck
+- en læsserampe — loading dock
+- rive ned — to tear down
+- nedrive — to demolish
+- skille ad — to take apart
+- afmontere — to dismount
+- fjerne — to remove
+- bære — to carry
+- læsse — to load
+- læsse af — to unload
+- rydde op — to clean up
+
+## Safety
+
+- en arbejdssikkerhed — work safety
+- et arbejdsmiljø — work environment
+- et værnemiddel — protective equipment
+- en sikkerhedshjelm — hard hat
+- en sikkerhedssko — safety shoe
+- en arbejdshandske — work glove
+- et høreværn — hearing protection
+- beskyttelsesbriller — safety glasses (plural)
+- en støvmaske — dust mask
+- en nødudgang — emergency exit
+- et nødlys — emergency lighting
+- en brandslukker — fire extinguisher
+- en brandvagt — fire watch
+- en brandimprægnering — flame-retardant treatment
+- en risikovurdering — risk assessment
+- en afspærring — barrier, cordon
+- en faldulykke — fall accident
+- brandhæmmende — fire-retardant
+- Pas på — Look out

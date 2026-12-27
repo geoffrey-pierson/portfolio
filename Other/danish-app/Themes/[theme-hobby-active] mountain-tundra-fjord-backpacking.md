@@ -1,0 +1,370 @@
+# Mountains, tundra, fjords and backpacking
+
+334 Danish words and phrases. Nouns have their article (**en** or **et**), and each line ends with a short English meaning.
+
+## Mountains and rock
+
+- et bjerg — mountain
+- et fjeld — mountain, fell (Norway, Greenland)
+- en bjergkæde — mountain range
+- en top — summit
+- en tinde — peak
+- en ryg — ridge
+- en bjergkam — crest
+- et pas — mountain pass
+- en sadel — saddle, col
+- en skråning — slope
+- en skrænt — steep bank
+- en fjeldvæg — rock face
+- en klippe — cliff, rock
+- en klippehylde — ledge
+- en afsats — ledge, terrace
+- en kløft — gorge, ravine
+- en slugt — ravine
+- en sprække — crack, crevice
+- en hule — cave
+- en dal — valley
+- en højslette — high plateau
+- et plateau — plateau
+- en bakke — hill
+- en sten — stone
+- en kampesten — boulder
+- et grus — gravel
+- en ur — scree, boulder field
+- et stenskred — rockfall, rockslide
+- et jordskred — landslide
+- en trægrænse — tree line
+- en højdemeter — metre of elevation
+- en stigning — ascent
+- en nedstigning — descent
+- stejl — steep
+- ujævn — uneven
+- glat — slippery
+- stenet — rocky
+- forreven — jagged
+- alpin — alpine
+- ufremkommelig — impassable
+
+## Snow, ice and glaciers
+
+- en gletsjer — glacier
+- en gletsjerspalte — crevasse
+- en gletsjertunge — glacier tongue
+- en moræne — moraine
+- en iskappe — ice cap
+- en indlandsis — ice sheet
+- et isbjerg — iceberg
+- en isflage — ice floe
+- en havis — sea ice
+- en drivis — drift ice
+- en sne — snow
+- en puddersne — powder snow
+- en sjapsne — slushy snow
+- en snedrive — snowdrift
+- en snefane — plume of blowing snow
+- en snebro — snow bridge
+- en snegrænse — snow line
+- et sneskred — avalanche
+- en lavine — avalanche
+- en lavinefare — avalanche danger
+- en skare — snow crust
+- en rim — hoarfrost
+- et islag — layer of ice
+- en istap — icicle
+- et smeltevand — meltwater
+- en permafrost — permafrost
+- fryse — to freeze
+- smelte — to melt
+- tø — to thaw
+- frossen — frozen
+- tilfrosset — frozen over
+
+## Tundra and nature
+
+- en tundra — tundra
+- en hede — heath
+- en mose — bog
+- et kær — fen
+- en sump — swamp
+- et vådområde — wetland
+- en tue — tussock, hummock
+- et mos — moss
+- en lav — lichen
+- en dværgbirk — dwarf birch
+- en pil — willow
+- en lyng — heather
+- en revling — crowberry
+- et blåbær — blueberry
+- en multebær — cloudberry
+- et tyttebær — lingonberry
+- en kæruld — cottongrass
+- et siv — rush
+- en urt — herb
+- en svamp — mushroom
+- et rensdyr — reindeer
+- en moskusokse — musk ox
+- en polarræv — Arctic fox
+- en snehare — mountain hare
+- en lemming — lemming
+- en rype — ptarmigan
+- en ørn — eagle
+- en falk — falcon
+- en isbjørn — polar bear
+- en myg — mosquito
+- en myggesværm — mosquito swarm
+- et spor — track
+- et leje — den, resting place
+- en midnatssol — midnight sun
+- et polarlys — polar lights
+- et nordlys — northern lights
+- en polarnat — polar night
+- en polarcirkel — Arctic Circle
+- arktisk — Arctic
+- karrig — barren
+- øde — desolate
+- træløs — treeless
+- uberørt — untouched
+
+## Fjord, coast and rivers
+
+- en fjord — fjord
+- en fjordarm — arm of a fjord
+- en fjordmunding — fjord mouth
+- en bugt — bay
+- en vig — cove
+- et næs — headland
+- en odde — spit, point
+- en ø — island
+- en holm — islet
+- et skær — skerry
+- en kyst — coast
+- en strandbred — shore
+- et tidevand — tide
+- et højvande — high tide
+- et lavvande — low tide
+- en strøm — current
+- en bølge — wave
+- en elv — river (Norway, Greenland)
+- en å — stream, small river
+- en bæk — brook
+- et vandløb — watercourse
+- et vandfald — waterfall
+- et vadested — ford
+- en bred — bank, shore
+- en sø — lake
+- en kilde — spring
+- en sæl — seal
+- en hval — whale
+- en havørn — white-tailed eagle
+- vade — to wade
+- krydse en elv — to cross a river
+
+## Mountain weather
+
+- en vejrudsigt — weather forecast
+- et vejrskifte — change in weather
+- et uvejr — storm, bad weather
+- en snestorm — snowstorm
+- et snefog — blowing snow
+- en tåge — fog
+- en sigtbarhed — visibility
+- et whiteout — whiteout
+- en kuling — near gale
+- en storm — storm
+- et vindstød — gust
+- en fønvind — foehn wind
+- en faldvind — katabatic wind
+- en kuldefaktor — wind chill
+- en regnbyge — rain shower
+- en slud — sleet
+- et hagl — hail
+- et tordenvejr — thunderstorm
+- en nedbør — precipitation
+- en opklaring — clearing
+- en minusgrad — degree below zero
+- overskyet — cloudy
+- skiftende — changeable
+- blæsende — windy
+- bidende kold — bitterly cold
+
+## On the trail
+
+- en vandretur — hike
+- en dagstur — day trip
+- en flerdagestur — multi-day trip
+- en vandrer — hiker
+- en rygsækrejsende — backpacker
+- en sti — path
+- en vandrerute — hiking route
+- en afmærkning — trail marking
+- en varde — cairn
+- et vejskilt — signpost
+- en etape — stage
+- en afstikker — detour
+- et udsigtspunkt — viewpoint
+- en rast — break, rest
+- en rasteplads — rest area
+- en hængebro — suspension bridge
+- en turleder — trip leader
+- en fjeldfører — mountain guide
+- en makker — partner, buddy
+- et tempo — pace
+- en dagsetape — day's stage
+- vandre — to hike
+- gå på tur — to go hiking
+- bestige — to climb (a mountain)
+- klatre — to climb
+- klatre op — to climb up
+- stige ned — to descend
+- snuble — to stumble
+- glide — to slip
+- holde pause — to take a break
+- fare vild — to get lost
+- vende om — to turn back
+- følge stien — to follow the trail
+- ikke efterlade spor — to leave no trace
+
+## Navigation
+
+- et kort — map
+- et vandrekort — hiking map
+- et kompas — compass
+- en kompaskurs — compass bearing
+- en misvisning — magnetic declination
+- en højdekurve — contour line
+- en højdemåler — altimeter
+- en gps — GPS
+- et koordinat — coordinate
+- et pejlemærke — landmark
+- en retning — direction
+- en målestok — map scale
+- et verdenshjørne — compass direction
+- nord — north
+- syd — south
+- øst — east
+- vest — west
+- pejle — to take a bearing
+- finde vej — to find the way
+- orientere sig — to get one's bearings
+
+## Pack and camp
+
+- en rygsæk — backpack
+- en hoftestrop — hip strap
+- et hoftebælte — hip belt
+- et regnslag — rain cover
+- en drybag — dry bag
+- en pakkeliste — packing list
+- en oppakning — pack, load
+- et telt — tent
+- en teltstang — tent pole
+- en pløk — tent peg
+- en bardun — guy line
+- et oversejl — flysheet
+- et underlag — ground sheet, base
+- en tarp — tarp
+- en hængekøje — hammock
+- et liggeunderlag — sleeping pad
+- en sovepose — sleeping bag
+- en lagenpose — sleeping bag liner
+- en teltplads — tent pitch
+- en lejrplads — campsite
+- et shelter — lean-to shelter
+- en hytte — cabin
+- en fjeldhytte — mountain hut
+- et bål — campfire
+- en bålplads — fire pit
+- et brænde — firewood
+- et lejrliv — camp life
+- slå lejr — to make camp
+- slå telt op — to pitch a tent
+- pakke sammen — to pack up
+- overnatte — to stay overnight
+- sove under åben himmel — to sleep under the open sky
+
+## Clothing
+
+- en skaljakke — shell jacket
+- en dunjakke — down jacket
+- et regntøj — rainwear
+- et uldundertøj — wool base layer
+- et inderlag — base layer
+- et mellemlag — mid layer
+- et yderlag — outer layer
+- en fleecetrøje — fleece
+- en hue — beanie
+- en vante — mitten
+- en halsedisse — neck gaiter
+- en vandrestøvle — hiking boot
+- en vandresok — hiking sock
+- en gamache — gaiter
+- et myggenet — mosquito net
+- vandtæt — waterproof
+- vindtæt — windproof
+- åndbar — breathable
+- isolerende — insulating
+- lag på lag — layer by layer
+
+## Food, water and tools
+
+- en gasbrænder — gas stove
+- et stormkøkken — camping stove set
+- en gasdåse — gas canister
+- et kogegrej — cookware
+- en drikkedunk — water bottle
+- en termokande — thermos
+- et vandfilter — water filter
+- en vandrensetablet — water purification tablet
+- et drikkevand — drinking water
+- frysetørret mad — freeze-dried food
+- en proviant — provisions
+- en havregrød — oatmeal
+- en nødration — emergency ration
+- tørrede frugter — dried fruit (plural)
+- en pandelampe — headlamp
+- en lommekniv — pocket knife
+- en vandrestav — trekking pole
+- et reb — rope
+- en karabinhage — carabiner
+- en sele — harness
+- en isøkse — ice axe
+- steigeisen — crampons (plural)
+- en snesko — snowshoe
+- langrendsski — cross-country skis (plural)
+- en pulk — pulk, sled
+- en skovl — shovel
+- en lighter — lighter
+- en powerbank — power bank
+- koge vand — to boil water
+- rense vand — to purify water
+
+## Safety and first aid
+
+- en førstehjælpskasse — first aid kit
+- en vabel — blister
+- et vabelplaster — blister plaster
+- en forstuvning — sprain
+- et knoglebrud — fracture
+- et sår — wound
+- en forbinding — bandage
+- en hypotermi — hypothermia
+- en underafkøling — hypothermia
+- en forfrysning — frostbite
+- en højdesyge — altitude sickness
+- en udmattelse — exhaustion
+- en dehydrering — dehydration
+- en solskoldning — sunburn
+- en sneblindhed — snow blindness
+- en nødsender — distress beacon
+- en satellittelefon — satellite phone
+- et nødsignal — distress signal
+- en redningstjeneste — rescue service
+- en redningshelikopter — rescue helicopter
+- en bjergredning — mountain rescue
+- en eftersøgning — search
+- et skovflåtbid — tick bite
+- tilkalde hjælp — to call for help
+- holde varmen — to keep warm
+- søge ly — to seek shelter
+- udmattet — exhausted
+- gennemblødt — soaked
