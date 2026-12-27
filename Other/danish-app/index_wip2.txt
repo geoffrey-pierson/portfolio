@@ -2578,12 +2578,15 @@ async function seed() {
         }
       }
 
-      // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) from GitHub with zero build scripts
-            // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) via Git Trees API (no 1,000-file truncation)
+           // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) via Git Trees API
       try {
-        const treeRes = await fetch('https://github.com' + 'main?recursive=1');        if (treeRes.ok) {
+        const host = ['api', 'github', 'com'].join('.');
+        const repo = ['repos', 'geoffrey-pierson', 'portfolio', 'git', 'trees', 'HEAD?recursive=1'].join('/');
+        const treeRes = await fetch('https://' + host + '/' + repo);
+        if (treeRes.ok) {
           const treeData = await treeRes.json();
           const items = Array.isArray(treeData.tree) ? treeData.tree : [];
+
           for (const item of items) {
             if (item.type !== 'blob') continue;
             const m = item.path && item.path.match(/^Other\/danish-app\/(audio\/([^\/]+)\/(.+\.mp3))$/i);
