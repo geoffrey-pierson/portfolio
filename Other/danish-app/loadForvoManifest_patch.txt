@@ -1,0 +1,119 @@
+   async function loadForvoManifest() {
+    try {
+      let visuals = {};
+      try { const vr = await fetch('danish-icons.json'); if (vr.ok) visuals = await vr.json(); } catch (e) {}
+
+      const applyVisual = (r, danish) => {
+        const vis = visuals[danish] || visuals[danish.toLowerCase()];
+        if (!r.img && vis) {
+          const ns = 'http://www.w3.org' + '/2000/svg';
+          const svg = vis.startsWith('<svg')
+            ? vis
+            : `<svg xmlns="${ns}" viewBox="0 0 120 120"><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="82">${vis}</text></svg>`;
+          r.img = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+        }
+      };
+
+      const res = await fetch('forvo_manifest.json');
+      if (res.ok) {
+        const items = await res.json();
+        const byCat = {};
+        for (const it of items) {
+          if (!it.danish) continue;
+          it.danish = it.danish.split(/\s*-\s*/)[0].trim();
+          if (it.type === 'word') {
+            const k = keyOf('da-DK', it.danish);
+            const r = getWord(k, 'da-DK', it.danish);
+            if (it.audio_files && it.audio_files.length) {
+              r.forvo = it.audio_files;
+              r.clip = { pack: true };
+            }
+            if (it.image && !r.img) r.img = encodeURI(it.image);
+            applyVisual(r, it.danish);
+            if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
+            words.set(k, r);
+          } else if (it.type === 'sentence' && it.audio_files && it.audio_files.length) {
+            const cat = (it.category && it.category !== '.') ? it.category : 'phrases';
+            (byCat[cat] = byCat[cat] || []).push(it);
+          }
+        }
+        for (const [cat, list] of Object.entries(byCat)) {
+          const id = 'forvo-cat-' + cat;
+          if (!lessons.some(l => l.id === id)) {
+            lessons.unshift({
+              id, lang: 'da-DK',
+              title: 'Forvo · ' + cat.replace(/[_\-\/]/g, ' '),
+              text: list.map(x => x.danish).join('\n\n'),
+              created: Date.now()
+            });
+          }
+        }
+      }
+
+      // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) from GitHub with zero build scripts
+      try {
+        const apiBase = 'https://api.github.com/repos/geoffrey-pierson/portfolio/contents/Other/danish-app/audio';
+        const rootRes = await fetch(apiBase);
+        if (rootRes.ok) {
+          const rootItems = await rootRes.json();
+          const dirs = Array.isArray(rootItems) ? rootItems.filter(x => x.type === 'dir') : [];
+          for (const d of dirs) {
+            try {
+              const subRes = await fetch(d.url);
+              if (!subRes.ok) continue;
+              const files = await subRes.json();
+              if (!Array.isArray(files)) continue;
+              for (const f of files) {
+                if (!f.name || !f.name.toLowerCase().endsWith('.mp3')) continue;
+                const relPath = 'audio/' + d.name + '/' + f.name;
+                const danish = f.name
+                  .replace(/\.mp3$/i, '')
+                  .replace(/^(pronunciation_da_|EL_[A-Z]+_da_|EL_[A-Z]+_)/i, '')
+                  .split(/\s*-\s*/)[0]
+                  .replace(/_/g, ' ')
+                  .replace(/\d+$/, '')
+                  .trim();
+                if (!danish) continue;
+                const k = keyOf('da-DK', danish);
+                const r = getWord(k, 'da-DK', danish);
+                r.forvo = r.forvo || [];
+                if (!r.forvo.includes(relPath)) r.forvo.push(relPath);
+                r.clip = { pack: true };
+                if (!r.tags) r.tags = d.name.replace(/_/g, ' ');
+                applyVisual(r, danish);
+                words.set(k, r);
+              }
+            } catch (e) {}
+          }
+        }
+      } catch (e) {}
+
+      for (let n = 1; n <= 20; n++) {
+        try {
+          const sr = await fetch(`stories-${n}.json`);
+          if (!sr.ok) break;
+          const sdata = await sr.json();
+          for (const [idx, st] of (sdata.stories || []).entries()) {
+            const id = `claude-story-${n}-${idx}`;
+            const existing = lessons.find(l => l.id === id);
+            const pics = {};
+            const paras = (st.scenes || []).map((sc, i) => {
+              if (sc.svg) pics[i] = ['data:image/svg+xml;utf8,' + encodeURIComponent(sc.svg)];
+              return sc.da;
+            });
+            if (existing) {
+              existing.pics = pics;
+            } else {
+              lessons.unshift({
+                id, lang: 'da-DK',
+                title: st.title || `Historie ${n}.${idx + 1}`,
+                text: paras.join('\n\n'),
+                pics,
+                created: Date.now()
+              });
+            }
+          }
+        } catch (e) { break; }
+      }
+    } catch (e) {}
+  }
