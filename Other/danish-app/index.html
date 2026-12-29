@@ -1089,12 +1089,21 @@ async function decodeBlob(blob) {
   const Ctx = window.AudioContext || window.webkitAudioContext; const ctx = new Ctx();
   try { return await ctx.decodeAudioData(await blob.arrayBuffer()); } finally { try { ctx.close(); } catch (e) {} }
 }
+async function decodeBlob(blobOrUrl) {
+  const Ctx = window.AudioContext || window.webkitAudioContext; const ctx = new Ctx();
+  try {
+    const ab = typeof blobOrUrl === 'string' ? await (await fetch(blobOrUrl)).arrayBuffer() : await blobOrUrl.arrayBuffer();
+    return await ctx.decodeAudioData(ab);
+  } finally { try { ctx.close(); } catch (e) {} }
+}
 async function speechOnsets(L) {
-  if (onsetCache.has(L.id)) return onsetCache.get(L.id);
-  const buf = await decodeBlob(L.audio);
+  const src = L.audio || P.audio.src;
+  const cacheKey = L.id + '|' + (typeof src === 'string' ? src : '');
+  if (onsetCache.has(cacheKey)) return onsetCache.get(cacheKey);
+  const buf = await decodeBlob(src);
   const segs = await findSpeechSegments(buf, 0);
   const on = segs.map(x => x.s);
-  onsetCache.set(L.id, on); return on;
+  onsetCache.set(cacheKey, on); return on;
 }
 function snapToOnset(t, onsets, first) {
   // taps come a little after the voice starts: prefer the latest onset shortly before the tap
