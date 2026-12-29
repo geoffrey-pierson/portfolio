@@ -527,6 +527,45 @@ function renderLangSel() {
 langSel.addEventListener('change', () => { S.lang = langSel.value; saveS(); show(view === 'read' ? 'library' : view); });
 
 /* ---------- library ---------- */
+const LIB_FILTER = { audio: 'all', diff: 'all', genre: 'all', theme: 'all', q: '' };
+
+function classifyLesson(L) {
+  if (L._meta) return L._meta;
+  const txt = ((L.title || '') + ' ' + (L.text || '')).toLowerCase();
+  const wordsArr = tokenize(L.text || '', L.lang || 'da-DK').filter(t => t.word);
+  const avgLen = wordsArr.length ? wordsArr.reduce((a, b) => a + b.t.length, 0) / wordsArr.length : 0;
+
+  // 1. Audio status
+  const hasAudio = !!(L.audio || (L.storyAudios && L.storyAudios.length));
+
+  // 2. Difficulty (based on total length + average word length)
+  let diff = 'A1 · Beginner';
+  if (wordsArr.length > 140 || avgLen > 4.7) diff = 'B1/B2 · Intermediate';
+  else if (wordsArr.length > 65 || avgLen > 4.15) diff = 'A2 · Elementary';
+
+  // 3. Genre
+  let genre = 'Everyday Slice';
+  if (/forvo\s*·/i.test(L.title || '')) genre = 'Vocabulary & Phrases';
+  else if (/\bkaj\b|krokodille|tiger|ørn|ulv|isbjørn|haj|ugle|slange|firben/.test(txt)) genre = 'Wildlife & Nature';
+  else if (/tryll|magi|eventyr|drage|slot|konge|viking|skib/.test(txt)) genre = 'Adventure & Folklore';
+  else if (/station|drone|brand|vejr|storm|sne|måling|sensor|vindmølle/.test(txt)) genre = 'Fieldwork & Tech';
+  else if (/stjerne|teleskop|måne|komet|nattehimmel|observatori|planet/.test(txt)) genre = 'Astronomy & Night Sky';
+  else if (/teater|scene|lys|kulisse|publikum|skuespil/.test(txt)) genre = 'Theater & Stage';
+  else if (/roklub|båd|åre|sejl|færge|havn|havet|strand/.test(txt)) genre = 'Maritime & Rowing';
+
+  // 4. Theme
+  const themes = [];
+  if (/hund|kat|hest|fugl|dyr|ulv|bjørn|tiger|ugle|frø|fisk|sæl|bi|and|egern/.test(txt)) themes.push('Animals');
+  if (/vejr|regn|sne|storm|vind|sol|sky|tåge|kold|vinter|sommer/.test(txt)) themes.push('Weather & Seasons');
+  if (/mad|kaffe|te\b|rugbrød|ost|æble|spis|køkken|frokost|morgenmad/.test(txt)) themes.push('Food & Drink');
+  if (/tog|færge|cykel|bil|rejse|vej|bro|kort/.test(txt)) themes.push('Travel & Transit');
+  if (/skov|træ|hede|bjerg|mark|have|blomst|svamp/.test(txt)) themes.push('Outdoors & Forest');
+  if (/ven|mor|far|familie|hjælp|glad|bange|overrask/.test(txt)) themes.push('People & Daily Life');
+  if (!themes.length) themes.push('General');
+
+  L._meta = { hasAudio, diff, genre, themes };
+  return L._meta;
+}
 function lessonStats(L) {
   const seen = new Set(), c = { n: 0, l: 0, k: 0, total: 0 };
   for (const t of tokenize(L.text, L.lang)) {
@@ -538,37 +577,99 @@ function lessonStats(L) {
 let editing = null;
 function renderLibrary() {
   const root = $('#v-library');
-  const mine = lessons.filter(l => !l.pack && base(l.lang) === base(S.lang)).sort((a, b) => (b.opened || b.created) - (a.opened || a.created));
-  const others = lessons.filter(l => !l.pack).length - mine.length;
+  const allMine = lessons.filter(l => !l.pack && base(l.lang) === base(S.lang)).sort((a, b) => (b.opened || b.created) - (a.opened || a.created));
+  const others = lessons.filter(l => !l.pack).length - allMine.length;
+
+  allMine.forEach(classifyLesson);
+  const withAudioCount = allMine.filter(l => l._meta.hasAudio).length;
+  const noAudioCount = allMine.length - withAudioCount;
+
+  const diffs = [...new Set(allMine.map(l => l._meta.diff))].sort();
+  const genres = [...new Set(allMine.map(l => l._meta.genre))].sort();
+  const themes = [...new Set(allMine.flatMap(l => l._meta.themes))].sort();
+
+  const mine = allMine.filter(l => {
+    const m = l._meta;
+    if (LIB_FILTER.audio === 'yes' && !m.hasAudio) return false;
+    if (LIB_FILTER.audio === 'no' && m.hasAudio) return false;
+    if (LIB_FILTER.diff !== 'all' && m.diff !== LIB_FILTER.diff) return false;
+    if (LIB_FILTER.genre !== 'all' && m.genre !== LIB_FILTER.genre) return false;
+    if (LIB_FILTER.theme !== 'all' && !m.themes.includes(LIB_FILTER.theme)) return false;
+    if (LIB_FILTER.q.trim()) {
+      const q = LIB_FILTER.q.trim().toLowerCase();
+      if (!(l.title || '').toLowerCase().includes(q) && !(l.text || '').toLowerCase().includes(q)) return false;
+    }
+    return true;
+  });
+
+  const audioChip = (val, label) => h('button', {
+    class: 'chip', type: 'button',
+    style: 'padding:7px 14px;font-weight:600;font-size:.95rem',
+    'aria-pressed': String(LIB_FILTER.audio === val),
+    onclick: () => { LIB_FILTER.audio = val; renderLibrary(); }
+  }, label);
+
+  const filterBar = h('div', { class: 'form', style: 'padding:14px 16px;gap:12px;margin-bottom:18px' },
+    h('div', { class: 'row', style: 'justify-content:space-between' },
+      h('div', { class: 'chips', role: 'group', 'aria-label': 'Audio filter' },
+        audioChip('all', `All stories (${allMine.length})`),
+        audioChip('yes', `🔊 Has audio (${withAudioCount})`),
+        audioChip('no', `🔇 No audio (${noAudioCount})`)),
+      h('input', {
+        type: 'search', placeholder: 'Search story titles or text…', value: LIB_FILTER.q,
+        style: 'min-width:210px;flex:1;max-width:300px',
+        oninput: e => { LIB_FILTER.q = e.target.value; renderLibrary(); }
+      })),
+    h('div', { class: 'row' },
+      h('select', { 'aria-label': 'Difficulty', onchange: e => { LIB_FILTER.diff = e.target.value; renderLibrary(); } },
+        h('option', { value: 'all', selected: LIB_FILTER.diff === 'all' }, 'All difficulties'),
+        diffs.map(d => h('option', { value: d, selected: LIB_FILTER.diff === d }, d))),
+      h('select', { 'aria-label': 'Genre', onchange: e => { LIB_FILTER.genre = e.target.value; renderLibrary(); } },
+        h('option', { value: 'all', selected: LIB_FILTER.genre === 'all' }, 'All genres'),
+        genres.map(g => h('option', { value: g, selected: LIB_FILTER.genre === g }, g))),
+      h('select', { 'aria-label': 'Theme', onchange: e => { LIB_FILTER.theme = e.target.value; renderLibrary(); } },
+        h('option', { value: 'all', selected: LIB_FILTER.theme === 'all' }, 'All themes'),
+        themes.map(t => h('option', { value: t, selected: LIB_FILTER.theme === t }, t))),
+      (LIB_FILTER.audio !== 'all' || LIB_FILTER.diff !== 'all' || LIB_FILTER.genre !== 'all' || LIB_FILTER.theme !== 'all' || LIB_FILTER.q)
+        ? h('button', { class: 'btn small', type: 'button', onclick: () => { Object.assign(LIB_FILTER, { audio: 'all', diff: 'all', genre: 'all', theme: 'all', q: '' }); renderLibrary(); } }, 'Clear filters')
+        : ''));
+
   root.replaceChildren(
     h('div', { class: 'lib-head' },
       h('div', {}, h('h1', {}, langName(S.lang) + ' library'),
-        h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, 'Blue words are new. Yellow fades as a word becomes familiar, until it disappears.')),
+        h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, `Showing ${mine.length} of ${allMine.length} stories. Blue words are new; yellow fades as you learn them.`)),
       h('div', { class: 'row' },
         h('button', { class: 'btn', type: 'button', onclick: exportData }, 'Back up'),
         h('label', { class: 'btn', style: 'cursor:pointer' }, 'Restore', h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', onchange: e => importData(e.target.files[0]) })),
         h('button', { class: 'btn primary', type: 'button', onclick: () => { editing = {}; renderLibrary(); } }, 'New lesson'))),
     editing ? lessonForm(editing) : '',
+    allMine.length ? filterBar : '',
     mine.length ? h('div', { class: 'lessons' }, mine.map(lessonCard)) :
-      h('div', { class: 'empty' }, `No ${langName(S.lang)} lessons yet. Paste a text with "New lesson" — add an audio file if you have one.`),
+      h('div', { class: 'empty' }, allMine.length ? 'No stories match those filters.' : `No ${langName(S.lang)} lessons yet. Paste a text with "New lesson" — add an audio file if you have one.`),
     others ? h('p', { class: 'note', style: 'margin-top:14px' }, `${others} lesson${others > 1 ? 's' : ''} in other languages — switch language at the top to see them.`) : '',
     idb.db ? '' : h('p', { class: 'note' }, 'This browser is blocking storage, so changes last only until the page closes. Use Back up to keep your work.')
   );
 }
 function lessonCard(L) {
-  const s = lessonStats(L), pct = x => s.total ? (100 * x / s.total).toFixed(1) + '%' : '0';
+  const s = lessonStats(L), m = classifyLesson(L), pct = x => s.total ? (100 * x / s.total).toFixed(1) + '%' : '0';
   let armed = false;
   const del = h('button', { class: 'btn small danger', type: 'button', onclick: async () => {
     if (!armed) { armed = true; del.textContent = 'Click again to delete'; setTimeout(() => { armed = false; del.textContent = 'Delete'; }, 3000); return; }
     await idb.del('lessons', L.id); lessons = lessons.filter(x => x.id !== L.id); if (R.lesson && R.lesson.id === L.id) R.lesson = null; renderLibrary();
   } }, 'Delete');
+  const audioCount = (L.storyAudios ? L.storyAudios.length : 0) + (L.audio ? 1 : 0);
   return h('article', { class: 'lesson' },
+    h('div', { class: 'row', style: 'gap:6px' },
+      h('span', { class: 'pill', style: m.hasAudio ? 'background:var(--accent-soft);color:var(--accent)' : 'background:var(--bg);color:var(--muted)' }, m.hasAudio ? `🔊 Audio${audioCount > 1 ? ' (' + audioCount + ')' : ''}` : '🔇 No audio'),
+      h('span', { class: 'pill', style: 'background:var(--bg);color:var(--muted)' }, m.diff.split(' · ')[0]),
+      h('span', { class: 'pill', style: 'background:var(--bg);color:var(--muted)' }, m.genre)),
     h('h3', { onclick: () => openLesson(L), tabindex: 0, onkeydown: e => e.key === 'Enter' && openLesson(L) }, L.title || 'Untitled'),
     h('div', { class: 'snip' }, L.text.slice(0, 200)),
     h('div', { class: 'bar', title: `${s.n} new, ${s.l} learning, ${s.k} known` }, h('i', { class: 'bk', style: 'width:' + pct(s.k) }), h('i', { class: 'bl', style: 'width:' + pct(s.l) }), h('i', { class: 'bn', style: 'width:' + pct(s.n) })),
-    h('div', { class: 'note' }, `${s.total} words: ${s.n} new, ${s.l} learning, ${s.k} known${L.audio ? '. Has audio' : ''}${L.timings ? ', synced' : ''}`),
+    h('div', { class: 'note' }, `${s.total} words: ${s.n} new, ${s.l} learning, ${s.k} known${L.timings ? ' · synced' : ''}`),
     h('div', { class: 'row' }, h('button', { class: 'btn small primary', type: 'button', onclick: () => openLesson(L) }, 'Read'), h('button', { class: 'btn small', type: 'button', onclick: () => { editing = L; renderLibrary(); } }, 'Edit'), del));
 }
+
 function lessonForm(L) {
   const isNew = !L.id;
   const title = h('input', { type: 'text', value: L.title || '', placeholder: 'e.g. Chapter 1', required: true });
@@ -2674,11 +2775,10 @@ async function seed() {
       }
     } catch (e) {}
   }
-
   await loadForvoManifest();
   for (const l of lessons) {
     const hits = window.storyAudioMap && window.storyAudioMap.get((l.title || '').trim().toLowerCase());
-    if (hits && hits.length) l.storyAudios = hits;
+    if (hits && hits.length) { l.storyAudios = hits; delete l._meta; }
   }
   show('library');
 })();
