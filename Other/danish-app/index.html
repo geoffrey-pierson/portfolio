@@ -659,6 +659,7 @@ function openLesson(L) {
   if (P.url) { URL.revokeObjectURL(P.url); P.url = null; }
   P.starts = null; P.triedData = false; P.cur = -1;
   if (L.audio) { try { P.url = URL.createObjectURL(L.audio); P.audio.src = P.url; } catch (e) { loadAudioAsData(); } P.src = 'audio'; }
+  else if (L.storyAudios && L.storyAudios.length) { P.audio.src = L.storyAudios[0].url; P.src = 'audio'; }
   else { P.audio.removeAttribute('src'); P.src = 'tts'; }
 
   const stats = h('div', { class: 'note', id: 'rstats' });
@@ -672,14 +673,25 @@ function openLesson(L) {
     for (const k of newKeys) { const sp = R.byKey.get(k)[0]; const r = getWord(k, R.lang, sp.textContent); r.level = 5; await saveWord(r); }
     toast(`${newKeys.length} words marked known`); updateStats();
   });
-  R.markAll = markAll;
+ R.markAll = markAll;
+  const takeBar = h('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;margin-top:8px' });
+  if (L.storyAudios && L.storyAudios.length) {
+    L.storyAudios.forEach((sa, idx) => {
+      const tb = h('button', { class: 'btn small' + (idx === 0 ? ' primary' : ''), type: 'button' }, sa.label);
+      tb.addEventListener('click', () => {
+        P.audio.src = sa.url; P.src = 'audio'; P.audio.play();
+        takeBar.querySelectorAll('button').forEach((b, bi) => b.classList.toggle('primary', bi === idx));
+      });
+      takeBar.appendChild(tb);
+    });
+  }
 
   $('#v-read').replaceChildren(h('div', { class: 'reader' },
     h('div', { class: 'page' },
       h('div', { class: 'page-head' },
         h('h1', {}, L.title || 'Untitled'),
         h('div', { class: 'ladder-legend', 'aria-label': 'Color key' }, h('span', { class: 'l0' }, 'New'), h('span', { class: 'l1' }, '1'), h('span', { class: 'l2' }, '2'), h('span', { class: 'l3' }, '3'), h('span', { class: 'l4' }, '4'), h('span', {}, 'Known')),
-        h('div', { class: 'row' }, stats, markAll, h('button', { class: 'btn small', type: 'button', id: 'picEditBtn', onclick: togglePicEdit }, 'Add pictures'), h('span', { class: 'note', id: 'tagstatus', 'aria-live': 'polite' }))),
+        h('div', { class: 'row' }, stats, markAll, takeBar, h('button', { class: 'btn small', type: 'button', id: 'picEditBtn', onclick: togglePicEdit }, 'Add pictures'), h('span', { class: 'note', id: 'tagstatus', 'aria-live': 'polite' }))),
       textEl,
       h('div', { class: 'player', id: 'player' })),
     h('aside', { class: 'side closed', id: 'side' }, h('div', { class: 'side-empty' }, 'Click any word to add a meaning, a picture, and set how well you know it. Double-click a word to play from there.'))));
@@ -2578,7 +2590,8 @@ async function seed() {
         }
       }
 
-           // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) via Git Trees API
+      // Auto-discover ALL audio subfolders (EL_HS, elevenlabs_thomas_hansen, etc.) via Git Trees API
+      const storyAudioMap = new Map();
       try {
         const host = ['api', 'github', 'com'].join('.');
         const repo = ['repos', 'geoffrey-pierson', 'portfolio', 'git', 'trees', 'HEAD?recursive=1'].join('/');
@@ -2586,9 +2599,22 @@ async function seed() {
         if (treeRes.ok) {
           const treeData = await treeRes.json();
           const items = Array.isArray(treeData.tree) ? treeData.tree : [];
-
           for (const item of items) {
             if (item.type !== 'blob') continue;
+            const sm = item.path && item.path.match(/^Other\/danish-app\/(story_audio\/(.+\.mp3))$/i);
+            if (sm) {
+              const relPath = sm[1];
+              const base = sm[2].replace(/\.mp3$/i, '');
+              const narrator = base.split(/[-_]/)[0] || 'Narrator';
+              let titlePart = /^GAIS_/i.test(base) ? base.split('_').slice(2).join('_') : base.split('-').pop();
+              const takeMatch = titlePart.match(/_(\d+)$/);
+              const takeLabel = takeMatch ? ` (Take ${takeMatch[1]})` : '';
+              titlePart = titlePart.replace(/_\d+$/, '').trim();
+              const key = titlePart.toLowerCase();
+              if (!storyAudioMap.has(key)) storyAudioMap.set(key, []);
+              storyAudioMap.get(key).push({ url: relPath, label: narrator + takeLabel });
+              continue;
+            }
             const m = item.path && item.path.match(/^Other\/danish-app\/(audio\/([^\/]+)\/(.+\.mp3))$/i);
             if (!m) continue;
             const relPath = m[1];
@@ -2614,7 +2640,8 @@ async function seed() {
         }
       } catch (e) {}
 
-      for (let n = 1; n <= 500; n++) {
+
+      for (let n = 1; n <= 999; n++) {
         try {
           const sr = await fetch(`stories-${n}.json`);
           if (!sr.ok) break;
@@ -2641,11 +2668,12 @@ async function seed() {
           }
         } catch (e) { break; }
       }
-    } catch (e) {}
+    await loadForvoManifest();
+  for (const l of lessons) {
+    const hits = window.storyAudioMap && window.storyAudioMap.get((l.title || '').trim().toLowerCase());
+    if (hits && hits.length) l.storyAudios = hits;
   }
-  await loadForvoManifest();
   show('library');
-})();
 })();
 </script>
 </body>
