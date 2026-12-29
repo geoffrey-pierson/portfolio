@@ -1085,10 +1085,6 @@ const LEAD_IN = 0.3;  // seconds of audio played before a word/line so its start
 const TAP_LAG = 0.15; // typical delay between hearing a word and tapping
 /* finding where speech starts, from the pauses in a recording */
 const onsetCache = new Map();
-async function decodeBlob(blob) {
-  const Ctx = window.AudioContext || window.webkitAudioContext; const ctx = new Ctx();
-  try { return await ctx.decodeAudioData(await blob.arrayBuffer()); } finally { try { ctx.close(); } catch (e) {} }
-}
 async function decodeBlob(blobOrUrl) {
   const Ctx = window.AudioContext || window.webkitAudioContext; const ctx = new Ctx();
   try {
@@ -1128,11 +1124,11 @@ async function applySentenceStarts(taps, dur, partial) {
   await idb.put('lessons', R.lesson).catch(() => {});
 }
 async function autoSyncSentences() {
-  const L = R.lesson; if (!L || !L.audio) return;
+  const L = R.lesson; const src = L && (L.audio || P.audio.src); if (!src) return;
   const note = $('#pnote'); stopAll();
   if (note) note.textContent = 'Listening for the pauses between sentences…';
   try {
-    const buf = await decodeBlob(L.audio);
+    const buf = await decodeBlob(src);
     const segs = await findSpeechSegments(buf, R.sents.length);
     if (segs.length < R.sents.length) { toast(`Found ${segs.length} pauses for ${R.sents.length} sentences. Use Sync by sentence for this one.`); renderTimingNote(); return; }
     await applySentenceStarts(segs.map(x => x.s), buf.duration, false);
@@ -1218,7 +1214,7 @@ function markSent(k) {
 }
 function syncShow(i) { if (P.sync.mode === 'sent') markSent(i); else setNow(i); }
 function startSync(mode) {
-  if (!R.lesson || !R.lesson.audio) return;
+  if (!R.lesson || (!R.lesson.audio && !P.audio.src)) return;
   mode = mode === 'sent' ? 'sent' : 'word';
   stopAll(); clearNow(); P.cur = -1;
   P.sync = { i: 0, times: [], mode };
