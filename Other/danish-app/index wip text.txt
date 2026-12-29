@@ -2681,8 +2681,7 @@ async function seed() {
     if (hits && hits.length) l.storyAudios = hits;
   }
   show('library');
-}
-}
+})();
 })();
 </script>
 </body>
