@@ -2647,11 +2647,11 @@ async function seed() {
 
       for (let n = 1; n <= 999; n++) {
         try {
-          const sr = await fetch(`stories-${n}.json`);
+          const sr = await fetch('stories-' + n + '.json');
           if (!sr.ok) break;
           const sdata = await sr.json();
           for (const [idx, st] of (sdata.stories || []).entries()) {
-            const id = `claude-story-${n}-${idx}`;
+            const id = 'claude-story-' + n + '-' + idx;
             const existing = lessons.find(l => l.id === id);
             const pics = {};
             const paras = (st.scenes || []).map((sc, i) => {
@@ -2663,7 +2663,7 @@ async function seed() {
             } else {
               lessons.unshift({
                 id, lang: 'da-DK',
-                title: st.title || `Historie ${n}.${idx + 1}`,
+                title: st.title || ('Historie ' + n + '.' + (idx + 1)),
                 text: paras.join('\n\n'),
                 pics,
                 created: Date.now()
