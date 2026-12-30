@@ -2999,6 +2999,7 @@ async function seed() {
       if (it.type === 'word') {
         const k = keyOf('da-DK', it.danish);
         const r = getWord(k, 'da-DK', it.danish);
+    if (it.meaning && !r.meaning) r.meaning = it.meaning;
         if (it.audio_files && it.audio_files.length) {
           r.forvo = it.audio_files;
           if (!isMyClip(r.clip)) r.clip = { pack: true };
