@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<base href="https://geoffrey-pierson.github.io/portfolio/Other/danish-app/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="https://geoffrey-pierson.github.io/portfolio/Other/danish-app/">
 <title>Læsestue — read, listen, learn</title>
+<meta name="claude:search" content="A reading room for learning Danish. Read and listen to stories with words coloured by how well they are known, look up meanings and tags, build a picture dictionary and play match games. Stories, sounds and pictures can be loaded from a folder on the computer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap" rel="stylesheet">
@@ -161,7 +162,7 @@ h1{font-size:1.9rem;line-height:1.2} h2{font-size:1.35rem} h3{font-size:1.15rem}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
 .toolbar input[type=search]{flex:1;min-width:180px}
 .wlist{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.wrow{display:grid;grid-template-columns:52px minmax(90px,1fr) minmax(0,2fr) auto;gap:14px;align-items:center;padding:8px 14px;border-top:1px solid var(--line);cursor:pointer}
+.wrow{display:grid;grid-template-columns:52px minmax(90px,1fr) minmax(0,2fr) auto 62px;gap:14px;align-items:center;padding:8px 14px;border-top:1px solid var(--line);cursor:pointer}
 .wrow:first-child{border-top:0}
 .wrow:hover{background:var(--accent-soft)}
 .thumb{width:52px;height:40px;border-radius:6px;object-fit:contain;background:var(--bg)}
@@ -169,7 +170,15 @@ h1{font-size:1.9rem;line-height:1.2} h2{font-size:1.35rem} h3{font-size:1.15rem}
 .wrow .ww{font-family:var(--serif);font-weight:600;font-size:1.08rem}
 .wrow .mm{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pill{font-size:.78rem;font-weight:600;padding:2px 8px;border-radius:5px;white-space:nowrap}
-@media (max-width:600px){.wrow{grid-template-columns:44px 1fr auto}.wrow .mm{display:none}}
+.wrow .pill:last-child{justify-self:end}
+.dpill{border:1px solid var(--line);color:var(--muted)}
+.batch{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px;display:grid;gap:8px}
+.batch progress{width:100%;height:8px;accent-color:var(--accent)}
+.batch .btn{min-height:40px}
+.toolbar label.sel{display:flex;gap:6px;align-items:center;font-size:.88rem;color:var(--muted)}
+.toolbar label.sel select{color:var(--ink);font-size:1rem}
+.more{display:flex;justify-content:center;margin-top:12px}
+@media (max-width:600px){.wrow{grid-template-columns:44px minmax(0,1fr) auto auto;gap:8px}.wrow .mm,.dpill .long{display:none}.wrow .ww{overflow-wrap:anywhere}}
 
 /* overlay */
 .overlay{position:fixed;inset:0;background:rgba(10,18,24,.45);z-index:50;display:grid;place-items:center;padding:16px}
@@ -596,6 +605,7 @@ function lessonStats(L) {
   return c;
 }
 let editing = null;
+let addFiles = () => toast('Still loading, try again in a moment');
 let libStatus = ''; // shown in the Library while files load, or if something could not be loaded
 // redraw after background loading, without disturbing typing or an open form
 function refreshLibrary() {
@@ -680,6 +690,7 @@ function renderLibrary() {
       h('div', {}, h('h1', {}, langName(S.lang) + ' library'),
         countLine, libStatus ? h('p', { class: 'note', role: 'status', style: 'margin:.3rem 0 0' }, libStatus) : ''),
       h('div', { class: 'row' },
+        h('label', { class: 'btn', style: 'cursor:pointer' }, 'Load my files', h('input', { type: 'file', webkitdirectory: true, multiple: true, class: 'hidden', onchange: e => addFiles(e.target.files) })),
         h('button', { class: 'btn', type: 'button', onclick: exportData }, 'Back up'),
         h('label', { class: 'btn', style: 'cursor:pointer' }, 'Restore', h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', onchange: e => importData(e.target.files[0]) })),
         h('button', { class: 'btn primary', type: 'button', onclick: () => { editing = {}; renderLibrary(); } }, 'New lesson'))),
@@ -925,7 +936,7 @@ function selectWord(i) {
   R.pend = null; $('#loopSelBtn')?.classList.add('hidden');
   const side = $('#side'); side.classList.remove('closed');
   const sn = R.sents.find(x => i >= x.firstW && i <= x.lastW);
-  side.replaceChildren(wordEditor(R.keys[i], R.lang, R.words[i], { clip: () => clipForIndex(i), context: sn ? R.text.slice(sn.s, sn.e).trim() : '', fromHere: () => playFrom(i), loopSentence: () => loopSentenceOf(i), onClose: () => { side.classList.add('closed'); R.spans[i] && R.spans[i].classList.remove('sel'); R.sel = -1; } }));
+  side.replaceChildren(wordEditor(R.keys[i], R.lang, R.words[i], { hideGloss: base(R.lang) === 'da', clip: () => clipForIndex(i), context: sn ? R.text.slice(sn.s, sn.e).trim() : '', fromHere: () => playFrom(i), loopSentence: () => loopSentenceOf(i), onClose: () => { side.classList.add('closed'); R.spans[i] && R.spans[i].classList.remove('sel'); R.sel = -1; } }));
 }
 function refreshKey(k) {
   const spans = R.byKey.get(k);
@@ -998,6 +1009,8 @@ function wordEditor(k, lang, surface, opts = {}) {
   meaning.id = 'm-' + uid(); tags.id = 't-' + uid();
   const trOut = h('div', { 'aria-live': 'polite' }), tagOut = h('div', { 'aria-live': 'polite' });
   const autoNote = h('div', { class: 'note', 'aria-live': 'polite' });
+  const veil = opts.hideGloss ? ' hidden' : '';
+  const showGloss = opts.hideGloss ? h('button', { class: 'btn small', type: 'button', style: 'justify-self:start', onclick: () => { for (const x of $$('.gloss', root)) x.classList.remove('hidden'); showGloss.remove(); meaning.focus(); } }, 'Vis betydning og mærker') : '';
   const trBtn = h('button', { class: 'btn small', type: 'button' }, 'Translate');
   const tagBtn = h('button', { class: 'btn small', type: 'button' }, 'Suggest tags');
   for (const b of [trBtn, tagBtn]) { if (AI === null) b.classList.add('hidden'); aiReady.then(() => { if (!AI) b.classList.add('hidden'); }); }
@@ -1044,9 +1057,10 @@ function wordEditor(k, lang, surface, opts = {}) {
       opts.onClose ? icon('close', 'Close', opts.onClose, 'icon sheet-close') : ''),
     soundRow(k, lang, surface),
     imgbox, fileIn, aiRow,
-    h('div', { class: 'f' }, h('div', { class: 'fhead' }, h('label', { for: meaning.id }, 'Meaning'), trBtn), meaning, trOut),
+    showGloss,
+    h('div', { class: 'f gloss' + veil }, h('div', { class: 'fhead' }, h('label', { for: meaning.id }, 'Meaning'), trBtn), meaning, trOut),
     h('div', { style: 'display:grid;gap:6px' }, h('div', { class: 'f', style: 'font-weight:500;font-size:.92rem' }, 'How well do you know it?'), ladder, h('div', { class: 'kbd' }, 'Keys: 1–4, K known, X ignore, L repeat sentence, ← → next word')),
-    h('div', { class: 'f' }, h('div', { class: 'fhead' }, h('label', { for: tags.id }, 'Tags (for the picture book)'), tagBtn), tags, tagOut),
+    h('div', { class: 'f gloss' + veil }, h('div', { class: 'fhead' }, h('label', { for: tags.id }, 'Tags (for the picture book)'), tagBtn), tags, tagOut),
     h('div', { class: 'links' },
       opts.fromHere ? h('a', { href: '#', onclick: e => { e.preventDefault(); opts.fromHere(); } }, 'Play from here') : '',
       opts.loopSentence ? h('a', { href: '#', onclick: e => { e.preventDefault(); opts.loopSentence(); } }, 'Repeat this sentence') : '',
@@ -1207,7 +1221,8 @@ function ttsFrom(wi) {
 
 /* timing */
 // tapped or auto-synced timing belongs to the take it was made with; other takes use an estimate
-const takeTimings = L => L.timings && (!L.timingTake || L.timingTake === P.take) ? L.timings : null;
+const takeKey = () => ((R.lesson && R.lesson.storyAudios || []).find(x => x.url === P.take) || {}).key || '';
+const takeTimings = L => L.timings && (!L.timingTake || L.timingTake === takeKey()) ? L.timings : null;
 function buildStarts() {
   const n = R.words.length, L = R.lesson, d = P.audio.duration;
   if (!n) return null;
@@ -1274,7 +1289,7 @@ async function applySentenceStarts(taps, dur, partial) {
     const b = a + Math.max(0.3, (bEnd - a) * 0.9);
     proportional(sn.firstW, sn.lastW, a, b).forEach((v, j) => out[sn.firstW + j] = v);
   }
-  R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'sentences'; R.lesson.timingTake = P.take;
+  R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'sentences'; R.lesson.timingTake = takeKey();
   await idb.put('lessons', R.lesson).catch(() => {});
 }
 async function autoSyncSentences() {
@@ -1404,7 +1419,7 @@ async function finishSync() {
     toast(s.i >= R.sents.length ? 'Sentence timing saved' : `Timing saved for ${s.i} sentences; the rest is estimated`);
   } else if (s.mode !== 'sent' && s.i >= 2) {
     const out = new Array(n).fill(null); for (let i = 0; i < s.i; i++) out[i] = s.times[i];
-    R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'words'; R.lesson.timingTake = P.take;
+    R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'words'; R.lesson.timingTake = takeKey();
     await idb.put('lessons', R.lesson).catch(() => {});
     toast(s.i >= n ? 'Timing saved' : `Timing saved for ${s.i} words; the rest is estimated`);
   }
@@ -1474,11 +1489,18 @@ Reply with only JSON like {"translation":"the sea"}`, { modelTier: 'quick' });
 async function aiAutoFill(word, lang, context, existing, needMeaning, needTags) {
   await aiReady; if (!AI) throw { code: 'unavailable' };
   const res = await AI.json(`A beginner learning ${langName(lang)} clicked the word "${word}"${context ? ` in this sentence: "${context}"` : ''}.
-${needMeaning ? `Give its English meaning as used here: 1 to 4 words, lowercase unless a name. If it is an inflected form you may add the base form, like "drinks (at drikke)".\n` : ''}${needTags ? `Give 1 or 2 short lowercase English topic tags, like animals, food, drink, nature, home, time, actions, describing words, or "basics" for small grammar words.${existing.length ? ` Reuse these when they fit: ${existing.join(', ')}.` : ''}\n` : ''}Reply with only JSON like {"meaning":"the dog","tags":["animals"]}`, { modelTier: 'quick' });
+${needMeaning ? `Give its English meaning as used here: 1 to 4 words, lowercase unless a name. If it is an inflected form you may add the base form, like "drinks (at drikke)".\n` : ''}${needTags ? base(lang) === 'da' ? CAT_RULES + '\n' : `Give 1 or 2 short lowercase English topic tags, like animals, food, drink, nature, home, time, actions, describing words, or "basics" for small grammar words.${existing.length ? ` Reuse these when they fit: ${existing.join(', ')}.` : ''}\n` : ''}Reply with only JSON like {"meaning":"the dog","tags":["${base(lang) === 'da' ? 'dyr' : 'animals'}"]}`, { modelTier: 'quick' });
+  if (res && base(lang) === 'da') res.tags = cleanCats(res.tags);
   return { meaning: needMeaning && res && typeof res.meaning === 'string' ? res.meaning.trim().slice(0, 120) : '', tags: needTags && res && Array.isArray(res.tags) ? res.tags.filter(t => typeof t === 'string').map(t => t.trim().toLowerCase().replace(/,/g, '')).filter(Boolean).slice(0, 2) : [] };
 }
 async function aiTags(word, lang, meaning, existing) {
   await aiReady; if (!AI) throw { code: 'unavailable' };
+  if (base(lang) === 'da') {
+    const res = await AI.json(`Sort the Danish word "${word}"${meaning ? ` (meaning: "${meaning}")` : ''} into a topic for a learner's picture dictionary.
+${CAT_RULES}
+Reply with only JSON like {"tags":["dyr"]}`, { modelTier: 'quick' });
+    return cleanCats(res && res.tags);
+  }
   const res = await AI.json(`Suggest topic tags for grouping the ${langName(lang)} word "${word}"${meaning ? ` (meaning: "${meaning}")` : ''} in a learner's picture dictionary.
 ${existing.length ? `Tags already in use (reuse these when they fit): ${existing.join(', ')}\n` : ''}Give 1 to 3 tags, each one short lowercase English word or two, broad topics like animals, food, nature, home, family, weather, time, body, clothes, actions, feelings, places.
 Reply with only JSON like {"tags":["animals","pets"]}`, { modelTier: 'quick' });
@@ -1496,6 +1518,168 @@ Reply with only JSON like {"items":[{"word":"hund","tags":["animals"]},{"word":"
   return (res && res.items) || [];
 }
 const tagging = { busy: false, done: new Set() };
+
+/* ---------- Danish topics: ten fixed tags that Picture book and Match group by ---------- */
+const CATS = ['dyr', 'mad', 'natur', 'vejr', 'krop', 'hjem', 'tid', 'handling', 'beskrivelse', 'sted'];
+// tags written by earlier versions still count towards a topic; the saved tags themselves are not changed
+const CAT_ALIAS = Object.fromEntries(Object.entries({
+  dyr: 'animals,animal,pets,birds,fish,insects', mad: 'food,drink,drinks,food & drink,meals,fruit,vegetables', natur: 'nature,plants,sea,trees,flowers', vejr: 'weather,seasons',
+  krop: 'body,clothes,clothing,health', hjem: 'home,family,people,house,kitchen,furniture,objects,tools', tid: 'time,days,months', handling: 'actions,action,verbs,verb',
+  beskrivelse: 'describing words,adjectives,colours,colors,feelings,emotions,numbers,basics', sted: 'places,place,travel,transport,school,work,city' }).flatMap(([c, l]) => l.split(',').map(a => [a, c])));
+const catsOf = r => r.lang === 'da' ? [...new Set(tagsOf(r).map(t => CATS.includes(t) ? t : CAT_ALIAS[t]).filter(Boolean))] : [];
+const cleanCats = a => [...new Set((Array.isArray(a) ? a : [a]).filter(t => typeof t === 'string').map(t => t.trim().toLowerCase()).filter(t => CATS.includes(t)))].slice(0, 2);
+const needsFill = r => !catsOf(r).length || !(r.meaning || '').trim();
+const CAT_RULES = `Choose 1 topic tag (2 only if both clearly fit) from exactly this list: ${CATS.join(', ')}.
+dyr = animals; mad = food and drink; natur = nature, plants, landscape, sea, sky; vejr = weather and seasons; krop = body, health, clothes; hjem = home, household things, tools, family and people; tid = time words; handling = verbs and actions; beskrivelse = adjectives, colours, feelings, numbers, and small grammar words that fit nowhere else; sted = places, direction, travel, vehicles, school, work.`;
+
+async function aiFillBatch(rs, signal) {
+  const res = await AI.json(`You are preparing a dictionary for a learner of Danish. For every Danish word or phrase below give a topic tag and a short English meaning.
+${CAT_RULES}
+Meaning: 1 to 5 words, lowercase unless a name. For an inflected form add the base form, like "the dog (hund)". If a word has two common unrelated meanings give both, like "train; took (at tage)". If you do not know a word, leave it out. Do not guess.
+Words:
+${rs.map(r => r.word + ((r.meaning || '').trim() ? ` (learner's note: ${r.meaning.trim().slice(0, 60)})` : '')).join('\n')}
+Reply with only JSON like {"items":[["hunden",["dyr"],"the dog (hund)"],["løber",["handling"],"runs (at løbe)"]]}, one item per word, repeating the Danish word exactly as written, without the note.`, { modelTier: 'default', cache: false, signal });
+  const out = new Map();
+  for (const it of (res && Array.isArray(res.items) ? res.items : [])) if (Array.isArray(it) && typeof it[0] === 'string') out.set(it[0].normalize('NFC').trim().toLocaleLowerCase(), { cats: cleanCats(it[1]), meaning: typeof it[2] === 'string' ? it[2].trim().slice(0, 120) : '' });
+  return out;
+}
+// one IndexedDB transaction for the whole batch, so a batch is saved completely or not at all
+async function saveWordBatch(rs) {
+  if (!rs.length) return;
+  if (!idb.db) { for (const r of rs) await idb.put('words', r); return; }
+  await idb.tx('words', 'readwrite', st => { for (const r of rs) st.put(r); });
+}
+// Fills in only what is blank. ctl: { stop, abort } lets the Words tab pause it.
+async function fillWords(recs, onProgress, ctl = {}) {
+  await aiReady; if (!AI) throw { code: 'unavailable' };
+  const queue = []; for (let i = 0; i < recs.length; i += 50) queue.push(recs.slice(i, i + 50));
+  let done = 0, waits = 0;
+  onProgress && onProgress(0, recs.length);
+  while (queue.length && !ctl.stop) {
+    const chunk = queue[0], known = new Set(chunk.filter(r => words.has(r.key)).map(r => r.key));
+    ctl.abort = new AbortController();
+    let got;
+    try { got = await aiFillBatch(chunk, ctl.abort.signal); waits = 0; }
+    catch (e) {
+      const c = e && e.code;
+      if (c === 'rate_limited' && waits < 3) { // wait longer each time, then give up
+        const until = Date.now() + 20000 * ++waits;
+        onProgress && onProgress(done, recs.length, 'Claude is busy, waiting a moment');
+        while (Date.now() < until && !ctl.stop) await new Promise(r => setTimeout(r, 300));
+        continue;
+      }
+      if (c === 'invalid_json') { // garbled answer: try smaller pieces, then leave those words for next time
+        queue.shift(); if (chunk.length > 12) { const m = chunk.length >> 1; queue.unshift(chunk.slice(0, m), chunk.slice(m)); }
+        continue;
+      }
+      if (ctl.stop) break;
+      throw e;
+    }
+    queue.shift();
+    const changed = [];
+    for (const rec of chunk) {
+      const it = got.get(rec.word.normalize('NFC')), cur = words.get(rec.key) || (known.has(rec.key) ? null : rec); // null: deleted meanwhile
+      if (!it || !cur) continue;
+      let ch = false;
+      if (!catsOf(cur).length && it.cats.length) { cur.tags = [...tagsOf(cur), ...it.cats].join(', '); ch = true; }
+      if (!(cur.meaning || '').trim() && it.meaning) { cur.meaning = it.meaning; ch = true; }
+      if (ch) { cur.updated = Date.now(); words.set(cur.key, cur); changed.push(cur); }
+      if (!needsFill(cur)) done++;
+    }
+    try { await saveWordBatch(changed); } catch (e) { throw { code: 'storage' }; }
+    for (const r of changed) if (R.byKey.has(r.key) || $('.editor[data-key]')) refreshKey(r.key);
+    onProgress && onProgress(done, recs.length);
+  }
+  return done;
+}
+// state of the button on the Words tab; lives outside the tab so a run carries on while you read
+const BATCH = { on: false, done: 0, total: 0, msg: '', ctl: null };
+const untagged = () => [...words.values()].filter(r => r.lang === 'da' && r.level !== -1 && needsFill(r));
+const num = n => n.toLocaleString('en-US');
+function paintBatch() {
+  const btn = $('#batchBtn'), st = $('#batchStatus'), pr = $('#batchProg'); if (!btn) return;
+  const left = BATCH.on ? 0 : untagged().length;
+  btn.textContent = !BATCH.on ? 'Auto-tag all untagged words' : BATCH.ctl.stop ? 'Stop now' : 'Pause';
+  btn.classList.toggle('primary', !BATCH.on && left > 0);
+  btn.disabled = AI === null || (!BATCH.on && !left);
+  pr.classList.toggle('hidden', !BATCH.on); pr.max = BATCH.total || 1; pr.value = BATCH.done;
+  st.textContent = AI === null ? 'Auto-tagging works when the app is open in Claude.'
+    : BATCH.on ? `Tagged ${num(BATCH.done)} / ${num(BATCH.total)} words…` + (BATCH.ctl.stop ? ' Pausing after this batch.' : BATCH.msg ? ` ${BATCH.msg}.` : '')
+    : (BATCH.msg ? BATCH.msg + ' ' : '') + (left ? `${num(left)} word${left === 1 ? " still needs" : "s still need"} a topic or a meaning.` : 'Every word has a topic and a meaning.');
+}
+async function runBatch() {
+  if (BATCH.on) { if (BATCH.ctl.stop) BATCH.ctl.abort && BATCH.ctl.abort.abort(); BATCH.ctl.stop = true; paintBatch(); return; }
+  if (tagging.busy) { toast('Already tagging a story, one moment'); return; }
+  const C = corpus('da'), rs = untagged().sort((a, b) => C.count(b.word) - C.count(a.word)); // most useful words first
+  if (!rs.length) return;
+  tagging.busy = true; Object.assign(BATCH, { on: true, done: 0, total: rs.length, msg: '', ctl: {} }); paintBatch();
+  let end = '';
+  try {
+    await fillWords(rs, (a, b, m) => { BATCH.done = a; BATCH.msg = m || ''; paintBatch(); if (WF.draw && !$('#v-words .wlist')?.contains(document.activeElement)) WF.draw(); }, BATCH.ctl);
+    end = BATCH.ctl.stop ? `Paused. ${num(BATCH.done)} words tagged and saved.` : `Done. ${num(BATCH.done)} words tagged and saved.`;
+  } catch (e) {
+    const c = e && e.code;
+    end = `Paused after ${num(BATCH.done)} words. ` + (c === 'not_granted' ? 'The app needs permission to use your Claude account; reload the page to be asked again.' : c === 'rate_limited' ? 'Your Claude usage limit was reached; carry on later.' : c === 'storage' ? 'The browser could not save the last batch; it may be out of space.' : 'Claude did not answer; click to carry on.');
+  }
+  tagging.busy = false; BATCH.on = false; BATCH.msg = end; paintBatch(); if (WF.draw) WF.draw();
+}
+
+/* ---------- difficulty: how often a word is in the stories, plus its length and whether it is a compound ---------- */
+const LESSON_WORDS = new WeakMap();
+let CORPUS = null;
+function corpus(lang) {
+  const ls = lessons.filter(l => !l.pack && l.text && base(l.lang) === lang);
+  const sig = lang + '|' + ls.length + '|' + words.size + '|' + ls.reduce((n, l) => (n * 31 + l.text.length) % 2147483647, 7);
+  if (CORPUS && CORPUS.sig === sig) return CORPUS;
+  const freq = new Map(), texts = [];
+  for (const l of ls) {
+    let c = LESSON_WORDS.get(l);
+    if (!c || c.text !== l.text) { c = { text: l.text, toks: tokenize(l.text, l.lang).filter(t => t.word).map(t => t.t.toLocaleLowerCase()) }; LESSON_WORDS.set(l, c); }
+    for (const w of c.toks) freq.set(w, (freq.get(w) || 0) + 1);
+    texts.push(' ' + c.toks.join(' ') + ' ');
+  }
+  const all = texts.join('|'), vocab = new Set(freq.keys());
+  for (const r of words.values()) if (r.lang === lang && !/\s/.test(r.word)) vocab.add(r.word);
+  const ref = Math.max(20, [...freq.values()].sort((a, b) => b - a)[9] || 0);
+  const ENDS = lang === 'da' ? ['erne', 'ene', 'ede', 'en', 'et', 'er', 'ne', 'te', 'e', 'n', 'r', 't', 's'] : [];
+  const NOT_PART = new Set(['erne', 'ene', 'ede', 'ende', 'ere', 'est', 'hed', 'lig', 'eren', 'ning']);
+  const parts = w => w.split(/[^\p{L}\p{M}\p{N}'’-]+/u).filter(Boolean);
+  const counts = new Map();
+  const count = w => {
+    if (counts.has(w)) return counts.get(w);
+    const p = parts(w); let n = 0;
+    if (p.length < 2) n = freq.get(p[0] || w) || 0;
+    else { const q = ' ' + p.join(' ') + ' '; for (let i = all.indexOf(q); i >= 0; i = all.indexOf(q, i + q.length - 1)) n++; }
+    counts.set(w, n); return n;
+  };
+  // "hund" also gets credit when the stories say "hunden"
+  const family = w => {
+    let n = freq.get(w) || 0; if (w.length < 3) return n;
+    for (const e of ENDS) {
+      n = Math.max(n, (freq.get(w + e) || 0) * 0.6);
+      if (w.endsWith(e) && w.length - e.length >= 3) n = Math.max(n, (freq.get(w.slice(0, -e.length)) || 0) * 0.6);
+    }
+    return n;
+  };
+  const compound = w => {
+    if (w.length < 7) return false; if (w.includes('-')) return true;
+    for (let i = 3; i <= w.length - 3; i++) {
+      const a = w.slice(0, i), b = w.slice(i);
+      if (!vocab.has(b) || NOT_PART.has(b)) continue;
+      if (vocab.has(a) || (/[se]$/.test(a) && a.length > 3 && vocab.has(a.slice(0, -1)))) return true;
+    }
+    return false;
+  };
+  const one = w => {
+    const ease = 0.2 + 0.8 * Math.min(1, Math.log(1 + family(w)) / Math.log(1 + ref));
+    return (1 - ease) * 0.65 + Math.min(0.25, Math.max(0, w.length - 4) * 0.035) + (compound(w) ? 0.1 : 0);
+  };
+  const diffs = new Map();
+  // a phrase is as hard as its hardest word
+  const diff = w => { if (!diffs.has(w)) { const s = Math.max(...(parts(w).length ? parts(w) : [w]).map(one)); diffs.set(w, { score: s, band: s < 0.36 ? 'A1' : s < 0.63 ? 'A2' : 'B' }); } return diffs.get(w); };
+  return CORPUS = { sig, count, diff };
+}
+const BANDS = { A1: 'A1 · Core', A2: 'A2 · Common', B: 'B1/B2 · Advanced' };
 async function autoTagWords(recs, lang, onProgress) {
   const existing = () => [...new Set([...words.values()].filter(r => r.lang === base(lang)).flatMap(tagsOf))].slice(0, 60);
   let tagged = 0;
@@ -1518,7 +1702,7 @@ async function autoTagLesson(L) {
   const recs = [];
   for (const [k, spans] of R.byKey) {
     if (R.nameLike.get(k) || lvl(k) === -1) continue;
-    const r = words.get(k); if (r && (r.tags || '').trim()) continue;
+    const r = words.get(k); if (r && (base(L.lang) === 'da' ? catsOf(r).length : (r.tags || '').trim())) continue;
     recs.push(r || blankWord(k, L.lang, spans[0].textContent));
   }
   tagging.done.add(L.id);
@@ -1526,7 +1710,7 @@ async function autoTagLesson(L) {
   tagging.busy = true;
   const st = () => $('#tagstatus');
   try {
-    const n = await autoTagWords(recs, L.lang, (a, b) => { const e = st(); if (e && R.lesson === L) e.textContent = `Adding tags… ${a} of ${b}`; });
+    const n = await (base(L.lang) === 'da' ? (f => fillWords(recs, f)) : (f => autoTagWords(recs, L.lang, f)))((a, b) => { const e = st(); if (e && R.lesson === L) e.textContent = `Adding tags… ${a} of ${b}`; });
     const e = st(); if (e && R.lesson === L) { e.textContent = n ? `Tagged ${n} words` : ''; setTimeout(() => { if (st() === e) e.textContent = ''; }, 4000); }
   } catch (err) { const e = st(); if (e && R.lesson === L) e.textContent = 'Automatic tagging paused: ' + aiErr(err); tagging.done.delete(L.id); }
   tagging.busy = false;
@@ -1542,23 +1726,40 @@ Reply with only JSON like {"items":[{"word":"hund","emoji":"🐕"},{"word":"det"
 }
 
 /* ---------- words list ---------- */
-const WF = { q: '', f: 'all' };
+const WF = { q: '', f: 'all', limit: 500, draw: null };
 function renderWords() {
   const root = $('#v-words');
-  const list = h('div');
+  const list = h('div'), da = base(S.lang) === 'da';
   const draw = () => {
+    const C = corpus(base(S.lang)), sort = S.wordSort || 'easy', band = S.wordDiff || 'all';
     const q = WF.q.trim().toLocaleLowerCase();
     let rs = [...words.values()].filter(r => r.lang === base(S.lang));
     rs = rs.filter(r => {
-      if (q && !(r.word.includes(q) || (r.meaning || '').toLocaleLowerCase().includes(q) || (r.tags || '').toLocaleLowerCase().includes(q))) return false;
+      if (q && !(r.word.includes(q) || (r.meaning || '').toLocaleLowerCase().includes(q) || (r.tags || '').toLocaleLowerCase().includes(q) || catsOf(r).includes(q))) return false;
+      if (band !== 'all' && C.diff(r.word).band !== band) return false;
       switch (WF.f) { case 'learning': return r.level >= 1 && r.level <= 4; case 'known': return r.level === 5; case 'new': return r.level === 0; case 'ignored': return r.level === -1; case 'pics': return !!r.img; case 'nopics': return !r.img && r.level !== -1; default: return r.level !== -1; }
-    }).sort((a, b) => (b.updated || 0) - (a.updated || 0));
-    list.replaceChildren(rs.length ? h('div', { class: 'wlist' }, rs.slice(0, 500).map(r => h('div', { class: 'wrow', tabindex: 0, onclick: () => editWordModal(r, draw), onkeydown: e => e.key === 'Enter' && editWordModal(r, draw) },
+    });
+    const abc = new Intl.Collator(S.lang), byEase = (a, b) => C.diff(a.word).score - C.diff(b.word).score || C.count(b.word) - C.count(a.word) || abc.compare(a.word, b.word);
+    rs.sort(sort === 'hard' ? (a, b) => byEase(b, a) : sort === 'freq' ? (a, b) => C.count(b.word) - C.count(a.word) || abc.compare(a.word, b.word)
+      : sort === 'abc' ? (a, b) => abc.compare(a.word, b.word) : sort === 'recent' ? (a, b) => (b.updated || 0) - (a.updated || 0) : byEase);
+    const shown = Math.min(rs.length, WF.limit);
+    count.textContent = rs.length ? (shown < rs.length ? `Showing ${num(shown)} of ${num(rs.length)} words` : `${num(rs.length)} word${rs.length === 1 ? '' : 's'}`) : '';
+    list.replaceChildren(rs.length ? h('div', { class: 'wlist' }, rs.slice(0, WF.limit).map(r => h('div', { class: 'wrow', tabindex: 0, onclick: () => editWordModal(r, draw), onkeydown: e => e.key === 'Enter' && editWordModal(r, draw) },
       r.img ? h('img', { class: 'thumb', src: r.img, alt: '' }) : h('span', { class: 'thumb none' }),
-      h('span', { class: 'ww', lang: S.lang }, r.word), h('span', { class: 'mm' }, r.meaning || ''),
+      h('span', { class: 'ww', lang: S.lang }, r.word), h('span', { class: 'mm' }, [r.meaning, da ? catsOf(r).join(', ') : ''].filter(Boolean).join(' · ')),
+      dpill(C, r.word),
       h('span', { class: 'pill ' + (r.level >= 0 && r.level <= 4 ? 'l' + r.level : ''), style: r.level === 5 ? 'color:var(--good)' : r.level === -1 ? 'color:var(--muted)' : '' }, LEVEL_LABEL[r.level])))) :
-      h('div', { class: 'empty' }, words.size ? 'No words match.' : 'Words you mark while reading, or add here, show up in this list.'));
+      h('div', { class: 'empty' }, words.size ? 'No words match.' : 'Words you mark while reading, or add here, show up in this list.'),
+      shown < rs.length ? h('div', { class: 'more' }, h('button', { class: 'btn', type: 'button', onclick: () => { WF.limit += 500; draw(); } }, 'Show 500 more')) : '');
   };
+  WF.draw = draw; WF.limit = 500;
+  const count = h('div', { class: 'note', style: 'margin:-6px 0 8px', 'aria-live': 'polite' });
+  const dpill = (C, w) => { const d = C.diff(w).band, [a, b] = BANDS[d].split(' · '), n = C.count(w); return h('span', { class: 'pill dpill', title: `${BANDS[d]}, ${num(n)}× in your stories` }, a, h('span', { class: 'long' }, ' · ' + b)); };
+  const pick = (id, label, key, def, opts) => h('label', { class: 'sel', for: id }, label, h('select', { id, onchange: e => { S[key] = e.target.value; saveS(); WF.limit = 500; draw(); } }, opts.map(([v, t]) => h('option', { value: v, selected: (S[key] || def) === v }, t))));
+  const diffSel = pick('wordDiff', 'Difficulty', 'wordDiff', 'all', [['all', 'All'], ...Object.entries(BANDS)]);
+  const sortSel = pick('wordSort', 'Sort by', 'wordSort', 'easy', [['easy', 'Easiest → Hardest'], ['hard', 'Hardest → Easiest'], ['freq', 'Most frequent in stories'], ['abc', 'Alphabetical'], ['recent', 'Recently changed']]);
+  const batchBar = da ? h('div', { class: 'batch' }, h('div', { class: 'row' }, h('button', { class: 'btn', type: 'button', id: 'batchBtn', onclick: runBatch }), h('span', { class: 'note stat', id: 'batchStatus', role: 'status', style: 'flex:1;min-width:200px' })),
+    h('progress', { id: 'batchProg', class: 'hidden', 'aria-label': 'Words tagged' })) : '';
   const search = h('input', { type: 'search', placeholder: 'Search words, meanings, tags', value: WF.q, oninput: e => { WF.q = e.target.value; draw(); } });
   const filt = h('select', { 'aria-label': 'Filter', onchange: e => { WF.f = e.target.value; draw(); } },
     [['all', 'All words'], ['learning', 'Learning (1–4)'], ['known', 'Known'], ['new', 'New'], ['pics', 'With pictures'], ['nopics', 'Without pictures'], ['ignored', 'Ignored']].map(([v, t]) => h('option', { value: v, selected: WF.f === v }, t)));
@@ -1605,9 +1806,9 @@ function renderWords() {
   } }, 'Add pictures to words without one');
   if (AI === null) bulk.classList.add('hidden');
   aiReady.then(() => { if (!AI) bulk.classList.add('hidden'); });
-  root.replaceChildren(h('div', { class: 'lib-head' }, h('div', {}, h('h1', {}, langName(S.lang) + ' words'), h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, 'Add pictures here to use words in the picture book and match game.')), h('div', { style: 'display:grid;gap:8px;justify-items:end' }, h('div', { class: 'row' }, tagAll, bulk, reset), autoBox)),
-    h('div', { class: 'toolbar' }, search, filt, h('button', { class: 'btn', type: 'button', onclick: () => wordAudioModal(draw) }, 'Word audio'), h('button', { class: 'btn primary', type: 'button', onclick: () => addWordModal(draw) }, 'Add word')), list);
-  draw();
+  root.replaceChildren(h('div', { class: 'lib-head' }, h('div', {}, h('h1', {}, langName(S.lang) + ' words'), h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, 'Add pictures here to use words in the picture book and match game.')), h('div', { style: 'display:grid;gap:8px;justify-items:end' }, h('div', { class: 'row' }, da ? '' : tagAll, bulk, reset), autoBox)), batchBar,
+    h('div', { class: 'toolbar' }, search, filt, diffSel, sortSel, h('button', { class: 'btn', type: 'button', onclick: () => wordAudioModal(draw) }, 'Word audio'), h('button', { class: 'btn primary', type: 'button', onclick: () => addWordModal(draw) }, 'Add word')), count, list);
+  draw(); paintBatch(); aiReady.then(paintBatch);
 }
 /* ---------- word audio packs: one recording of many words, split on the pauses ---------- */
 async function findSpeechSegments(buf, want) {
@@ -1713,9 +1914,11 @@ const B = { tag: '', mode: 'browse', target: null };
 function renderBook() {
   const root = $('#v-book');
   const all = [...words.values()].filter(r => r.lang === base(S.lang) && r.img && r.level !== -1);
-  const tags = [...new Set(all.flatMap(tagsOf))].sort();
-  if (B.tag && !tags.includes(B.tag)) B.tag = '';
-  const items = all.filter(r => !B.tag || tagsOf(r).includes(B.tag)).sort((a, b) => a.word.localeCompare(b.word, S.lang));
+  const da = base(S.lang) === 'da', groups = r => da ? [...new Set([...catsOf(r), ...tagsOf(r).filter(t => !CAT_ALIAS[t])])] : tagsOf(r);
+  const every = [...new Set(all.flatMap(groups))].sort();
+  const tags = da ? CATS.filter(c => every.includes(c)) : every, extra = da ? every.filter(t => !CATS.includes(t)) : [];
+  if (B.tag && !every.includes(B.tag)) B.tag = '';
+  const items = all.filter(r => !B.tag || groups(r).includes(B.tag)).sort((a, b) => a.word.localeCompare(b.word, S.lang));
   const head = h('div', { class: 'lib-head' },
     h('div', {}, h('h1', {}, 'Picture book'), h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, B.mode === 'browse' ? 'Tap a picture to hear the word.' : 'Listen, then tap the matching picture.')),
     h('div', { class: 'row' },
@@ -1724,8 +1927,9 @@ function renderBook() {
         h('button', { class: 'chip', type: 'button', 'aria-pressed': String(B.mode === 'find'), onclick: () => { B.mode = 'find'; B.target = null; renderBook(); } }, 'Find it')),
       h('label', { class: 'row note', style: 'gap:6px' }, h('input', { type: 'checkbox', checked: S.showWords, onchange: e => { S.showWords = e.target.checked; saveS(); renderBook(); } }), 'Show words')));
   if (!all.length) { root.replaceChildren(head, h('div', { class: 'empty' }, 'Words with a picture appear here. Add a picture to any word while reading, or under Words.')); return; }
-  const chips = tags.length ? h('div', { class: 'chips', style: 'margin-bottom:14px' }, h('button', { class: 'chip', type: 'button', 'aria-pressed': String(!B.tag), onclick: () => { B.tag = ''; B.target = null; renderBook(); } }, 'All'),
-    tags.map(t => h('button', { class: 'chip', type: 'button', 'aria-pressed': String(B.tag === t), onclick: () => { B.tag = t; B.target = null; renderBook(); } }, t))) : '';
+  const chips = every.length ? h('div', { class: 'chips', style: 'margin-bottom:14px' }, h('button', { class: 'chip', type: 'button', 'aria-pressed': String(!B.tag), onclick: () => { B.tag = ''; B.target = null; renderBook(); } }, 'All'),
+    tags.map(t => h('button', { class: 'chip', type: 'button', 'aria-pressed': String(B.tag === t), onclick: () => { B.tag = t; B.target = null; renderBook(); } }, t)),
+    extra.length ? h('select', { id: 'bookTag', 'aria-label': 'Flere mærker', onchange: e => { B.tag = e.target.value; B.target = null; renderBook(); } }, h('option', { value: '' }, 'Flere mærker…'), extra.map(t => h('option', { value: t, selected: B.tag === t }, t))) : '') : '';
   let prompt = '';
   if (B.mode === 'find') {
     if (items.length < 2) prompt = h('div', { class: 'prompt' }, 'Find it needs at least two pictures in this group.');
@@ -1758,21 +1962,26 @@ function renderBook() {
 
 /* ---------- match game ---------- */
 let M = null;
-function matchPool() {
-  return [...words.values()].filter(r => r.lang === base(S.lang) && r.level !== -1 && (S.matchMode === 'img' ? !!r.img : !!(r.meaning || '').trim()) && (S.matchPool === 'all' || (r.level >= 1 && r.level <= 4)));
+// Danish cards never show English, so Danish always plays with pictures
+const matchMode = () => base(S.lang) === 'da' ? 'img' : S.matchMode;
+function matchPool(anyCat) {
+  return [...words.values()].filter(r => r.lang === base(S.lang) && r.level !== -1 && (matchMode() === 'img' ? !!r.img : !!(r.meaning || '').trim()) && (S.matchPool === 'all' || (r.level >= 1 && r.level <= 4)) && (anyCat || base(S.lang) !== 'da' || !S.matchCat || catsOf(r).includes(S.matchCat)));
 }
 function renderMatchSetup() {
   if (M && M.timer) clearInterval(M.timer); M = null;
+  const da = base(S.lang) === 'da', wide = da ? matchPool(true) : [], cats = CATS.filter(c => wide.some(r => catsOf(r).includes(c)));
+  if (da && S.matchCat && !cats.includes(S.matchCat)) S.matchCat = '';
   const root = $('#v-match'); const pool = matchPool();
-  const seg = (key, opts) => h('div', { class: 'chips', role: 'group' }, opts.map(([v, t]) => h('button', { class: 'chip', type: 'button', 'aria-pressed': String(S[key] === v), onclick: () => { S[key] = v; saveS(); renderMatchSetup(); } }, t)));
+  const seg = (key, opts) => h('div', { class: 'chips', role: 'group' }, opts.map(([v, t]) => h('button', { class: 'chip', type: 'button', 'aria-pressed': String((S[key] ?? '') === v), onclick: () => { S[key] = v; saveS(); renderMatchSetup(); } }, t)));
   root.replaceChildren(
     h('div', { class: 'lib-head' }, h('div', {}, h('h1', {}, 'Match'), h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, 'Pair each word with its partner. A right match makes the word a step more familiar; a miss moves it back a step.'))),
     h('div', { class: 'form' },
-      h('div', { class: 'row' }, h('span', { style: 'min-width:120px;font-weight:500' }, 'Match words to'), seg('matchMode', [['img', 'Pictures'], ['mean', 'Meanings']])),
+      da ? '' : h('div', { class: 'row' }, h('span', { style: 'min-width:120px;font-weight:500' }, 'Match words to'), seg('matchMode', [['img', 'Pictures'], ['mean', 'Meanings']])),
+      cats.length ? h('div', { class: 'row' }, h('span', { style: 'min-width:120px;font-weight:500' }, 'Topic'), seg('matchCat', [['', 'All'], ...cats.map(c => [c, `${c} (${wide.filter(r => catsOf(r).includes(c)).length})`])])) : '',
       h('div', { class: 'row' }, h('span', { style: 'min-width:120px;font-weight:500' }, 'Use'), seg('matchPool', [['learning', 'Words I am learning (1–4)'], ['all', 'All my words']])),
       h('div', { class: 'row' }, h('span', { style: 'min-width:120px;font-weight:500' }, 'Pairs'), seg('pairs', [[4, '4'], [6, '6'], [8, '8']])),
       h('div', { class: 'row' }, h('button', { class: 'btn primary', type: 'button', disabled: pool.length < 2, onclick: startMatch }, 'Start'),
-        h('span', { class: 'note' }, pool.length < 2 ? `You need at least 2 words with ${S.matchMode === 'img' ? 'a picture' : 'a meaning'} in this group. You have ${pool.length}.` : `${pool.length} words available.`))));
+        h('span', { class: 'note' }, pool.length < 2 ? `You need at least 2 words with ${matchMode() === 'img' ? 'a picture' : 'a meaning'} in this group. You have ${pool.length}.` : `${pool.length} words available.`))));
 }
 function startMatch() {
   const pool = shuffle(matchPool()).slice(0, S.pairs);
@@ -1781,8 +1990,8 @@ function startMatch() {
   const clock = h('span', { class: 'stat' }, '0:00'), miss = h('span', { class: 'stat' }, '0');
   M.timer = setInterval(() => clock.textContent = fmt((Date.now() - M.t0) / 1000), 500);
   const board = h('div', { class: 'board' }, tiles.map(t => {
-    const el = h('div', { class: 'tile' + (t.side === 'o' && S.matchMode === 'mean' ? ' mean' : ''), tabindex: 0, role: 'button' },
-      t.side === 'w' ? h('span', { lang: S.lang }, t.r.word) : S.matchMode === 'img' ? h('img', { src: t.r.img, alt: 'Picture' }) : t.r.meaning);
+    const el = h('div', { class: 'tile' + (t.side === 'o' && matchMode() === 'mean' ? ' mean' : ''), tabindex: 0, role: 'button' },
+      t.side === 'w' ? h('span', { lang: S.lang }, t.r.word) : matchMode() === 'img' ? h('img', { src: t.r.img, alt: 'Picture' }) : t.r.meaning);
     const act = async () => {
       if (M.lock || el.classList.contains('done')) return;
       if (t.side === 'w') speakWord(t.r.word, S.lang);
@@ -2723,6 +2932,7 @@ async function seed() {
   }
   // media_manifest.json first; GitHub's file list only if that can't be used; then the last good list
   async function siteFiles() {
+    if (local.size) return [...local.keys()].filter(p => /^(audio|story_audio|images)\//i.test(p));
     const listed = await manifestFiles();
     if (listed) { saveFileList(listed); return listed; }
     try {
@@ -2738,11 +2948,38 @@ async function seed() {
       console.warn('File list from GitHub failed:', e);
       let saved = null; try { saved = JSON.parse(localStorage.getItem('ls-site-files') || 'null'); } catch (e2) {}
       if (Array.isArray(saved)) { problems.push('GitHub could not be reached for the list of recordings and pictures, so the last saved list is in use. Brand-new files may be missing; reload later to pick them up.'); return saved; }
-      problems.push('GitHub could not be reached for the list of recordings and pictures, so some are missing. GitHub limits how often it can be asked; wait up to an hour, then reload.');
+      problems.push('To add your stories, recordings and pictures, click "Load my files" and choose your danish-app folder.');
       return [];
     }
   }
-  const getJSON = async (url, fallback) => { try { const r = await fetch(url); return r.ok ? await r.json() : fallback; } catch (e) { return fallback; } };
+  const WANTED = /(?:^|\/)((?:audio\/[^\/]+|story_audio|images)\/[^\/]+|stories-\d+\.json|danish-icons\.json|forvo_manifest\.json)$/i;
+  const filesDB = await new Promise(res => { try { const q = indexedDB.open('ls-files', 1); q.onupgradeneeded = () => q.result.createObjectStore('f'); q.onsuccess = () => res(q.result); q.onerror = () => res(null); } catch (e) { res(null); } });
+  const local = new Map(), urls = new Map();
+  if (filesDB) await new Promise(res => { const q = filesDB.transaction('f').objectStore('f').openCursor(); q.onsuccess = () => { const c = q.result; if (!c) return res(); local.set(c.key, c.value); c.continue(); }; q.onerror = () => res(); });
+  const saved = u => { if (typeof u !== 'string') return u; let k; try { k = decodeURIComponent(u).normalize('NFC').replace(/^\.?\//, ''); } catch (e) { return u; } const b = local.get(k); if (!b) return u; if (!urls.has(k)) urls.set(k, URL.createObjectURL(b)); return urls.get(k); };
+  if (local.size) {
+    for (const proto of [HTMLImageElement.prototype, HTMLMediaElement.prototype]) { const d = Object.getOwnPropertyDescriptor(proto, 'src'); Object.defineProperty(proto, 'src', { ...d, set(v) { d.set.call(this, saved(v)); } }); }
+    const setAttr = Element.prototype.setAttribute;
+    Element.prototype.setAttribute = function (n, v) { setAttr.call(this, n, n === 'src' ? saved(String(v)) : v); };
+    const A = window.Audio; window.Audio = function (u) { return u === undefined ? new A() : new A(saved(u)); };
+    const F = window.fetch.bind(window); window.fetch = (u, o) => F(saved(u), o);
+    document.querySelectorAll('img[src],audio[src]').forEach(el => { el.src = el.getAttribute('src'); });
+  }
+  const load = async name => local.has(name) ? new Response(local.get(name)) : local.size ? new Response('', { status: 404 }) : fetch(name);
+  addFiles = async list => {
+    if (!filesDB) { toast('This browser is blocking storage'); return; }
+    const picked = [...list].map(f => [(f.webkitRelativePath || f.name).normalize('NFC').match(WANTED), f]).filter(x => x[0]);
+    if (!picked.length) { toast('No app files found. Choose your danish-app folder.'); return; }
+    toast(`Saving ${picked.length} files… the page reloads when done`);
+    const types = { mp3: 'audio/mpeg', svg: 'image/svg+xml', json: 'application/json', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' };
+    const ready = [];
+    for (const [m, f] of picked) ready.push([m[1].replace(/^images\//i, 'Images/'), new Blob([await f.arrayBuffer()], { type: types[f.name.split('.').pop().toLowerCase()] || '' })]);
+    try {
+      await new Promise((res, rej) => { const t = filesDB.transaction('f', 'readwrite'); for (const [k, b] of ready) t.objectStore('f').put(b, k); t.oncomplete = res; t.onabort = t.onerror = () => rej(t.error); });
+    } catch (e) { toast('Could not save the files. The browser may be out of space.'); return; }
+    location.reload();
+  };
+  const getJSON = async (url, fallback) => { try { const r = await load(url); return r.ok ? await r.json() : fallback; } catch (e) { return fallback; } };
 
   let visuals = {};
   const applyVisual = (r, danish) => {
@@ -2793,7 +3030,7 @@ async function seed() {
     const dated = name.match(/^.*?[-_]\d{4}-\d{2}-\d{2}[-_]\d{2}[-_]\d{2}(?:[-_]\d{2})?[-_](.+)$/);
     // usually the title is the last part ("…_Wise_Woman-Vintervagten"), but it can also be everything after the date
     const last = /^GAIS_/i.test(name) ? name.split('_').slice(2).join('_') : name.split('-').pop();
-    return { url: encodeURI(path), narrator: name.split(/[-_]/)[0] || 'Narrator', take: take ? +take[1] : 0, said: [...new Set([last, dated ? dated[1] : last])].map(t => t.trim()).filter(Boolean) };
+    return { url: encodeURI(path), key: path, narrator: name.split(/[-_]/)[0] || 'Narrator', take: take ? +take[1] : 0, said: [...new Set([last, dated ? dated[1] : last])].map(t => t.trim()).filter(Boolean) };
   }
   const squash = t => (t || '').normalize('NFC').toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); // letters and digits only
   // true if the two differ by at most one letter (changed, missing or extra)
@@ -2872,7 +3109,7 @@ async function seed() {
     for (let n = 1, more = true; more && n <= 999; n += 10) {
       const batch = await Promise.all(Array.from({ length: 10 }, async (_, i) => {
         try {
-          const r = await fetch(`stories-${n + i}.json`);
+          const r = await load(`stories-${n + i}.json`);
           if (r.status === 404) return null;
           if (!r.ok) throw new Error('status ' + r.status);
           return await r.json();
@@ -2909,14 +3146,14 @@ async function seed() {
         if (!hits.length) hits = attempt((t, q) => q.length >= 10 ? only(x => x.titles.some(y => oneLetterOff(y, q))) : []); // a typo in the title
       }
       if (!hits.length) { unmatched.push(rec); continue; }
-      for (const { l } of hits) { if (!found.has(l)) found.set(l, []); found.get(l).push({ url: rec.url, narrator: rec.narrator, take, loose }); }
+      for (const { l } of hits) { if (!found.has(l)) found.set(l, []); found.get(l).push({ url: rec.url, key: rec.key, narrator: rec.narrator, take, loose }); }
     }
     for (const [l, recs] of found) {
       recs.sort((a, b) => a.loose - b.loose);
       const used = new Set(), label = (n, t) => n + (t > 1 ? ` (Take ${t})` : '');
       for (const r of recs) { const x = label(r.narrator, r.take); if (!used.has(x)) { used.add(x); r.label = x; } }
       for (const r of recs) if (!r.label) { let t = 2; while (used.has(label(r.narrator, t))) t++; r.label = label(r.narrator, t); used.add(r.label); }
-      l.storyAudios = recs.map(({ url, label }) => ({ url, label }));
+      l.storyAudios = recs.map(({ url, label, key }) => ({ url, label, key }));
       storyAudioMap.set((l.title || '').trim().toLowerCase(), l.storyAudios);
     }
     if (final) {
