@@ -2708,8 +2708,22 @@ async function seed() {
   /* ---------- files on the website ---------- */
   const problems = [];
   const DIR = 'Other/danish-app/';
-  // every file path in the app's folder, from GitHub; the last good list is kept in case GitHub can't be reached
+  const saveFileList = paths => { try { localStorage.setItem('ls-site-files', JSON.stringify(paths)); } catch (e) {} };
+  // the app's own list of recordings and pictures: {"audio":[…], "story_audio":[…], "images":[…]}
+  async function manifestFiles() {
+    try {
+      const res = await fetch('media_manifest.json', { cache: 'no-cache' }); // always check for a newer list
+      if (!res.ok) throw new Error('status ' + res.status);
+      const m = await res.json();
+      const lists = [m.audio, m.story_audio, m.images];
+      if (!lists.some(Array.isArray)) throw new Error('no audio, story_audio or images list in it');
+      return lists.flatMap(l => Array.isArray(l) ? l : []).filter(p => typeof p === 'string').map(p => p.replace(/\\/g, '/'));
+    } catch (e) { console.info('media_manifest.json not used, asking GitHub instead:', e); return null; }
+  }
+  // media_manifest.json first; GitHub's file list only if that can't be used; then the last good list
   async function siteFiles() {
+    const listed = await manifestFiles();
+    if (listed) { saveFileList(listed); return listed; }
     try {
       const res = await fetch('https://api.github.com/repos/geoffrey-pierson/portfolio/git/trees/HEAD?recursive=1');
       if (!res.ok) throw new Error('GitHub answered ' + res.status);
@@ -2717,7 +2731,7 @@ async function seed() {
       if (!Array.isArray(data.tree)) throw new Error('no file list');
       const paths = data.tree.filter(x => x.type === 'blob' && x.path && x.path.startsWith(DIR)).map(x => x.path.slice(DIR.length)).filter(p => /^(audio|story_audio|images)\//i.test(p));
       if (data.truncated) problems.push('GitHub sent only part of the file list, so some recordings or pictures may be missing.');
-      try { localStorage.setItem('ls-site-files', JSON.stringify(paths)); } catch (e) {}
+      saveFileList(paths);
       return paths;
     } catch (e) {
       console.warn('File list from GitHub failed:', e);
@@ -2769,7 +2783,7 @@ async function seed() {
     }
   }
 
-  const storyAudioMap = new Map();
+  const storyAudioMap = window.storyAudioMap = new Map();
   function applyFiles(paths) {
     for (const path of paths) {
       // Images/<danish word>.svg
