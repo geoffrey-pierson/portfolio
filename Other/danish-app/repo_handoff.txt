@@ -1,0 +1,6 @@
+Læsestue Repo Snapshot:
+- index.html: live single-file app (auto-discovers audio/, story_audio/, Images/, stories-1..59.json, plus Audio/Difficulty/Genre/Theme filters)
+- Story packs: 59 files (stories-1.json .. stories-59.json)
+- Story audio MP3s in story_audio/: 120 files
+- Single-word audio MP3s in audio/: 1722 files
+- Single-word SVG/image icons in Images/: 141 files

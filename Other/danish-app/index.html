@@ -529,43 +529,63 @@ langSel.addEventListener('change', () => { S.lang = langSel.value; saveS(); show
 /* ---------- library ---------- */
 const LIB_FILTER = { audio: 'all', diff: 'all', genre: 'all', theme: 'all', q: '' };
 
+// Whole-word matching, so "vand" no longer counts as "and" and "måned" no longer counts as "måne".
+// \p{L}* marks stems that are safe to extend (compounds and endings).
+const wholeWord = src => new RegExp('(?<!\\p{L})(?:' + src + ')(?!\\p{L})', 'u');
+const GENRE_RULES = [
+  ['Wildlife & Nature', wholeWord('kaj|krokodille\\p{L}*|tiger\\p{L}*|tigre\\p{L}*|\\p{L}*ørn(?:en|e|ene)?|ulv\\p{L}*|\\p{L}*bjørn\\p{L}*|haj(?:en|er|erne)?|ugle(?:n|r|rne)?|slange\\p{L}*|firben\\p{L}*')],
+  ['Adventure & Folklore', wholeWord('trylle\\p{L}*|magi(?:en|sk|ske)?|eventyr\\p{L}*|drage(?:n|r|rne)?|slot(?:tet)?|slotte(?:t|ne)?|konge\\p{L}*|viking\\p{L}*|\\p{L}*skib(?:et|e|ene)?')],
+  ['Fieldwork & Tech', wholeWord('\\p{L}*station(?:en|er|erne)?|drone\\p{L}*|\\p{L}*brand(?:en|e|ene)?|brand(?:mand|mænd|folk|bil|væsen)\\p{L}*|\\p{L}*storm(?:en|e|ene)?|måling\\p{L}*|sensor\\p{L}*|vindmølle\\p{L}*')],
+  ['Astronomy & Night Sky', wholeWord('stjerne\\p{L}*|teleskop\\p{L}*|måne(?:n|r|rne|skin\\p{L}*|lys\\p{L}*)?|\\p{L}*måne(?:n)?|komet\\p{L}*|nattehim\\p{L}*|observatori\\p{L}*|planet\\p{L}*')],
+  ['Theater & Stage', wholeWord('teat\\p{L}*|scene(?:n|r|rne|lys\\p{L}*|tæppe\\p{L}*)?|kulisse\\p{L}*|publikum\\p{L}*|skuespil\\p{L}*')],
+  ['Maritime & Rowing', wholeWord('ro(?:klub|båd)\\p{L}*|\\p{L}*båd(?:en|e|ene)?|åre(?:n|r|rne)|sejl\\p{L}*|færge\\p{L}*|\\p{L}*havn(?:en|e|ene)?|hav(?:et)?|strand\\p{L}*|strande\\p{L}*')],
+];
+const THEME_RULES = [
+  ['Animals', wholeWord('hund(?:en|ens|s)?|hunde(?!d)\\p{L}*|kat(?:ten|tens)?|katte\\p{L}*|hest\\p{L}*|\\p{L}*fugl\\p{L}*|dyr(?:et|ene|enes|ets)?|ulv\\p{L}*|\\p{L}*bjørn\\p{L}*|tiger\\p{L}*|tigre\\p{L}*|ugle(?:n|r|rne)?|frø(?:en|er|erne)?|fisk(?:en|e|ene)?|sæl(?:en|er|erne)?|bi(?:en|er|erne)?|and|ænder(?:ne)?|ælling\\p{L}*|egern\\p{L}*|måge(?:n|r|rne)?|ræv\\p{L}*|abe(?:n|r|rne)?|haj(?:en|er|erne)?|krokodille\\p{L}*|slange(?:n|r|rne)?|\\p{L}*ørn(?:en|e|ene)?|firben\\p{L}*')],
+  ['Weather & Seasons', wholeWord('\\p{L}*vejr(?:et)?|regn(?:en|er|ede|bue\\p{L}*|jakke\\p{L}*|frakke\\p{L}*)?|sne(?:en|r|ede|mand\\p{L}*|fnug\\p{L}*)?|\\p{L}*storm(?:en|e|ene)?|vind(?:en|ene)?|sol(?:en|skin\\p{L}*|opgang\\p{L}*|nedgang\\p{L}*)?|sky(?:en|er|erne|et)?|tåge\\p{L}*|kold(?:e|t|ere)?|vinter\\p{L}*|sommer(?!fugl)\\p{L}*|forår(?:et)?|efterår(?:et)?')],
+  ['Food & Drink', wholeWord('\\p{L}*mad(?:en)?|madpakke\\p{L}*|kaffe\\p{L}*|te(?:en)?|\\p{L}*brød(?:et)?|\\p{L}*ost(?:en|e|ene)?|æble\\p{L}*|spis(?:e|er|te|t)?|køkken\\p{L}*|frokost\\p{L}*')],
+  // "tog" alone is usually the verb "took", so the train needs its article or an ending
+  ['Travel & Transit', wholeWord('toget|togene|(?:et|med) tog|togstation\\p{L}*|færge\\p{L}*|cykel\\p{L}*|cykl(?:e|er|en|erne|ede)|bil(?:en|er|erne)?|bus(?:sen|ser|serne)?|rejse\\p{L}*|rejste|vej(?:en|e|ene)?|bro(?:en|er|erne)?|\\p{L}*kortet|landkort')],
+  // "have" alone is usually the verb "to have", so the garden needs an ending
+  ['Outdoors & Forest', wholeWord('\\p{L}*skov(?:en|e|ene)?|skov\\p{L}*|\\p{L}*træ(?:et|er|erne)?|hede(?:n|r|rne)|\\p{L}*bjerg(?:et|e|ene)?|mark(?:en|er|erne)?|haven|havens|haver|haverne|havearbejde\\p{L}*|blomst\\p{L}*|svamp\\p{L}*')],
+  ['People & Daily Life', wholeWord('ven(?:nen|ner|nerne|s)?|venind\\p{L}*|mor(?:en|s|mor|far)?|far(?:en|s|mor|far)?|familie\\p{L}*|hjælp\\p{L}*|hjalp|glad(?:e)?|bange|overrask\\p{L}*')],
+];
+const META = new WeakMap(); // worked out fresh each visit, and again whenever the title, text or audio changes
 function classifyLesson(L) {
-  if (L._meta) return L._meta;
+  const hasAudio = !!(L.audio || (L.storyAudios && L.storyAudios.length));
+  const old = META.get(L);
+  if (old && old.title === L.title && old.text === L.text && old.hasAudio === hasAudio) return old;
   const txt = ((L.title || '') + ' ' + (L.text || '')).toLowerCase();
   const wordsArr = tokenize(L.text || '', L.lang || 'da-DK').filter(t => t.word);
   const avgLen = wordsArr.length ? wordsArr.reduce((a, b) => a + b.t.length, 0) / wordsArr.length : 0;
 
-  // 1. Audio status
-  const hasAudio = !!(L.audio || (L.storyAudios && L.storyAudios.length));
-
-  // 2. Difficulty (based on total length + average word length)
+  // Difficulty (based on total length + average word length)
   let diff = 'A1 · Beginner';
   if (wordsArr.length > 140 || avgLen > 4.7) diff = 'B1/B2 · Intermediate';
   else if (wordsArr.length > 65 || avgLen > 4.15) diff = 'A2 · Elementary';
 
-  // 3. Genre
-  let genre = 'Everyday Slice';
-  if (/forvo\s*·/i.test(L.title || '')) genre = 'Vocabulary & Phrases';
-  else if (/\bkaj\b|krokodille|tiger|ørn|ulv|isbjørn|haj|ugle|slange|firben/.test(txt)) genre = 'Wildlife & Nature';
-  else if (/tryll|magi|eventyr|drage|slot|konge|viking|skib/.test(txt)) genre = 'Adventure & Folklore';
-  else if (/station|drone|brand|vejr|storm|sne|måling|sensor|vindmølle/.test(txt)) genre = 'Fieldwork & Tech';
-  else if (/stjerne|teleskop|måne|komet|nattehimmel|observatori|planet/.test(txt)) genre = 'Astronomy & Night Sky';
-  else if (/teater|scene|lys|kulisse|publikum|skuespil/.test(txt)) genre = 'Theater & Stage';
-  else if (/roklub|båd|åre|sejl|færge|havn|havet|strand/.test(txt)) genre = 'Maritime & Rowing';
-
-  // 4. Theme
-  const themes = [];
-  if (/hund|kat|hest|fugl|dyr|ulv|bjørn|tiger|ugle|frø|fisk|sæl|bi|and|egern/.test(txt)) themes.push('Animals');
-  if (/vejr|regn|sne|storm|vind|sol|sky|tåge|kold|vinter|sommer/.test(txt)) themes.push('Weather & Seasons');
-  if (/mad|kaffe|te\b|rugbrød|ost|æble|spis|køkken|frokost|morgenmad/.test(txt)) themes.push('Food & Drink');
-  if (/tog|færge|cykel|bil|rejse|vej|bro|kort/.test(txt)) themes.push('Travel & Transit');
-  if (/skov|træ|hede|bjerg|mark|have|blomst|svamp/.test(txt)) themes.push('Outdoors & Forest');
-  if (/ven|mor|far|familie|hjælp|glad|bange|overrask/.test(txt)) themes.push('People & Daily Life');
+  const genre = /forvo\s*·/i.test(L.title || '') ? 'Vocabulary & Phrases' : (GENRE_RULES.find(([, re]) => re.test(txt)) || ['Everyday Slice'])[0];
+  const themes = THEME_RULES.filter(([, re]) => re.test(txt)).map(([name]) => name);
   if (!themes.length) themes.push('General');
 
-  L._meta = { hasAudio, diff, genre, themes };
-  return L._meta;
+  const meta = { hasAudio, diff, genre, themes, title: L.title, text: L.text };
+  META.set(L, meta);
+  return meta;
 }
+
+/* stories that come from the website's files: remember which ones were deleted here */
+const isSiteStory = id => /^(claude-story-|forvo-cat-)/.test(id || '');
+let deletedStories = {};
+try { deletedStories = JSON.parse(localStorage.getItem('ls-deleted-stories') || '{}') || {}; } catch (e) {}
+function saveDeletedStories() { try { localStorage.setItem('ls-deleted-stories', JSON.stringify(deletedStories)); } catch (e) {} }
+// the title is checked too, so a different story later placed at the same spot in a file still shows up
+const wasDeleted = (id, title) => id in deletedStories && deletedStories[id] === title;
+
+/* pictures and sounds that belong to the learner, as opposed to ones linked automatically */
+const AUTO_SVG = 'data:image/svg+xml;utf8,';
+const isAutoImg = src => !src || !src.startsWith('data:') || src.startsWith(AUTO_SVG);
+const isMyClip = c => !!(c && c.pack && c.lesson);
+
 function lessonStats(L) {
   const seen = new Set(), c = { n: 0, l: 0, k: 0, total: 0 };
   for (const t of tokenize(L.text, L.lang)) {
@@ -575,21 +595,29 @@ function lessonStats(L) {
   return c;
 }
 let editing = null;
+let libStatus = ''; // shown in the Library while files load, or if something could not be loaded
+// redraw after background loading, without disturbing typing or an open form
+function refreshLibrary() {
+  if (view !== 'library' || editing) return;
+  const a = document.activeElement, typing = a && a.id === 'libSearch', pos = typing ? [a.selectionStart, a.selectionEnd] : null, y = window.scrollY;
+  renderLibrary();
+  if (typing) { const n = $('#libSearch'); if (n) { n.focus({ preventScroll: true }); try { n.setSelectionRange(...pos); } catch (e) {} } }
+  window.scrollTo(0, y);
+}
 function renderLibrary() {
   const root = $('#v-library');
   const allMine = lessons.filter(l => !l.pack && base(l.lang) === base(S.lang)).sort((a, b) => (b.opened || b.created) - (a.opened || a.created));
   const others = lessons.filter(l => !l.pack).length - allMine.length;
 
-  allMine.forEach(classifyLesson);
-  const withAudioCount = allMine.filter(l => l._meta.hasAudio).length;
+  const withAudioCount = allMine.filter(l => classifyLesson(l).hasAudio).length;
   const noAudioCount = allMine.length - withAudioCount;
 
-  const diffs = [...new Set(allMine.map(l => l._meta.diff))].sort();
-  const genres = [...new Set(allMine.map(l => l._meta.genre))].sort();
-  const themes = [...new Set(allMine.flatMap(l => l._meta.themes))].sort();
+  const diffs = [...new Set(allMine.map(l => classifyLesson(l).diff))].sort();
+  const genres = [...new Set(allMine.map(l => classifyLesson(l).genre))].sort();
+  const themes = [...new Set(allMine.flatMap(l => classifyLesson(l).themes))].sort();
 
-  const mine = allMine.filter(l => {
-    const m = l._meta;
+  const getMine = () => allMine.filter(l => {
+    const m = classifyLesson(l);
     if (LIB_FILTER.audio === 'yes' && !m.hasAudio) return false;
     if (LIB_FILTER.audio === 'no' && m.hasAudio) return false;
     if (LIB_FILTER.diff !== 'all' && m.diff !== LIB_FILTER.diff) return false;
@@ -601,6 +629,20 @@ function renderLibrary() {
     }
     return true;
   });
+
+  const delCount = Object.keys(deletedStories).length;
+  // only this part is redrawn while typing in the search box, so the box keeps its focus
+  const countLine = h('p', { class: 'muted', style: 'margin:.3rem 0 0' }), clearSlot = h('span'), results = h('div');
+  const drawResults = () => {
+    const mine = getMine();
+    countLine.textContent = `Showing ${mine.length} of ${allMine.length} stories. Blue words are new; yellow fades as you learn them.`;
+    clearSlot.replaceChildren((LIB_FILTER.audio !== 'all' || LIB_FILTER.diff !== 'all' || LIB_FILTER.genre !== 'all' || LIB_FILTER.theme !== 'all' || LIB_FILTER.q)
+      ? h('button', { class: 'btn small', type: 'button', onclick: () => { Object.assign(LIB_FILTER, { audio: 'all', diff: 'all', genre: 'all', theme: 'all', q: '' }); renderLibrary(); } }, 'Clear filters') : '');
+    results.replaceChildren(mine.length ? h('div', { class: 'lessons' }, mine.map(lessonCard)) :
+      h('div', { class: 'empty' }, allMine.length ? 'No stories match those filters.' : `No ${langName(S.lang)} lessons yet. Paste a text with "New lesson" — add an audio file if you have one.`));
+  };
+  let searchTimer = 0;
+  drawResults();
 
   const audioChip = (val, label) => h('button', {
     class: 'chip', type: 'button',
@@ -616,9 +658,9 @@ function renderLibrary() {
         audioChip('yes', `🔊 Has audio (${withAudioCount})`),
         audioChip('no', `🔇 No audio (${noAudioCount})`)),
       h('input', {
-        type: 'search', placeholder: 'Search story titles or text…', value: LIB_FILTER.q,
+        id: 'libSearch', type: 'search', placeholder: 'Search story titles or text…', value: LIB_FILTER.q,
         style: 'min-width:210px;flex:1;max-width:300px',
-        oninput: e => { LIB_FILTER.q = e.target.value; renderLibrary(); }
+        oninput: e => { LIB_FILTER.q = e.target.value; clearTimeout(searchTimer); searchTimer = setTimeout(drawResults, 120); }
       })),
     h('div', { class: 'row' },
       h('select', { 'aria-label': 'Difficulty', onchange: e => { LIB_FILTER.diff = e.target.value; renderLibrary(); } },
@@ -630,22 +672,20 @@ function renderLibrary() {
       h('select', { 'aria-label': 'Theme', onchange: e => { LIB_FILTER.theme = e.target.value; renderLibrary(); } },
         h('option', { value: 'all', selected: LIB_FILTER.theme === 'all' }, 'All themes'),
         themes.map(t => h('option', { value: t, selected: LIB_FILTER.theme === t }, t))),
-      (LIB_FILTER.audio !== 'all' || LIB_FILTER.diff !== 'all' || LIB_FILTER.genre !== 'all' || LIB_FILTER.theme !== 'all' || LIB_FILTER.q)
-        ? h('button', { class: 'btn small', type: 'button', onclick: () => { Object.assign(LIB_FILTER, { audio: 'all', diff: 'all', genre: 'all', theme: 'all', q: '' }); renderLibrary(); } }, 'Clear filters')
-        : ''));
+      clearSlot));
 
   root.replaceChildren(
     h('div', { class: 'lib-head' },
       h('div', {}, h('h1', {}, langName(S.lang) + ' library'),
-        h('p', { class: 'muted', style: 'margin:.3rem 0 0' }, `Showing ${mine.length} of ${allMine.length} stories. Blue words are new; yellow fades as you learn them.`)),
+        countLine, libStatus ? h('p', { class: 'note', role: 'status', style: 'margin:.3rem 0 0' }, libStatus) : ''),
       h('div', { class: 'row' },
         h('button', { class: 'btn', type: 'button', onclick: exportData }, 'Back up'),
         h('label', { class: 'btn', style: 'cursor:pointer' }, 'Restore', h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', onchange: e => importData(e.target.files[0]) })),
         h('button', { class: 'btn primary', type: 'button', onclick: () => { editing = {}; renderLibrary(); } }, 'New lesson'))),
     editing ? lessonForm(editing) : '',
     allMine.length ? filterBar : '',
-    mine.length ? h('div', { class: 'lessons' }, mine.map(lessonCard)) :
-      h('div', { class: 'empty' }, allMine.length ? 'No stories match those filters.' : `No ${langName(S.lang)} lessons yet. Paste a text with "New lesson" — add an audio file if you have one.`),
+    results,
+    delCount ? h('p', { class: 'note', style: 'margin-top:14px' }, `${delCount} deleted stor${delCount > 1 ? 'ies' : 'y'} hidden. `, h('button', { class: 'btn small', type: 'button', onclick: () => { deletedStories = {}; saveDeletedStories(); location.reload(); } }, 'Bring back')) : '',
     others ? h('p', { class: 'note', style: 'margin-top:14px' }, `${others} lesson${others > 1 ? 's' : ''} in other languages — switch language at the top to see them.`) : '',
     idb.db ? '' : h('p', { class: 'note' }, 'This browser is blocking storage, so changes last only until the page closes. Use Back up to keep your work.')
   );
@@ -655,6 +695,7 @@ function lessonCard(L) {
   let armed = false;
   const del = h('button', { class: 'btn small danger', type: 'button', onclick: async () => {
     if (!armed) { armed = true; del.textContent = 'Click again to delete'; setTimeout(() => { armed = false; del.textContent = 'Delete'; }, 3000); return; }
+    if (isSiteStory(L.id)) { deletedStories[L.id] = L.srcTitle || L.title; saveDeletedStories(); }
     await idb.del('lessons', L.id); lessons = lessons.filter(x => x.id !== L.id); if (R.lesson && R.lesson.id === L.id) R.lesson = null; renderLibrary();
   } }, 'Delete');
   const audioCount = (L.storyAudios ? L.storyAudios.length : 0) + (L.audio ? 1 : 0);
@@ -715,7 +756,7 @@ function lessonForm(L) {
 
 /* ---------- reader ---------- */
 const R = { lesson: null, text: '', lang: '', words: [], keys: [], cs: [], spans: [], byKey: new Map(), sents: [], sel: -1 };
-const P = { src: 'tts', playing: false, gen: 0, cur: -1, audio: new Audio(), url: null, starts: null, raf: 0, est: 0, sync: null, triedData: false };
+const P = { src: 'tts', playing: false, gen: 0, cur: -1, audio: new Audio(), url: null, starts: null, raf: 0, est: 0, sync: null, triedData: false, take: '' };
 P.audio.preload = 'metadata';
 
 function renderReadEmpty() {
@@ -758,9 +799,9 @@ function openLesson(L) {
 
   // audio
   if (P.url) { URL.revokeObjectURL(P.url); P.url = null; }
-  P.starts = null; P.triedData = false; P.cur = -1;
+  P.starts = null; P.triedData = false; P.cur = -1; P.take = '';
   if (L.audio) { try { P.url = URL.createObjectURL(L.audio); P.audio.src = P.url; } catch (e) { loadAudioAsData(); } P.src = 'audio'; }
-  else if (L.storyAudios && L.storyAudios.length) { P.audio.src = L.storyAudios[0].url; P.src = 'audio'; }
+  else if (L.storyAudios && L.storyAudios.length) { P.take = L.storyAudios[0].url; P.audio.src = P.take; P.src = 'audio'; }
   else { P.audio.removeAttribute('src'); P.src = 'tts'; }
 
   const stats = h('div', { class: 'note', id: 'rstats' });
@@ -774,18 +815,8 @@ function openLesson(L) {
     for (const k of newKeys) { const sp = R.byKey.get(k)[0]; const r = getWord(k, R.lang, sp.textContent); r.level = 5; await saveWord(r); }
     toast(`${newKeys.length} words marked known`); updateStats();
   });
- R.markAll = markAll;
-  const takeBar = h('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;margin-top:8px' });
-  if (L.storyAudios && L.storyAudios.length) {
-    L.storyAudios.forEach((sa, idx) => {
-      const tb = h('button', { class: 'btn small' + (idx === 0 ? ' primary' : ''), type: 'button' }, sa.label);
-      tb.addEventListener('click', () => {
-        P.audio.src = sa.url; P.src = 'audio'; P.audio.play();
-        takeBar.querySelectorAll('button').forEach((b, bi) => b.classList.toggle('primary', bi === idx));
-      });
-      takeBar.appendChild(tb);
-    });
-  }
+  R.markAll = markAll;
+  const takeBar = h('div', { id: 'takeBar', style: 'display:flex;flex-wrap:wrap;gap:6px;margin-top:8px' });
 
   $('#v-read').replaceChildren(h('div', { class: 'reader' },
     h('div', { class: 'page' },
@@ -796,9 +827,27 @@ function openLesson(L) {
       textEl,
       h('div', { class: 'player', id: 'player' })),
     h('aside', { class: 'side closed', id: 'side' }, h('div', { class: 'side-empty' }, 'Click any word to add a meaning, a picture, and set how well you know it. Double-click a word to play from there.'))));
-  renderPlayer(); updateStats(); renderSlots();
+  renderTakes(); renderPlayer(); updateStats(); renderSlots();
   autoTagLesson(L);
   if (view !== 'read') show('read'); else window.scrollTo(0, 0);
+}
+/* narrator / take buttons */
+function renderTakes() {
+  const bar = $('#takeBar'), L = R.lesson; if (!bar || !L) return;
+  bar.replaceChildren(...(L.storyAudios || []).map(sa => h('button', { class: 'btn small' + (P.take === sa.url ? ' primary' : ''), type: 'button', onclick: () => {
+    if (P.sync) cancelSync();
+    stopAll();
+    if (P.take !== sa.url) { P.starts = null; P.take = sa.url; P.audio.src = sa.url; }
+    P.src = 'audio'; renderTakes(); renderPlayer();
+    playFrom(0);
+  } }, sa.label)));
+}
+// a story opened before the recordings were found: add them without reopening it
+function attachFoundAudio() {
+  const L = R.lesson; if (!L || L.audio || P.take || !(L.storyAudios && L.storyAudios.length)) return;
+  P.starts = null; P.take = L.storyAudios[0].url; P.audio.src = P.take;
+  if (!P.playing && !LP.on) P.src = 'audio';
+  renderTakes(); renderPlayer();
 }
 /* story pictures between paragraphs */
 function togglePicEdit() {
@@ -807,15 +856,15 @@ function togglePicEdit() {
   renderSlots();
 }
 function renderSlots() { if (R.textEl) for (const el of $$('.slot', R.textEl)) renderSlot(el); }
-async function savePics() { try { await idb.put('lessons', R.lesson); } catch (e) { toast('Could not save the picture'); } }
+async function savePics(slot) { const L = R.lesson; (L.myPics = L.myPics || {})[slot] = true; /* this spot is the learner's now */ try { await idb.put('lessons', R.lesson); } catch (e) { toast('Could not save the picture'); } }
 function renderSlot(el) {
   const L = R.lesson, i = +el.dataset.slot, pics = (L.pics && L.pics[i]) || [];
   el.classList.toggle('edit', !!R.edit);
-  const add = async src => { L.pics = L.pics || {}; (L.pics[i] = L.pics[i] || []).push(src); await savePics(); renderSlot(el); };
+  const add = async src => { L.pics = L.pics || {}; (L.pics[i] = L.pics[i] || []).push(src); await savePics(i); renderSlot(el); };
   const imgs = pics.map((src, pi) => h('figure', { class: 'scene' }, h('img', { src, alt: 'Story picture', loading: 'lazy' }),
     R.edit ? h('div', { class: 'row', style: 'justify-content:center;gap:6px' },
-      pi > 0 ? h('button', { class: 'btn small', type: 'button', onclick: async () => { [pics[pi - 1], pics[pi]] = [pics[pi], pics[pi - 1]]; await savePics(); renderSlot(el); } }, 'Move left') : '',
-      h('button', { class: 'btn small danger', type: 'button', onclick: async () => { pics.splice(pi, 1); await savePics(); renderSlot(el); } }, 'Remove')) : ''));
+      pi > 0 ? h('button', { class: 'btn small', type: 'button', onclick: async () => { [pics[pi - 1], pics[pi]] = [pics[pi], pics[pi - 1]]; await savePics(i); renderSlot(el); } }, 'Move left') : '',
+      h('button', { class: 'btn small danger', type: 'button', onclick: async () => { pics.splice(pi, 1); await savePics(i); renderSlot(el); } }, 'Remove')) : ''));
   if (!R.edit) { el.replaceChildren(...(imgs.length ? [h('div', { class: 'scenes' }, imgs)] : [])); return; }
   const fileIn = h('input', { type: 'file', accept: 'image/*', multiple: true, class: 'hidden', onchange: async () => { for (const f of fileIn.files) await add(await imageToDataURL(f, 1000)); } });
   const status = h('span', { class: 'note', 'aria-live': 'polite' });
@@ -896,10 +945,10 @@ function wordEditor(k, lang, surface, opts = {}) {
   const cur = () => getWord(k, lang, surface);
   const imgbox = h('div', { class: 'imgbox', tabindex: 0 });
   const fileIn = h('input', { type: 'file', accept: 'image/*', class: 'hidden' });
-  const setImg = async src => { const r = cur(); r.img = src; if (r.level === 0) r.level = 1; await saveWord(r); drawImg(); };
+  const setImg = async src => { const r = cur(); r.img = src; r.noAutoImg = false; if (r.level === 0) r.level = 1; await saveWord(r); drawImg(); };
   const drawImg = () => {
     const r = cur();
-    if (r.img) imgbox.replaceChildren(h('img', { src: r.img, alt: 'Picture for ' + r.word }), icon('trash', 'Remove picture', async () => { const x = cur(); x.img = ''; await saveWord(x); drawImg(); }, 'icon rm'));
+    if (r.img) imgbox.replaceChildren(h('img', { src: r.img, alt: 'Picture for ' + r.word }), icon('trash', 'Remove picture', async () => { const x = cur(); x.img = ''; x.noAutoImg = true; await saveWord(x); drawImg(); }, 'icon rm'));
     else {
       const em = h('input', { type: 'text', class: 'emoji-in', placeholder: '🙂', 'aria-label': 'Emoji to use as picture', maxlength: 8 });
       imgbox.replaceChildren(h('div', { style: 'display:grid;gap:8px;justify-items:center' },
@@ -1063,12 +1112,12 @@ function renderPlayerVoices() {
 function renderTimingNote() {
   const note = $('#pnote'); if (!note || P.src !== 'audio' || !R.lesson) return;
   const L = R.lesson;
-  const how = L.timings ? (L.timingMode === 'auto' ? 'Timing: sentences found automatically from the pauses.' : L.timingMode === 'sentences' ? 'Timing: sentences tapped by you.' : 'Word timing: tapped by you.') : L.wordTimes ? `Word timing: from your ${L.timingSource || 'timing file'}.` : 'Word timing is estimated from word lengths, so it can drift.';
+  const how = takeTimings(L) ? (L.timingMode === 'auto' ? 'Timing: sentences found automatically from the pauses.' : L.timingMode === 'sentences' ? 'Timing: sentences tapped by you.' : 'Word timing: tapped by you.') : L.wordTimes ? `Word timing: from your ${L.timingSource || 'timing file'}.` : 'Word timing is estimated from word lengths, so it can drift.';
   note.replaceChildren(h('span', {}, how + ' '),
     h('button', { class: 'btn small', type: 'button', onclick: autoSyncSentences, title: 'Works best with clear recordings like ElevenLabs, with a pause after each sentence' }, 'Auto-sync'),
     h('button', { class: 'btn small', type: 'button', onclick: () => startSync('sent') }, 'Sync by sentence'),
     h('button', { class: 'btn small', type: 'button', onclick: () => startSync('word') }, 'Sync every word'),
-    L.timings ? h('button', { class: 'btn small', type: 'button', onclick: async () => { L.timings = null; await idb.put('lessons', L); P.starts = buildStarts(); renderTimingNote(); } }, 'Clear tapped timing') : '');
+    takeTimings(L) ? h('button', { class: 'btn small', type: 'button', onclick: async () => { L.timings = null; await idb.put('lessons', L); P.starts = buildStarts(); renderTimingNote(); } }, 'Clear tapped timing') : '');
 }
 function updatePlayBtn() { const b = $('#playBtn'); if (!b) return; b.innerHTML = P.playing ? ICON.pause : ICON.play; b.setAttribute('aria-label', P.playing ? 'Pause' : 'Play'); }
 const fmt = s => isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00';
@@ -1115,7 +1164,8 @@ function playFrom(wi) {
     else if (P.starts && P.starts[wi] != null) P.audio.currentTime = Math.max(0, P.starts[wi] - LEAD_IN);
     P.audio.playbackRate = S.rate;
     P.playing = true; updatePlayBtn();
-    P.audio.play().then(() => { P.raf = requestAnimationFrame(audioLoop); }).catch(() => { P.playing = false; updatePlayBtn(); if (!P.triedData) { loadAudioAsData(); toast('Loading audio, press play again'); } else toast('The audio could not start'); });
+    const g = P.gen; // if something else was started or stopped meanwhile, this attempt no longer matters
+    P.audio.play().then(() => { if (g === P.gen) P.raf = requestAnimationFrame(audioLoop); }).catch(() => { if (g !== P.gen) return; P.playing = false; updatePlayBtn(); if (!P.triedData) { loadAudioAsData(); toast('Loading audio, press play again'); } else toast('The audio could not start'); });
   } else ttsFrom(wi);
 }
 function audioLoop() {
@@ -1155,10 +1205,12 @@ function ttsFrom(wi) {
 }
 
 /* timing */
+// tapped or auto-synced timing belongs to the take it was made with; other takes use an estimate
+const takeTimings = L => L.timings && (!L.timingTake || L.timingTake === P.take) ? L.timings : null;
 function buildStarts() {
   const n = R.words.length, L = R.lesson, d = P.audio.duration;
   if (!n) return null;
-  if (L.timings && L.timings.length === n) return L.timings.slice();
+  const tt = takeTimings(L); if (tt && tt.length === n) return tt.slice();
   const dur = isFinite(d) && d > 0 ? d : null;
   if (L.wordTimes && L.wordTimes.length) {
     const out = new Array(n).fill(null); let j = 0, hits = 0;
@@ -1221,7 +1273,7 @@ async function applySentenceStarts(taps, dur, partial) {
     const b = a + Math.max(0.3, (bEnd - a) * 0.9);
     proportional(sn.firstW, sn.lastW, a, b).forEach((v, j) => out[sn.firstW + j] = v);
   }
-  R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'sentences';
+  R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'sentences'; R.lesson.timingTake = P.take;
   await idb.put('lessons', R.lesson).catch(() => {});
 }
 async function autoSyncSentences() {
@@ -1351,7 +1403,7 @@ async function finishSync() {
     toast(s.i >= R.sents.length ? 'Sentence timing saved' : `Timing saved for ${s.i} sentences; the rest is estimated`);
   } else if (s.mode !== 'sent' && s.i >= 2) {
     const out = new Array(n).fill(null); for (let i = 0; i < s.i; i++) out[i] = s.times[i];
-    R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'words';
+    R.lesson.timings = fillGaps(out, dur); R.lesson.timingMode = 'words'; R.lesson.timingTake = P.take;
     await idb.put('lessons', R.lesson).catch(() => {});
     toast(s.i >= n ? 'Timing saved' : `Timing saved for ${s.i} words; the rest is estimated`);
   }
@@ -2010,15 +2062,16 @@ function soundRow(k, lang, surface) {
   const fileIn = h('input', { type: 'file', accept: 'audio/*,.mp3,.m4a,.wav,.ogg,.webm', class: 'hidden' });
   const draw = (msg) => {
     const r = words.get(k), c = r && r.clip;
-    const src = !c ? 'computer voice' : c.own ? 'your sound file' : c.pack ? 'your word audio list' : 'the lesson recording';
+    const site = r && r.forvo && r.forvo.length;
+    const src = isMyClip(c) ? (c.own ? 'your sound file' : 'your word audio list') : site ? 'recording from the audio folder' : c && c.lesson ? 'the lesson recording' : 'computer voice';
     row.replaceChildren(
       h('span', { class: 'note' }, msg || `Plays: ${src}`),
       h('div', { class: 'row', style: 'gap:6px' },
         h('button', { class: 'btn small', type: 'button', onclick: () => fileIn.click() }, c && c.own ? 'Replace sound' : 'Add sound file'),
-        c ? h('button', { class: 'btn small', type: 'button', onclick: async () => {
+        isMyClip(c) || (c && c.lesson && !site) ? h('button', { class: 'btn small', type: 'button', onclick: async () => {
           const x = words.get(k); const old = x.clip; x.clip = null; await saveWord(x);
           if (old && old.own) { lessons = lessons.filter(l => l.id !== old.lesson); await idb.del('lessons', old.lesson).catch(() => {}); }
-          draw('Sound removed. It will use the computer voice (or the lesson recording when you open it from a lesson).');
+          draw(x.forvo && x.forvo.length ? 'Sound removed. It will use the recording from the audio folder.' : 'Sound removed. It will use the computer voice (or the lesson recording when you open it from a lesson).');
         } }, 'Remove sound') : ''),
       fileIn);
   };
@@ -2631,156 +2684,207 @@ async function seed() {
   if (!lessons.length && !words.size && !seeded) await seed();
     await addBundled();
 
+  // sound files added to a word whose link an earlier version of the app had dropped: link them again
+  for (const p of lessons.filter(l => l.pack && /^wa-/.test(l.id)).sort((a, b) => (b.created || 0) - (a.created || 0))) {
+    const r = words.get(keyOf(p.lang, (p.title || '').replace(/^Sound for /, '')));
+    if (r && !(isMyClip(r.clip) && lessons.some(l => l.id === r.clip.lesson))) r.clip = { lesson: p.id, s: 0, e: 9999, pack: true, own: true };
+  }
+
   const FORVO_PLAYER = new Audio();
   speakWord = async function(text, lang, clip) {
     const r = words.get(keyOf(lang, text));
+    FORVO_PLAYER.pause();
+    if (r && isMyClip(r.clip) && await playClip(r.clip)) return; // the learner's own sound comes first
     if (r && r.forvo && r.forvo.length) {
       const src = r.forvo[r._fi = ((r._fi ?? -1) + 1) % r.forvo.length];
       stopAll(); FORVO_PLAYER.src = encodeURI(src);
       try { await FORVO_PLAYER.play(); return; } catch (e) {}
     }
-    const c = (r && r.clip && r.clip.pack) ? r.clip : (clip || (r && r.clip));
-    if (c && await playClip(c)) return;
+    const c = clip || (r && r.clip);
+    if (c && c.lesson && await playClip(c)) return;
     speakTTS(text, lang);
   };
 
-      async function loadForvoManifest() {
+  /* ---------- files on the website ---------- */
+  const problems = [];
+  const DIR = 'Other/danish-app/';
+  // every file path in the app's folder, from GitHub; the last good list is kept in case GitHub can't be reached
+  async function siteFiles() {
     try {
-      let visuals = {};
-      try { const vr = await fetch('danish-icons.json'); if (vr.ok) visuals = await vr.json(); } catch (e) {}
+      const res = await fetch('https://api.github.com/repos/geoffrey-pierson/portfolio/git/trees/HEAD?recursive=1');
+      if (!res.ok) throw new Error('GitHub answered ' + res.status);
+      const data = await res.json();
+      if (!Array.isArray(data.tree)) throw new Error('no file list');
+      const paths = data.tree.filter(x => x.type === 'blob' && x.path && x.path.startsWith(DIR)).map(x => x.path.slice(DIR.length)).filter(p => /^(audio|story_audio|images)\//i.test(p));
+      if (data.truncated) problems.push('GitHub sent only part of the file list, so some recordings or pictures may be missing.');
+      try { localStorage.setItem('ls-site-files', JSON.stringify(paths)); } catch (e) {}
+      return paths;
+    } catch (e) {
+      console.warn('File list from GitHub failed:', e);
+      let saved = null; try { saved = JSON.parse(localStorage.getItem('ls-site-files') || 'null'); } catch (e2) {}
+      if (Array.isArray(saved)) { problems.push('GitHub could not be reached for the list of recordings and pictures, so the last saved list is in use. Brand-new files may be missing; reload later to pick them up.'); return saved; }
+      problems.push('GitHub could not be reached for the list of recordings and pictures, so some are missing. GitHub limits how often it can be asked; wait up to an hour, then reload.');
+      return [];
+    }
+  }
+  const getJSON = async (url, fallback) => { try { const r = await fetch(url); return r.ok ? await r.json() : fallback; } catch (e) { return fallback; } };
 
-      const applyVisual = (r, danish) => {
-        const vis = visuals[danish] || visuals[danish.toLowerCase()];
-        if (!r.img && vis) {
-          const ns = 'http://w3.org' + '/2000/svg';
-          const svg = vis.startsWith('<svg')
-            ? vis
-            : `<svg xmlns="${ns}" viewBox="0 0 120 120"><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="82">${vis}</text></svg>`;
-          r.img = 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
-        }
-      };
+  let visuals = {};
+  const applyVisual = (r, danish) => {
+    const vis = visuals[danish] || visuals[danish.toLowerCase()];
+    if (!vis || r.noAutoImg || (r.img && !r.img.startsWith(AUTO_SVG))) return;
+    const svg = vis.startsWith('<svg')
+      ? vis
+      : `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="82">${vis}</text></svg>`;
+    r.img = AUTO_SVG + encodeURIComponent(svg);
+  };
 
-      const res = await fetch('forvo_manifest.json');
-      if (res.ok) {
-        const items = await res.json();
-        const byCat = {};
-        for (const it of items) {
-          if (!it.danish) continue;
-          it.danish = it.danish.split(/\s*-\s*/)[0].trim();
-          if (it.type === 'word') {
-            const k = keyOf('da-DK', it.danish);
-            const r = getWord(k, 'da-DK', it.danish);
-            if (it.audio_files && it.audio_files.length) {
-              r.forvo = it.audio_files;
-              r.clip = { pack: true };
-            }
-            if (it.image && !r.img) r.img = encodeURI(it.image);
-            applyVisual(r, it.danish);
-            if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
-            words.set(k, r);
-          } else if (it.type === 'sentence' && it.audio_files && it.audio_files.length) {
-            const cat = (it.category && it.category !== '.') ? it.category : 'phrases';
-            (byCat[cat] = byCat[cat] || []).push(it);
-          }
+  function applyManifest(items) {
+    const byCat = {};
+    for (const it of items) {
+      if (!it.danish) continue;
+      it.danish = it.danish.split(/\s*-\s*/)[0].trim();
+      if (it.type === 'word') {
+        const k = keyOf('da-DK', it.danish);
+        const r = getWord(k, 'da-DK', it.danish);
+        if (it.audio_files && it.audio_files.length) {
+          r.forvo = it.audio_files;
+          if (!isMyClip(r.clip)) r.clip = { pack: true };
         }
-        for (const [cat, list] of Object.entries(byCat)) {
-          const id = 'forvo-cat-' + cat;
-          if (!lessons.some(l => l.id === id)) {
-            lessons.unshift({
-              id, lang: 'da-DK',
-              title: 'Forvo · ' + cat.replace(/[_\-\/]/g, ' '),
-              text: list.map(x => x.danish).join('\n\n'),
-              created: Date.now()
-            });
-          }
-        }
+        if (it.image && !r.noAutoImg && isAutoImg(r.img)) r.img = encodeURI(it.image);
+        applyVisual(r, it.danish);
+        if (it.category && it.category !== '.' && !r.tags) r.tags = it.category;
+        words.set(k, r);
+      } else if (it.type === 'sentence' && it.audio_files && it.audio_files.length) {
+        const cat = (it.category && it.category !== '.') ? it.category : 'phrases';
+        (byCat[cat] = byCat[cat] || []).push(it);
       }
+    }
+    for (const [cat, list] of Object.entries(byCat)) {
+      const id = 'forvo-cat-' + cat, title = 'Forvo · ' + cat.replace(/[_\-\/]/g, ' ');
+      if (wasDeleted(id, title)) continue;
+      const existing = lessons.find(l => l.id === id);
+      if (existing) existing.srcTitle = title;
+      else lessons.unshift({ id, lang: 'da-DK', title, srcTitle: title, text: list.map(x => x.danish).join('\n\n'), created: Date.now() });
+    }
+  }
 
-      // Auto-discover ALL audio subfolders AND story_audio/ recordings via Git Trees API
-      window.storyAudioMap = new Map();
-      try {
-        const host = ['api', 'github', 'com'].join('.');
-        const repo = ['repos', 'geoffrey-pierson', 'portfolio', 'git', 'trees', 'HEAD?recursive=1'].join('/');
-        const treeRes = await fetch('https://' + host + '/' + repo);
-        if (treeRes.ok) {
-          const treeData = await treeRes.json();
-          const items = Array.isArray(treeData.tree) ? treeData.tree : [];
-          for (const item of items) {
-            if (item.type !== 'blob') continue;
-            const sm = item.path && item.path.match(/^Other\/danish-app\/(story_audio\/(.+\.mp3))$/i);
-            if (sm) {
-              const relPath = encodeURI(sm[1]);
-              const base = sm[2].replace(/\.mp3$/i, '');
-              const narrator = base.split(/[-_]/)[0] || 'Narrator';
-              let titlePart = /^GAIS_/i.test(base) ? base.split('_').slice(2).join('_') : base.split('-').pop();
-              const takeMatch = titlePart.match(/_(\d+)$/);
-              const takeLabel = takeMatch ? ` (Take ${takeMatch[1]})` : '';
-              titlePart = titlePart.replace(/_\d+$/, '').trim();
-              const key = titlePart.toLowerCase();
-              if (!window.storyAudioMap.has(key)) window.storyAudioMap.set(key, []);
-              window.storyAudioMap.get(key).push({ url: relPath, label: narrator + takeLabel });
-              continue;
-            }
-            const m = item.path && item.path.match(/^Other\/danish-app\/(audio\/([^\/]+)\/(.+\.mp3))$/i);
-            if (!m) continue;
-            const relPath = m[1];
-            const folderName = m[2];
-            const fileName = m[3];
-            const danish = fileName
-              .replace(/\.mp3$/i, '')
-              .replace(/^(pronunciation_da_|EL_[A-Z]+_da_|EL_[A-Z]+_)/i, '')
-              .split(/\s*-\s*/)[0]
-              .replace(/_/g, ' ')
-              .replace(/\d+$/, '')
-              .trim();
-            if (!danish) continue;
-            const k = keyOf('da-DK', danish);
-            const r = getWord(k, 'da-DK', danish);
-            r.forvo = r.forvo || [];
-            if (!r.forvo.includes(relPath)) r.forvo.push(relPath);
-            r.clip = { pack: true };
-            if (!r.tags) r.tags = folderName.replace(/_/g, ' ');
-            applyVisual(r, danish);
-            words.set(k, r);
-          }
-        }
-      } catch (e) {}
+  const storyAudioMap = new Map();
+  function applyFiles(paths) {
+    for (const path of paths) {
+      // Images/<danish word>.svg
+      const im = path.match(/^images\/([^\/]+)\.svg$/i);
+      if (im) {
+        const danish = im[1].normalize('NFC').trim(); if (!danish) continue;
+        const k = keyOf('da-DK', danish), r = getWord(k, 'da-DK', danish);
+        if (!r.noAutoImg && isAutoImg(r.img)) r.img = encodeURI(path); // never replaces a picture the learner added
+        words.set(k, r);
+        continue;
+      }
+      // story_audio/...-<Story Title>.mp3 (or _2.mp3 for another take)
+      const sm = path.match(/^story_audio\/(.+\.mp3)$/i);
+      if (sm) {
+        const name = sm[1].replace(/\.mp3$/i, '');
+        const narrator = name.split(/[-_]/)[0] || 'Narrator';
+        let titlePart = /^GAIS_/i.test(name) ? name.split('_').slice(2).join('_') : name.split('-').pop();
+        const takeMatch = titlePart.match(/_(\d+)$/);
+        const takeLabel = takeMatch ? ` (Take ${takeMatch[1]})` : '';
+        const key = titlePart.replace(/_\d+$/, '').trim().toLowerCase();
+        if (!storyAudioMap.has(key)) storyAudioMap.set(key, []);
+        storyAudioMap.get(key).push({ url: encodeURI(path), label: narrator + takeLabel });
+        continue;
+      }
+      // audio/<folder>/<word>.mp3
+      const m = path.match(/^audio\/([^\/]+)\/(.+\.mp3)$/i);
+      if (!m) continue;
+      const danish = m[2]
+        .replace(/\.mp3$/i, '')
+        .replace(/^(pronunciation_da_|EL_[A-Z]+_da_|EL_[A-Z]+_)/i, '')
+        .split(/\s*-\s*/)[0]
+        .replace(/_/g, ' ')
+        .replace(/\d+$/, '')
+        .trim();
+      if (!danish) continue;
+      const k = keyOf('da-DK', danish);
+      const r = getWord(k, 'da-DK', danish);
+      r.forvo = r.forvo || [];
+      if (!r.forvo.includes(path)) r.forvo.push(path);
+      if (!isMyClip(r.clip)) r.clip = { pack: true };
+      if (!r.tags) r.tags = m[1].replace(/_/g, ' ');
+      applyVisual(r, danish);
+      words.set(k, r);
+    }
+  }
 
-      for (let n = 1; n <= 999; n++) {
+  function applyStories(n, sdata) {
+    for (const [idx, st] of (sdata.stories || []).entries()) {
+      const id = `claude-story-${n}-${idx}`, title = st.title || `Historie ${n}.${idx + 1}`;
+      if (wasDeleted(id, title)) continue;
+      const pics = {};
+      const paras = (st.scenes || []).map((sc, i) => {
+        if (sc.svg) pics[i] = [AUTO_SVG + encodeURIComponent(sc.svg)];
+        return sc.da;
+      });
+      const existing = lessons.find(l => l.id === id);
+      if (existing) {
+        existing.srcTitle = title;
+        // keep every spot the learner changed; refresh only the story's own pictures
+        for (const [i, list] of Object.entries(existing.pics || {}))
+          if ((existing.myPics && existing.myPics[i]) || (list || []).some(src => !src.startsWith(AUTO_SVG))) pics[i] = list;
+        existing.pics = pics;
+      } else {
+        lessons.unshift({ id, lang: 'da-DK', title, srcTitle: title, text: paras.join('\n\n'), pics, created: Date.now() });
+      }
+    }
+  }
+  // stories-1.json, stories-2.json, … ten at a time, until the first number that doesn't exist
+  async function loadStories() {
+    const failed = [];
+    for (let n = 1, more = true; more && n <= 999; n += 10) {
+      const batch = await Promise.all(Array.from({ length: 10 }, async (_, i) => {
         try {
-          const sr = await fetch(`stories-${n}.json`);
-          if (!sr.ok) break;
-          const sdata = await sr.json();
-          for (const [idx, st] of (sdata.stories || []).entries()) {
-            const id = `claude-story-${n}-${idx}`;
-            const existing = lessons.find(l => l.id === id);
-            const pics = {};
-            const paras = (st.scenes || []).map((sc, i) => {
-              if (sc.svg) pics[i] = ['data:image/svg+xml;utf8,' + encodeURIComponent(sc.svg)];
-              return sc.da;
-            });
-            if (existing) {
-              existing.pics = pics;
-            } else {
-              lessons.unshift({
-                id, lang: 'da-DK',
-                title: st.title || `Historie ${n}.${idx + 1}`,
-                text: paras.join('\n\n'),
-                pics,
-                created: Date.now()
-              });
-            }
-          }
-        } catch (e) { break; }
+          const r = await fetch(`stories-${n + i}.json`);
+          if (r.status === 404) return null;
+          if (!r.ok) throw new Error('status ' + r.status);
+          return await r.json();
+        } catch (e) { console.warn(`stories-${n + i}.json:`, e); return e; }
+      }));
+      if (batch.every(x => x instanceof Error)) more = false;
+      for (let i = 0; i < batch.length; i++) {
+        if (batch[i] === null) { more = false; break; }
+        if (batch[i] instanceof Error) { failed.push(n + i); continue; }
+        try { applyStories(n + i, batch[i]); } catch (e) { console.warn(`stories-${n + i}.json:`, e); failed.push(n + i); }
       }
-    } catch (e) {}
+      linkStoryAudio(); refreshLibrary();
+    }
+    if (failed.length) problems.push('Could not load ' + failed.map(n => `stories-${n}.json`).join(', ') + '.');
   }
-  await loadForvoManifest();
-  for (const l of lessons) {
-    const hits = window.storyAudioMap && window.storyAudioMap.get((l.title || '').trim().toLowerCase());
-    if (hits && hits.length) { l.storyAudios = hits; delete l._meta; }
+  function linkStoryAudio() {
+    for (const l of lessons) {
+      const hits = storyAudioMap.get((l.title || '').trim().toLowerCase());
+      if (hits && hits.length) l.storyAudios = hits;
+    }
+    attachFoundAudio();
   }
+
+  // repair emoji pictures saved with the wrong SVG address
+  for (const r of words.values()) if (r.img && r.img.startsWith(AUTO_SVG)) r.img = r.img.replace('http%3A%2F%2Fw3.org%2F2000%2Fsvg', 'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg');
+
+  // show the Library straight away, then fill in the rest
+  libStatus = 'Loading stories, recordings and pictures…';
   show('library');
+  const wordsReady = (async () => {
+    const [vis, manifest, files] = await Promise.all([getJSON('danish-icons.json', {}), getJSON('forvo_manifest.json', []), siteFiles()]);
+    visuals = vis || {};
+    if (Array.isArray(manifest)) applyManifest(manifest);
+    applyFiles(files);
+    linkStoryAudio(); refreshLibrary();
+  })().catch(e => { console.warn(e); problems.push('Some words, recordings or pictures could not be linked.'); });
+  await Promise.all([wordsReady, loadStories()]);
+  libStatus = problems.join(' ');
+  refreshLibrary();
+  if (view === 'book' && B.mode === 'browse') renderBook();
+  if (view === 'words' && !$('#v-words').contains(document.activeElement)) renderWords();
 })();
 })();
 </script>
