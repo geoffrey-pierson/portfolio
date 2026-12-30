@@ -2,7 +2,7 @@
   <g id="color">
     <polygon fill="#9B9B9A" stroke="none" points="56.5,57.0387 68.5,57.0387 68.5,15.9286 4.5,15.9286 4.5,57.0387 16.4998,57.0387"/>
     <polyline fill="#9B9B9A" stroke="none" points="16.4998,56 4.5,56 4.5,15.9286 68.5,15.9286 68.5,56 56.5,56"/>
-    <rect x="5.3926" y="15.9286" width="7.1411" height="40.0714" fill="#D0CFCE" stroke="none"/>
+    
     <rect x="60.1359" y="15.9286" width="7.9178" height="40.0714" fill="#D0CFCE" stroke="none"/>
     <polyline fill="#D0CFCE" stroke="none" points="15.5006,15.4123 15.5006,4.9923 57.4994,4.9923 57.4994,15.9286"/>
     <polyline fill="#D0CFCE" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" points="16.5,12.5029 16.5,4.9923 56.5,4.9923 56.5,12.8751"/>

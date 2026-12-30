@@ -1,6 +1,6 @@
 <svg id="emoji" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
   <g id="color">
-    <rect x="22.3576" y="17.2677" width="6.0019" height="6.0019" fill="#fff"/>
+    
     <polygon fill="#fff" points="28.3595 33.8934 22.3576 35.2734 22.3576 29.2715 28.3595 29.2715 28.3595 33.8934"/>
     <rect x="28.3595" y="23.2696" width="6.0019" height="6.0019" fill="#fff"/>
     <path fill="#fff" d="m34.3615,17.2677h4.8184c.6536,0,1.1835.5299,1.1835,1.1835v4.8184h-6.0019v-6.0019Z"/>

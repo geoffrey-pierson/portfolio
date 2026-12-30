@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Generator: Adobe Illustrator 11.0, SVG Export Plug-In  -->
+
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN"    "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd" [
+
+	<!ENTITY ns_flows "http://ns.adobe.com/Flows/1.0/">
+
+	<!ENTITY ns_svg "http://www.w3.org/2000/svg">
+
+	<!ENTITY ns_xlink "http://www.w3.org/1999/xlink">
+
+]>
+
+<svg  xmlns="&ns_svg;" xmlns:xlink="&ns_xlink;" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+
+	 width="441" height="159" viewBox="-0.013 -0.564 441 159" xml:space="preserve">
+
+	<defs>
+
+	</defs>
+
+	<g>
+
+		<g>
+
+			<linearGradient id="XMLID_1_" gradientUnits="userSpaceOnUse" x1="224.8545" y1="71.042" x2="224.8545" y2="109.708">
+
+				<stop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="1" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#262731"/>
+
+			</linearGradient>
+
+			<path fill="url(#XMLID_1_)" d="M10.104,104.042c3.5,2.5,6.199,3.58,8.584,4.333c3.166,1,7.916,1.167,7.916,1.167h405c0,0,8-1,8-5
+
+				v-28.5c0-4-8-5-8-5h-405c0,0-4.75,0.167-7.916,1.167c-2.385,0.753-5.084,1.833-8.584,4.333V104.042z"/>
+
+			<path fill="none" stroke="#000000" d="M10.104,104.042c3.5,2.5,6.199,3.58,8.584,4.333c3.166,1,7.916,1.167,7.916,1.167h405
+
+				c0,0,8-1,8-5v-28.5c0-4-8-5-8-5h-405c0,0-4.75,0.167-7.916,1.167c-2.385,0.753-5.084,1.833-8.584,4.333V104.042z"/>
+
+		</g>
+
+		<line fill="none" stroke="#0A50A1" stroke-width="6" x1="344.271" y1="71.542" x2="344.271" y2="108.979"/>
+
+		<line fill="none" stroke="#FF7F00" stroke-width="3" x1="189.938" y1="75.376" x2="328.771" y2="75.376"/>
+
+		<line fill="none" stroke="#0A50A1" stroke-width="6" x1="185.521" y1="71.542" x2="185.521" y2="108.979"/>
+
+		<g>
+
+			
+
+			<path fill="none" stroke="#000000" d="M193.104,75.376l62.167-38.333c0,0,15.499-8.001,32.333-10.834s20.167-3.333,31.667-4.333
+
+				s33,0.167,33,0.167l-27,53.5L193.104,75.376z"/>
+
+		</g>
+
+		<polyline fill="none" stroke="#000000" points="221.271,58.043 260.771,58.043 263.271,55.543 273.104,55.543 275.604,58.043 
+
+			334.104,58.043 "/>
+
+		<line fill="none" stroke="#000000" x1="292.104" y1="58.376" x2="292.104" y2="51.043"/>
+
+		<line fill="none" stroke="#000000" x1="312.604" y1="57.876" x2="312.604" y2="44.709"/>
+
+		<g>
+
+			<linearGradient id="XMLID_2_" gradientUnits="userSpaceOnUse" x1="329.6885" y1="67.209" x2="329.6885" y2="70.542">
+
+				<stop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="1" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#262731"/>
+
+			</linearGradient>
+
+			<rect x="319.438" y="67.209" fill="url(#XMLID_2_)" width="20.5" height="3.834"/> 
+
+			<rect x="319.438" y="67.209" fill="none" stroke="#000000" width="20.5" height="3.834"/> 
+
+		</g>
+
+		<g>
+
+			<linearGradient id="XMLID_3_" gradientUnits="userSpaceOnUse" x1="332.4385" y1="59.792" x2="332.4385" y2="62.042">
+
+				<stop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="1" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#262731"/>
+
+			</linearGradient>
+
+			<rect x="327.271" y="59.709" fill="url(#XMLID_3_)" width="10.333" height="2.167"/> 
+
+			<rect x="327.271" y="59.709" fill="none" stroke="#000000" width="10.333" height="2.167"/> 
+
+		</g>
+
+		<g>
+
+			<polygon fill="#D4C9CF" points="340.104,40.209 345.938,40.209 350.438,30.709 344.604,30.876 "/>
+
+			<polygon fill="none" stroke="#000000" points="340.104,40.209 345.938,40.209 350.438,30.709 344.604,30.876 "/>
+
+		</g>
+
+		<line fill="none" stroke="#000000" x1="116.104" y1="70.876" x2="116.104" y2="109.709"/>
+
+		<line fill="none" stroke="#000000" x1="34.771" y1="70.876" x2="34.771" y2="109.709"/>
+
+		<line fill="none" stroke="#000000" x1="119.271" y1="70.876" x2="119.271" y2="109.709"/>
+
+		<line fill="none" stroke="#000000" x1="147.104" y1="70.876" x2="147.104" y2="109.709"/>
+
+		<line fill="none" stroke="#000000" x1="432.771" y1="70.876" x2="432.771" y2="109.709"/>
+
+		<g>
+
+			<rect x="122.438" y="86.209" fill="#DED8DC" width="305" height="7.333"/> 
+
+			<rect x="122.438" y="86.209" fill="none" stroke="#000000" width="305" height="7.333"/> 
+
+		</g>
+
+		<line fill="none" stroke="#000000" x1="16.104" y1="73.043" x2="16.104" y2="107.376"/>
+
+		<g>
+
+			<rect x="125.438" y="87.709" fill="#EEEBED" width="298.75" height="4.333"/> 
+
+			<rect x="125.438" y="87.709" fill="none" stroke="#000000" width="298.75" height="4.333"/> 
+
+		</g>
+
+		<g>
+
+			<linearGradient id="XMLID_4_" gradientUnits="userSpaceOnUse" x1="17.3135" y1="70.542" x2="17.3135" y2="109.4609">
+
+				<stop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="1" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#262731"/>
+
+			</linearGradient>
+
+			<path fill="url(#XMLID_4_)" d="M14.271,75.709l-1.25-2.416c0,0,2.084-1.501,4.5-2.084c2.418-0.583,3.918-0.583,3.918-0.583
+
+				l0.166,2.167L14.271,75.709z"/>
+
+			<path fill="none" stroke="#000000" d="M14.271,75.709l-1.25-2.416c0,0,2.084-1.501,4.5-2.084
+
+				c2.418-0.583,3.918-0.583,3.918-0.583l0.166,2.167L14.271,75.709z"/>
+
+		</g>
+
+		<line fill="none" stroke="#FF7F00" stroke-width="2" x1="12.729" y1="75.792" x2="12.729" y2="104.729"/>
+
+		<g>
+
+			<path fill="url(#XMLID_4_)" d="M14.271,104.961l-1.25,2.416c0,0,2.084,1.501,4.5,2.084c2.418,0.583,3.918,0.583,3.918,0.583
+
+				l0.166-2.167L14.271,104.961z"/>
+
+			<path fill="none" stroke="#000000" d="M14.271,104.961l-1.25,2.416c0,0,2.084,1.501,4.5,2.084
+
+				c2.418,0.583,3.918,0.583,3.918,0.583l0.166-2.167L14.271,104.961z"/>
+
+		</g>
+
+		<g>
+
+			<rect x="13.021" y="87.626" fill="url(#XMLID_4_)" width="8.584" height="3.667"/> 
+
+			<rect x="13.021" y="87.626" fill="none" stroke="#000000" width="8.584" height="3.667"/> 
+
+		</g>
+
+		<g>
+
+			<path fill="#D4C9CF" d="M81.188,53.959l-14.25,20.833h-48.25c0,0,22.75-13.5,35.75-17.5S81.188,53.959,81.188,53.959z"/>
+
+			<path fill="none" stroke="#000000" d="M81.188,53.959l-14.25,20.833h-48.25c0,0,22.75-13.5,35.75-17.5
+
+				S81.188,53.959,81.188,53.959z"/>
+
+		</g>
+
+		<rect x="46.729" y="73.542" fill="#D4C9CF" stroke="#000000" width="7.875" height="2.5"/> 
+
+		<line fill="none" stroke="#FF7F00" stroke-width="3" x1="189.938" y1="103.138" x2="328.771" y2="103.138"/>
+
+		<g>
+
+			<path fill="#FDFCFD" d="M193.104,103.138l62.167,38.333c0,0,15.499,8.001,32.333,10.834s20.167,3.333,31.667,4.333
+
+				s33-0.167,33-0.167l-27-53.5L193.104,103.138z"/>
+
+			<path fill="none" stroke="#000000" d="M193.104,103.138l62.167,38.333c0,0,15.499,8.001,32.333,10.834s20.167,3.333,31.667,4.333
+
+				s33-0.167,33-0.167l-27-53.5L193.104,103.138z"/>
+
+		</g>
+
+		<polyline fill="none" stroke="#000000" points="221.271,120.471 260.771,120.471 263.271,122.971 273.104,122.971 
+
+			275.604,120.471 334.104,120.471 "/>
+
+		<line fill="none" stroke="#000000" x1="292.104" y1="120.138" x2="292.104" y2="127.471"/>
+
+		<line fill="none" stroke="#000000" x1="312.604" y1="120.638" x2="312.604" y2="133.805"/>
+
+		<g>
+
+			
+
+				<linearGradient id="XMLID_7_" gradientUnits="userSpaceOnUse" x1="329.6885" y1="716.2168" x2="329.6885" y2="719.5498" gradientTransform="matrix(1 0 0 -1 0 827.5215)">
+
+				<stop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="1" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#262731"/>
+
+			</linearGradient>
+
+			<rect x="319.438" y="107.471" fill="url(#XMLID_7_)" width="20.5" height="3.834"/> 
+
+			<rect x="319.438" y="107.471" fill="none" stroke="#000000" width="20.5" height="3.834"/> 
+
+		</g>
+
+		<g>
+
+			
+
+				<linearGradient id="XMLID_8_" gradientUnits="userSpaceOnUse" x1="332.4385" y1="708.7998" x2="332.4385" y2="711.0498" gradientTransform="matrix(1 0 0 -1 0 827.5215)">
+
+				<stop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<stop  offset="1" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#262731"/>
+
+			</linearGradient>
+
+			<rect x="327.271" y="116.638" fill="url(#XMLID_8_)" width="10.333" height="2.167"/> 
+
+			<rect x="327.271" y="116.638" fill="none" stroke="#000000" width="10.333" height="2.167"/> 
+
+		</g>
+
+		<g>
+
+			<polygon fill="#FDFCFD" points="340.104,138.305 345.938,138.305 350.438,147.805 344.604,147.638 "/>
+
+			<polygon fill="none" stroke="#000000" points="340.104,138.305 345.938,138.305 350.438,147.805 344.604,147.638 "/>
+
+		</g>
+
+		<g>
+
+			<path fill="#FDFCFD" d="M81.188,124.555l-14.25-20.833h-48.25c0,0,22.75,13.5,35.75,17.5S81.188,124.555,81.188,124.555z"/>
+
+			<path fill="none" stroke="#000000" d="M81.188,124.555l-14.25-20.833h-48.25c0,0,22.75,13.5,35.75,17.5
+
+				S81.188,124.555,81.188,124.555z"/>
+
+		</g>
+
+		<rect x="46.729" y="102.472" fill="#D4C9CF" stroke="#000000" width="7.875" height="2.5"/> 
+
+		<line fill="none" stroke="#000000" x1="90.479" y1="77.542" x2="90.479" y2="71.542"/>
+
+		<line fill="none" stroke="#000000" x1="93.104" y1="77.542" x2="93.104" y2="71.542"/>
+
+		<line fill="none" stroke="#000000" x1="178.438" y1="77.542" x2="178.438" y2="71.542"/>
+
+		<line fill="none" stroke="#000000" x1="356.104" y1="77.542" x2="356.104" y2="71.542"/>
+
+		<line fill="none" stroke="#000000" x1="87.729" y1="77.542" x2="87.729" y2="71.542"/>
+
+		<line fill="none" stroke="#000000" x1="32.104" y1="92.375" x2="32.104" y2="76.042"/>
+
+		<line fill="none" stroke="#000000" x1="30.167" y1="92.375" x2="30.167" y2="76.042"/>
+
+		<line fill="none" stroke="#000000" x1="27.979" y1="92.375" x2="27.979" y2="76.042"/>
+
+		<line fill="none" stroke="#000000" x1="25.792" y1="92.375" x2="25.792" y2="76.042"/>
+
+		<line fill="none" stroke="#FF7F00" stroke-width="4" x1="191.979" y1="81.542" x2="249.854" y2="81.542"/>
+
+		<g>
+
+			<rect x="170.854" y="67.792" fill="#D4C9CF" width="10.375" height="3.125"/> 
+
+			<rect x="170.854" y="67.792" fill="none" stroke="#000000" width="10.375" height="3.125"/> 
+
+		</g>
+
+		<g>
+
+			<rect x="175.229" y="62.542" fill="#D4C9CF" width="2.75" height="5.125"/> 
+
+			<rect x="175.229" y="62.542" fill="none" stroke="#000000" width="2.75" height="5.125"/> 
+
+		</g>
+
+		<rect x="0.5" y="0.5" stroke="#000000" width="119.83" height="7.369"/> 
+
+		<rect x="119.839" y="0.5" fill="#FFFFFF" stroke="#000000" width="119.83" height="7.369"/> 
+
+		<path d="M120.505,15.591h-0.052l-2.938,1.586l-0.442-1.742l3.692-1.977h1.95v16.9h-2.21V15.591z"/>
+
+		<path d="M233.6,30.358v-1.404l1.794-1.742c4.316-4.107,6.292-6.292,6.292-8.84c0-1.716-0.806-3.302-3.327-3.302
+
+			c-1.535,0-2.809,0.78-3.589,1.43l-0.728-1.611c1.144-0.962,2.834-1.716,4.783-1.716c3.614,0,5.148,2.495,5.148,4.913
+
+			c0,3.12-2.262,5.643-5.824,9.074l-1.326,1.248v0.052h7.566v1.898H233.6z"/>
+
+		<path d="M141.267,25.075c-0.084-1.565-0.185-3.5-0.185-4.896h-0.034c-0.404,1.312-0.858,2.759-1.43,4.307l-2.002,5.501h-1.11
+
+			l-1.851-5.401c-0.539-1.598-0.976-3.062-1.295-4.408h-0.034c-0.034,1.413-0.118,3.314-0.219,5.014l-0.303,4.862h-1.396
+
+			l0.791-11.34h1.868L136,24.2c0.471,1.396,0.841,2.658,1.144,3.836h0.034c0.303-1.144,0.707-2.406,1.211-3.836l2.019-5.485h1.868
+
+			l0.707,11.34h-1.447L141.267,25.075z"/>
+
+		<g>
+
+			<linearGradient id="XMLID_9_" gradientUnits="userSpaceOnUse" x1="1.1572" y1="77.0391" x2="17.4072" y2="104.8721">
+
+				<stop  offset="0" style="stop-color:#000000"/>
+
+				<stop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<stop  offset="0.9944" style="stop-color:#262731"/>
+
+				<stop  offset="1" style="stop-color:#CDC2CC"/>
+
+				<a:midPointStop  offset="0" style="stop-color:#000000"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#000000"/>
+
+				<a:midPointStop  offset="0.2472" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#FFFFFF"/>
+
+				<a:midPointStop  offset="0.9944" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="0.5" style="stop-color:#262731"/>
+
+				<a:midPointStop  offset="1" style="stop-color:#CDC2CC"/>
+
+			</linearGradient>
+
+			<path fill="url(#XMLID_9_)" d="M10.104,104.042c0,0-8.5-5.334-8.5-14.417s8.5-13.083,8.5-13.083V104.042z"/>
+
+			<path fill="none" stroke="#000000" d="M10.104,104.042c0,0-8.5-5.334-8.5-14.417s8.5-13.083,8.5-13.083V104.042z"/>
+
+		</g>
+
+	</g>
+
+</svg>
+
