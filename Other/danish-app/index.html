@@ -2784,31 +2784,45 @@ async function seed() {
     }
   }
 
-  const storyAudioMap = window.storyAudioMap = new Map();
+  const storyAudioMap = window.storyAudioMap = new Map(); // story title (lowercase) -> its recordings
+  const storyRecs = [];
+  // "MiniMax_2026-12-28_13_50_29_Den store kamp_2" -> narrator, the words after the date, and the take number
+  function parseRecording(path) {
+    let name = path.replace(/^story_audio\//i, '').replace(/\.mp3$/i, '').normalize('NFC');
+    const take = name.match(/_(\d+)$/); if (take) name = name.slice(0, take.index);
+    const dated = name.match(/^.*?[-_]\d{4}-\d{2}-\d{2}[-_]\d{2}[-_]\d{2}(?:[-_]\d{2})?[-_](.+)$/);
+    // usually the title is the last part ("…_Wise_Woman-Vintervagten"), but it can also be everything after the date
+    const last = /^GAIS_/i.test(name) ? name.split('_').slice(2).join('_') : name.split('-').pop();
+    return { url: encodeURI(path), narrator: name.split(/[-_]/)[0] || 'Narrator', take: take ? +take[1] : 0, said: [...new Set([last, dated ? dated[1] : last])].map(t => t.trim()).filter(Boolean) };
+  }
+  const squash = t => (t || '').normalize('NFC').toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); // letters and digits only
+  // true if the two differ by at most one letter (changed, missing or extra)
+  function oneLetterOff(a, b) {
+    if (Math.abs(a.length - b.length) > 1) return false;
+    let i = 0; while (i < a.length && a[i] === b[i]) i++;
+    let j = 0; while (j < a.length - i && j < b.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++;
+    return Math.max(a.length, b.length) - i - j <= 1;
+  }
   function applyFiles(paths) {
-    for (const path of paths) {
-      // Images/<danish word>.svg
-      const im = path.match(/^images\/([^\/]+)\.svg$/i);
+    // photos: Images/<danish>-<english>.jpg, .png or .webp, handled after the sounds and before the .svg icons (an icon wins)
+    const rank = p => /^images\//i.test(p) ? (/\.svg$/i.test(p) ? 2 : 1) : 0;
+    for (const path of [...paths].sort((a, b) => rank(a) - rank(b))) {
+      const im = path.match(/^images\/([^\/]+)\.(svg|jpe?g|png|webp)$/i);
       if (im) {
-        const danish = im[1].normalize('NFC').trim(); if (!danish) continue;
+        const isSvg = im[2].toLowerCase() === 'svg';
+        let danish = im[1].normalize('NFC');
+        if (!isSvg) danish = danish.split(/\s*-\s*/)[0].replace(/_/g, ' ');
+        danish = danish.replace(/\s+/g, ' ').trim(); if (!danish) continue;
+        // "at drille" goes to "drille" when only the plain verb is in the word list
+        const bare = danish.replace(/^at /i, '');
+        if (!isSvg && !words.has(keyOf('da-DK', danish)) && words.has(keyOf('da-DK', bare))) danish = bare;
         const k = keyOf('da-DK', danish), r = getWord(k, 'da-DK', danish);
         if (!r.noAutoImg && isAutoImg(r.img)) r.img = encodeURI(path); // never replaces a picture the learner added
         words.set(k, r);
         continue;
       }
-      // story_audio/...-<Story Title>.mp3 (or _2.mp3 for another take)
-      const sm = path.match(/^story_audio\/(.+\.mp3)$/i);
-      if (sm) {
-        const name = sm[1].replace(/\.mp3$/i, '');
-        const narrator = name.split(/[-_]/)[0] || 'Narrator';
-        let titlePart = /^GAIS_/i.test(name) ? name.split('_').slice(2).join('_') : name.split('-').pop();
-        const takeMatch = titlePart.match(/_(\d+)$/);
-        const takeLabel = takeMatch ? ` (Take ${takeMatch[1]})` : '';
-        const key = titlePart.replace(/_\d+$/, '').trim().toLowerCase();
-        if (!storyAudioMap.has(key)) storyAudioMap.set(key, []);
-        storyAudioMap.get(key).push({ url: encodeURI(path), label: narrator + takeLabel });
-        continue;
-      }
+      // story_audio/...-<Story Title or its opening words>.mp3 (or _2.mp3 for another take)
+      if (/^story_audio\/.+\.mp3$/i.test(path)) { storyRecs.push(parseRecording(path)); continue; }
       // audio/<folder>/<word>.mp3
       const m = path.match(/^audio\/([^\/]+)\/(.+\.mp3)$/i);
       if (!m) continue;
@@ -2874,12 +2888,42 @@ async function seed() {
     }
     if (failed.length) problems.push('Could not load ' + failed.map(n => `stories-${n}.json`).join(', ') + '.');
   }
-  function linkStoryAudio() {
-    for (const l of lessons) {
-      const hits = storyAudioMap.get((l.title || '').trim().toLowerCase());
-      if (hits && hits.length) l.storyAudios = hits;
+  // Exact titles are linked while files load. The looser rules wait until every story is in (final),
+  // and are used only when they point to exactly one story.
+  function linkStoryAudio(final) {
+    if (!storyRecs.length) return;
+    const list = lessons.filter(l => !l.pack && base(l.lang) === 'da').map(l => ({ l, titles: [squash(l.title), squash(l.srcTitle)].filter(Boolean), text: squash(l.text) }));
+    const only = test => { const hits = list.filter(test); return hits.length === 1 ? hits : []; };
+    const found = new Map(), unmatched = [];
+    storyAudioMap.clear();
+    for (const rec of storyRecs) {
+      let take = rec.take, loose = false;
+      const attempt = rule => { for (const t of rec.said) { const found = rule(t, squash(t)); if (found.length) return found; } return []; };
+      let hits = attempt((t, q) => q ? list.filter(x => x.titles.includes(q)) : []);
+      if (!hits.length && final) {
+        loose = true;
+        hits = attempt(t => { // "En travl dag2" = take 2 of "En travl dag"
+          const num = t.match(/^(.*\D)(\d+)$/); if (!num) return [];
+          const same = list.filter(x => x.titles.includes(squash(num[1]))); if (same.length) take = take || +num[2]; return same; });
+        if (!hits.length) hits = attempt((t, q) => q.length >= 12 ? only(x => x.text.startsWith(q)) : []); // named after the story's opening words
+        if (!hits.length) hits = attempt((t, q) => q.length >= 10 ? only(x => x.titles.some(y => oneLetterOff(y, q))) : []); // a typo in the title
+      }
+      if (!hits.length) { unmatched.push(rec); continue; }
+      for (const { l } of hits) { if (!found.has(l)) found.set(l, []); found.get(l).push({ url: rec.url, narrator: rec.narrator, take, loose }); }
     }
-    attachFoundAudio();
+    for (const [l, recs] of found) {
+      recs.sort((a, b) => a.loose - b.loose);
+      const used = new Set(), label = (n, t) => n + (t > 1 ? ` (Take ${t})` : '');
+      for (const r of recs) { const x = label(r.narrator, r.take); if (!used.has(x)) { used.add(x); r.label = x; } }
+      for (const r of recs) if (!r.label) { let t = 2; while (used.has(label(r.narrator, t))) t++; r.label = label(r.narrator, t); used.add(r.label); }
+      l.storyAudios = recs.map(({ url, label }) => ({ url, label }));
+      storyAudioMap.set((l.title || '').trim().toLowerCase(), l.storyAudios);
+    }
+    if (final) {
+      for (const l of lessons) if (l.storyAudios && !found.has(l)) delete l.storyAudios; // its files were renamed or removed
+      if (unmatched.length) console.info('Story recordings without a story:', unmatched.map(r => decodeURI(r.url)));
+    }
+    attachFoundAudio(); renderTakes();
   }
 
   // repair emoji pictures saved with the wrong SVG address
@@ -2896,6 +2940,7 @@ async function seed() {
     linkStoryAudio(); refreshLibrary();
   })().catch(e => { console.warn(e); problems.push('Some words, recordings or pictures could not be linked.'); });
   await Promise.all([wordsReady, loadStories()]);
+  linkStoryAudio(true);
   libStatus = problems.join(' ');
   refreshLibrary();
   if (view === 'book' && B.mode === 'browse') renderBook();
